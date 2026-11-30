@@ -302983,17 +302983,6 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2017-09-12T00:00:00.000Z"
   },
-  "32513": {
-    "taxonid": 32513,
-    "author": "Linnaeus, 1753",
-    "publicationid": 3697,
-    "publication": "Flora of North America Editorial Committee. 2009. Flora of North America north of Mexico. Volume 8. Magnoliophyta: Paeoniaceae to Ericaceae. Oxford University Press, New York, New York, USA.",
-    "citation": "Flora of North America Editorial Committee. 2009. Flora of North America north of Mexico. Volume 8. Magnoliophyta: Paeoniaceae to Ericaceae. Oxford University Press, New York, New York, USA.",
-    "publicationYear": "2009",
-    "validatorid": 44,
-    "validatorName": "Grimm, Eric Christopher",
-    "validatedate": "2017-10-31T00:00:00.000Z"
-  },
   "32514": {
     "taxonid": 32514,
     "author": "Hoffmann, 1787",
@@ -522906,6 +522895,50 @@
     "validatorName": "Engels, Stefan",
     "validatedate": "2026-11-23T00:00:00.000Z"
   },
+  "70197": {
+    "taxonid": 70197,
+    "author": "Adanson, 1763",
+    "publicationid": 3713,
+    "publication": "Flora of North America Editorial Committee, editor. 2003. Flora of North America north of Mexico. Volume 25. Magnoliophyta: Commelinidae (in part): Poaceae, part 2. Oxford University Press, New York, New York, USA.",
+    "citation": "Flora of North America Editorial Committee, editor. 2003. Flora of North America north of Mexico. Volume 25. Magnoliophyta: Commelinidae (in part): Poaceae, part 2. Oxford University Press, New York, New York, USA.",
+    "publicationYear": "2003",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-25T00:00:00.000Z"
+  },
+  "70199": {
+    "taxonid": 70199,
+    "author": "(Link) Antoine, 1840",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70200": {
+    "taxonid": 70200,
+    "author": "(Bruch & Schimp.) T.J. Kop., 1968",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70238": {
+    "taxonid": 70238,
+    "author": "(Mitt.) Hedenäs, 1992",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-11-27T00:00:00.000Z"
+  },
   "53112": {
     "taxonid": 53112,
     "author": null,
@@ -522960,6 +522993,39 @@
     "validatorid": 11525,
     "validatorName": "Engels, Stefan",
     "validatedate": "2026-11-23T00:00:00.000Z"
+  },
+  "70198": {
+    "taxonid": 70198,
+    "author": "Linnaeus, 1753",
+    "publicationid": 9490,
+    "publication": "Euro+Med. 2006+. Euro+Med PlantBase - the information resource for Euro-Mediterranean plant diversity. http://ww2.bgbm.org/EuroPlusMed/.",
+    "citation": "Euro+Med. 2006+. Euro+Med PlantBase - the information resource for Euro-Mediterranean plant diversity. http://ww2.bgbm.org/EuroPlusMed/.",
+    "publicationYear": "2006+",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-25T00:00:00.000Z"
+  },
+  "70201": {
+    "taxonid": 70201,
+    "author": "(Schrad.) T.J. Kop., 1968",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70239": {
+    "taxonid": 70239,
+    "author": "Schrank, 1789",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-11-27T00:00:00.000Z"
   },
   "53158": {
     "taxonid": 53158,
@@ -523203,6 +523269,28 @@
     "validatorName": "Engels, Stefan",
     "validatedate": "2026-11-23T00:00:00.000Z"
   },
+  "70202": {
+    "taxonid": 70202,
+    "author": "Schimp., 1852",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70240": {
+    "taxonid": 70240,
+    "author": "(Schrank) Assenov, 1966",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-11-27T00:00:00.000Z"
+  },
   "53194": {
     "taxonid": 53194,
     "author": null,
@@ -523368,6 +523456,17 @@
     "validatorName": "Engels, Stefan",
     "validatedate": "2026-11-23T00:00:00.000Z"
   },
+  "70203": {
+    "taxonid": 70203,
+    "author": "Schimper, 1852",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
   "53246": {
     "taxonid": 53246,
     "author": null,
@@ -523455,6 +523554,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
+  },
+  "70204": {
+    "taxonid": 70204,
+    "author": "(Hedw.) Cardot, 1913",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "53294": {
     "taxonid": 53294,
@@ -523642,6 +523752,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
+  },
+  "70205": {
+    "taxonid": 70205,
+    "author": "(Limpr.) Warnst., 1906",
+    "publicationid": 9490,
+    "publication": "Euro+Med. 2006+. Euro+Med PlantBase - the information resource for Euro-Mediterranean plant diversity. http://ww2.bgbm.org/EuroPlusMed/.",
+    "citation": "Euro+Med. 2006+. Euro+Med PlantBase - the information resource for Euro-Mediterranean plant diversity. http://ww2.bgbm.org/EuroPlusMed/.",
+    "publicationYear": "2006+",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "53351": {
     "taxonid": 53351,
@@ -524094,6 +524215,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
   },
+  "70206": {
+    "taxonid": 70206,
+    "author": "Limpricht, 1895",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
   "53435": {
     "taxonid": 53435,
     "author": null,
@@ -524192,6 +524324,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
+  },
+  "70207": {
+    "taxonid": 70207,
+    "author": "(Hedw.) Sw., 1819",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "53454": {
     "taxonid": 53454,
@@ -524501,6 +524644,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
   },
+  "70208": {
+    "taxonid": 70208,
+    "author": "Hook. & Taylor, 1818",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
   "53540": {
     "taxonid": 53540,
     "author": null,
@@ -524644,6 +524798,17 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
+  "70209": {
+    "taxonid": 70209,
+    "author": "(Dicks.) Brid., 1826",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
   "53573": {
     "taxonid": 53573,
     "author": null,
@@ -524742,6 +524907,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
+  },
+  "70210": {
+    "taxonid": 70210,
+    "author": "Murray, 1770|Linnaeus, 1753",
+    "publicationid": 9760,
+    "publication": "Flora of North America Editorial Committee. 2015. Flora of North America north of Mexico. Volume 6. Magnoliophyta: Cucurbitaceae to Droseraceae. Oxford University Press, New York, New York, USA.",
+    "citation": "Flora of North America Editorial Committee. 2015. Flora of North America north of Mexico. Volume 6. Magnoliophyta: Cucurbitaceae to Droseraceae. Oxford University Press, New York, New York, USA.",
+    "publicationYear": "2015",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "53613": {
     "taxonid": 53613,
@@ -524919,6 +525095,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
   },
+  "70211": {
+    "taxonid": 70211,
+    "author": "(Rchb.) Kabath, 1864",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
   "53689": {
     "taxonid": 53689,
     "author": null,
@@ -525028,6 +525215,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
+  },
+  "32513": {
+    "taxonid": 32513,
+    "author": "Linnaeus, 1753",
+    "publicationid": 3697,
+    "publication": "Flora of North America Editorial Committee. 2009. Flora of North America north of Mexico. Volume 8. Magnoliophyta: Paeoniaceae to Ericaceae. Oxford University Press, New York, New York, USA.",
+    "citation": "Flora of North America Editorial Committee. 2009. Flora of North America north of Mexico. Volume 8. Magnoliophyta: Paeoniaceae to Ericaceae. Oxford University Press, New York, New York, USA.",
+    "publicationYear": "2009",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "53713": {
     "taxonid": 53713,
@@ -525436,6 +525634,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
   },
+  "70212": {
+    "taxonid": 70212,
+    "author": "(Schur) Nyman, 1878",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
   "53780": {
     "taxonid": 53780,
     "author": null,
@@ -525589,6 +525798,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
+  },
+  "70213": {
+    "taxonid": 70213,
+    "author": "Linnaeus, 1753",
+    "publicationid": 9490,
+    "publication": "Euro+Med. 2006+. Euro+Med PlantBase - the information resource for Euro-Mediterranean plant diversity. http://ww2.bgbm.org/EuroPlusMed/.",
+    "citation": "Euro+Med. 2006+. Euro+Med PlantBase - the information resource for Euro-Mediterranean plant diversity. http://ww2.bgbm.org/EuroPlusMed/.",
+    "publicationYear": "2006+",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "53827": {
     "taxonid": 53827,
@@ -525876,6 +526096,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
   },
+  "70214": {
+    "taxonid": 70214,
+    "author": "Linnaeus, 1753",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
   "53907": {
     "taxonid": 53907,
     "author": null,
@@ -526063,6 +526294,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
   },
+  "70215": {
+    "taxonid": 70215,
+    "author": "(Brid.) Reimers, 1931",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
   "53925": {
     "taxonid": 53925,
     "author": null,
@@ -526217,6 +526459,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
   },
+  "70216": {
+    "taxonid": 70216,
+    "author": "(Lindb. ex Braithw.) Warnst., 1886",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
   "54006": {
     "taxonid": 54006,
     "author": null,
@@ -526271,6 +526524,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
+  },
+  "70217": {
+    "taxonid": 70217,
+    "author": "C.E.O. Jensen, 1896",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "54036": {
     "taxonid": 54036,
@@ -526415,6 +526679,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
   },
+  "70218": {
+    "taxonid": 70218,
+    "author": "Dozy & Molk., 1851",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
   "54095": {
     "taxonid": 54095,
     "author": null,
@@ -526491,6 +526766,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
+  },
+  "70219": {
+    "taxonid": 70219,
+    "author": "Wallr, 1840",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "54155": {
     "taxonid": 54155,
@@ -526635,6 +526921,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
   },
+  "70220": {
+    "taxonid": 70220,
+    "author": "(Neuman) Domin, 1935",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
   "54187": {
     "taxonid": 54187,
     "author": null,
@@ -526678,6 +526975,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
+  },
+  "70221": {
+    "taxonid": 70221,
+    "author": "(Linnaeus) DC., 1836",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "54237": {
     "taxonid": 54237,
@@ -526777,6 +527085,17 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
+  },
+  "70222": {
+    "taxonid": 70222,
+    "author": "Mill., 1768",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "54290": {
     "taxonid": 54290,
@@ -526909,6 +527228,17 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
+  },
+  "70223": {
+    "taxonid": 70223,
+    "author": "(Michx.) Fernald, 1906",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "54357": {
     "taxonid": 54357,
@@ -527449,6 +527779,17 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
+  "70224": {
+    "taxonid": 70224,
+    "author": "Linnaeus, 1753",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
   "54431": {
     "taxonid": 54431,
     "author": null,
@@ -527746,6 +528087,17 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
+  "70225": {
+    "taxonid": 70225,
+    "author": "Linnaeus, 1753",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
   "54470": {
     "taxonid": 54470,
     "author": null,
@@ -527800,6 +528152,17 @@
     "validatorid": null,
     "validatorName": null,
     "validatedate": null
+  },
+  "70226": {
+    "taxonid": 70226,
+    "author": "Linnaeus, 1753",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "54503": {
     "taxonid": 54503,
@@ -528241,6 +528604,17 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
+  "70227": {
+    "taxonid": 70227,
+    "author": "Linnaeus, 1753",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
   "54592": {
     "taxonid": 54592,
     "author": null,
@@ -528306,6 +528680,17 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
+  },
+  "70228": {
+    "taxonid": 70228,
+    "author": "Linnaeus, 1753",
+    "publicationid": 9490,
+    "publication": "Euro+Med. 2006+. Euro+Med PlantBase - the information resource for Euro-Mediterranean plant diversity. http://ww2.bgbm.org/EuroPlusMed/.",
+    "citation": "Euro+Med. 2006+. Euro+Med PlantBase - the information resource for Euro-Mediterranean plant diversity. http://ww2.bgbm.org/EuroPlusMed/.",
+    "publicationYear": "2006+",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "54607": {
     "taxonid": 54607,
@@ -528504,6 +528889,17 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
+  },
+  "70229": {
+    "taxonid": 70229,
+    "author": "Linnaeus, 1753",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "54660": {
     "taxonid": 54660,
@@ -528977,6 +529373,17 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
+  },
+  "70230": {
+    "taxonid": 70230,
+    "author": "Du Croz ex Roem. & Schult., 1818",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "54720": {
     "taxonid": 54720,
@@ -530045,6 +530452,28 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
+  "70231": {
+    "taxonid": 70231,
+    "author": "Fieber, 1838",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70232": {
+    "taxonid": 70232,
+    "author": "Linnaeus, 1753|(Linnaeus) Mill., 1754",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
   "54844": {
     "taxonid": 54844,
     "author": null,
@@ -530099,6 +530528,17 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
+  },
+  "70233": {
+    "taxonid": 70233,
+    "author": "Linnaeus, 1753",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "54872": {
     "taxonid": 54872,
@@ -530297,6 +530737,17 @@
     "validatorid": 10,
     "validatorName": "Ashworth, Allan C.",
     "validatedate": "2017-12-18T00:00:00.000Z"
+  },
+  "70234": {
+    "taxonid": 70234,
+    "author": "Linnaeus, 1753",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "54931": {
     "taxonid": 54931,
@@ -530572,6 +531023,17 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
+  },
+  "70235": {
+    "taxonid": 70235,
+    "author": "Linnaeus, 1753",
+    "publicationid": 300,
+    "publication": "Gleason, H.A., and A. Cronquist. 1991. Manual of vascular plants of northeastern United States and Adjacent Canada. Second edition. The New York Botanical Garden, Bronx, New York, USA.",
+    "citation": "Gleason, H.A., and A. Cronquist. 1991. Manual of vascular plants of northeastern United States and Adjacent Canada. Second edition. The New York Botanical Garden, Bronx, New York, USA.",
+    "publicationYear": "1991",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "54977": {
     "taxonid": 54977,
@@ -530914,6 +531376,17 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
+  "70236": {
+    "taxonid": 70236,
+    "author": "Hedwig, 1801",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
+  },
   "55060": {
     "taxonid": 55060,
     "author": null,
@@ -530957,6 +531430,17 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
+  },
+  "70237": {
+    "taxonid": 70237,
+    "author": "(Schrad. ex Hedw.) Bridel, 1818",
+    "publicationid": 22019,
+    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
+    "publicationYear": "2026",
+    "validatorid": 8713,
+    "validatorName": "Kuneš, Petr",
+    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "55084": {
     "taxonid": 55084,
