@@ -54471,17 +54471,6 @@
     "validatorName": "Grimm, Eric Christopher",
     "validatedate": "2017-10-30T00:00:00.000Z"
   },
-  "5411": {
-    "taxonid": 5411,
-    "author": null,
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 44,
-    "validatorName": "Grimm, Eric Christopher",
-    "validatedate": "2019-04-15T00:00:00.000Z"
-  },
   "5412": {
     "taxonid": 5412,
     "author": "Brébisson ex Ralfs, 1848",
@@ -504745,17 +504734,6 @@
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-11-18T00:00:00.000Z"
   },
-  "70133": {
-    "taxonid": 70133,
-    "author": "(Hedw.) Loeske, 1903",
-    "publicationid": 19191,
-    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
-    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
-    "publicationYear": "2023",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-20T00:00:00.000Z"
-  },
   "51215": {
     "taxonid": 51215,
     "author": "Bohrman, 1859",
@@ -508770,17 +508748,6 @@
     "validatorid": 16530,
     "validatorName": "Benito, Xavier",
     "validatedate": "2026-11-18T00:00:00.000Z"
-  },
-  "70134": {
-    "taxonid": 70134,
-    "author": "(De Not.) Loeske, 1903",
-    "publicationid": 19191,
-    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
-    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
-    "publicationYear": "2023",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-20T00:00:00.000Z"
   },
   "51610": {
     "taxonid": 51610,
@@ -522796,17 +522763,6 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
-  "70145": {
-    "taxonid": 70145,
-    "author": "(Dicks.) Crundw. ex E.F. Warb., 1963",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-21T00:00:00.000Z"
-  },
   "70170": {
     "taxonid": 70170,
     "author": "(Brid.) Schimper, 1852",
@@ -522939,6 +522895,83 @@
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-11-27T00:00:00.000Z"
   },
+  "70241": {
+    "taxonid": 70241,
+    "author": "Brooks et al., 2007",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-11-30T00:00:00.000Z"
+  },
+  "70243": {
+    "taxonid": 70243,
+    "author": "(L.) Lange in Willkomm & Lange, Prodr. Fl. Hispan. 2: 577., 1870",
+    "publicationid": 9490,
+    "publication": "Euro+Med. 2006+. Euro+Med PlantBase - the information resource for Euro-Mediterranean plant diversity. http://ww2.bgbm.org/EuroPlusMed/.",
+    "citation": "Euro+Med. 2006+. Euro+Med PlantBase - the information resource for Euro-Mediterranean plant diversity. http://ww2.bgbm.org/EuroPlusMed/.",
+    "publicationYear": "2006+",
+    "validatorid": 8710,
+    "validatorName": "Giesecke, Thomas",
+    "validatedate": "2026-12-01T00:00:00.000Z"
+  },
+  "70250": {
+    "taxonid": 70250,
+    "author": "Brooks et al., 2007",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-02T00:00:00.000Z"
+  },
+  "70256": {
+    "taxonid": 70256,
+    "author": "(L.) Palla, 1888",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-04T00:00:00.000Z"
+  },
+  "70258": {
+    "taxonid": 70258,
+    "author": "Bonaparte, 1838",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
+  "70282": {
+    "taxonid": 70282,
+    "author": "Delile, 1813",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 8772,
+    "validatorName": "Finsinger, Walter",
+    "validatedate": "2026-12-06T00:00:00.000Z"
+  },
+  "70283": {
+    "taxonid": 70283,
+    "author": "(Vahl) Palla, 1888",
+    "publicationid": 22300,
+    "publication": "Palla, E. 1888. Über die Gattung Scirpus. Verhandlungen der Kaiserlich-Königlichen Zoologisch-Botanischen Gesellschaft in Wien 38.",
+    "citation": "Palla, E. 1888. Über die Gattung Scirpus. Verhandlungen der Kaiserlich-Königlichen Zoologisch-Botanischen Gesellschaft in Wien 38.",
+    "publicationYear": "1888",
+    "validatorid": 8772,
+    "validatorName": "Finsinger, Walter",
+    "validatedate": "2026-12-07T00:00:00.000Z"
+  },
   "53112": {
     "taxonid": 53112,
     "author": null,
@@ -523026,6 +523059,72 @@
     "validatorid": 16396,
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-11-27T00:00:00.000Z"
+  },
+  "70242": {
+    "taxonid": 70242,
+    "author": "Wiederholm, 1983",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-11-30T00:00:00.000Z"
+  },
+  "70244": {
+    "taxonid": 70244,
+    "author": "Brooks et al., 2007",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-01T00:00:00.000Z"
+  },
+  "70251": {
+    "taxonid": 70251,
+    "author": "Brooks et al., 2007",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-02T00:00:00.000Z"
+  },
+  "70257": {
+    "taxonid": 70257,
+    "author": "Linnaeus, 1753",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-04T00:00:00.000Z"
+  },
+  "70259": {
+    "taxonid": 70259,
+    "author": "Gray, 1838",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
+  "70284": {
+    "taxonid": 70284,
+    "author": "Vahl, 1805",
+    "publicationid": 22301,
+    "publication": "Vahl, M. 1805. Enumeratio plantarum, vel ab aliis, vel ab ipso observatarum, cum earum differentiis specificis, synonymis selectis et descriptionibus succinctis. Pages 255 in Enumeratio plantarum, vel ab aliis, vel ab ipso observatarum, cum earum differentiis specificis, synonymis selectis et descriptionibus succinctis. 2 volumes. Volume 2. Copenhagen, Danemark.",
+    "citation": "Vahl, M. 1805. Enumeratio plantarum, vel ab aliis, vel ab ipso observatarum, cum earum differentiis specificis, synonymis selectis et descriptionibus succinctis. Pages 255 in Enumeratio plantarum, vel ab aliis, vel ab ipso observatarum, cum earum differentiis specificis, synonymis selectis et descriptionibus succinctis. 2 volumes. Volume 2. Copenhagen, Danemark.",
+    "publicationYear": "1805",
+    "validatorid": 8772,
+    "validatorName": "Finsinger, Walter",
+    "validatedate": "2026-12-07T00:00:00.000Z"
   },
   "53158": {
     "taxonid": 53158,
@@ -523203,17 +523302,6 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
-  "70148": {
-    "taxonid": 70148,
-    "author": "(Schimp.) Loeske, 1903",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-21T00:00:00.000Z"
-  },
   "53185": {
     "taxonid": 53185,
     "author": null,
@@ -523291,6 +523379,17 @@
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-11-27T00:00:00.000Z"
   },
+  "70245": {
+    "taxonid": 70245,
+    "author": "Brooks et al., 2007",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-01T00:00:00.000Z"
+  },
   "53194": {
     "taxonid": 53194,
     "author": null,
@@ -523345,6 +523444,39 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
+  },
+  "5411": {
+    "taxonid": 5411,
+    "author": null,
+    "publicationid": 805,
+    "publication": "van Geel, B., S.J.P. Bohncke, and H. Dee. 1981. A palaeoecological study of an upper late glacial and Holocene sequence from \"De Borchert\", The Netherlands. Review of Palaeobotany and Palynology 31:367-448.",
+    "citation": "van Geel, B., S.J.P. Bohncke, and H. Dee. 1981. A palaeoecological study of an upper late glacial and Holocene sequence from \"De Borchert\", The Netherlands. Review of Palaeobotany and Palynology 31:367-448.",
+    "publicationYear": "1981",
+    "validatorid": 8711,
+    "validatorName": "Wolters, Steffen",
+    "validatedate": "2026-12-02T00:00:00.000Z"
+  },
+  "70260": {
+    "taxonid": 70260,
+    "author": "Zimmermann, 1780",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
+  "70285": {
+    "taxonid": 70285,
+    "author": "Linnaeus, 1753",
+    "publicationid": 10585,
+    "publication": "Linnaues, C. 1753. Species plantarum, exhibentes plantas rite cognitas ad genera relatas, cum differentiis specificis, nominibus trivialibus, synonymis selectis, locis natalibus, secundum systema sexuale digestas.",
+    "citation": "Linnaues, C. 1753. Species plantarum, exhibentes plantas rite cognitas ad genera relatas, cum differentiis specificis, nominibus trivialibus, synonymis selectis, locis natalibus, secundum systema sexuale digestas.",
+    "publicationYear": "1753",
+    "validatorid": 8772,
+    "validatorName": "Finsinger, Walter",
+    "validatedate": "2026-12-07T00:00:00.000Z"
   },
   "53206": {
     "taxonid": 53206,
@@ -523423,17 +523555,6 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
-  "70149": {
-    "taxonid": 70149,
-    "author": "(Schimp.) Warnst., 1903",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-21T00:00:00.000Z"
-  },
   "70174": {
     "taxonid": 70174,
     "author": "Linnaeus, 1753",
@@ -523466,6 +523587,50 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70246": {
+    "taxonid": 70246,
+    "author": "Brooks et al., 2007",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-01T00:00:00.000Z"
+  },
+  "70252": {
+    "taxonid": 70252,
+    "author": "van Geel, 1981",
+    "publicationid": 805,
+    "publication": "van Geel, B., S.J.P. Bohncke, and H. Dee. 1981. A palaeoecological study of an upper late glacial and Holocene sequence from \"De Borchert\", The Netherlands. Review of Palaeobotany and Palynology 31:367-448.",
+    "citation": "van Geel, B., S.J.P. Bohncke, and H. Dee. 1981. A palaeoecological study of an upper late glacial and Holocene sequence from \"De Borchert\", The Netherlands. Review of Palaeobotany and Palynology 31:367-448.",
+    "publicationYear": "1981",
+    "validatorid": 8711,
+    "validatorName": "Wolters, Steffen",
+    "validatedate": "2026-12-02T00:00:00.000Z"
+  },
+  "70261": {
+    "taxonid": 70261,
+    "author": "Fitzinger, 1835",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
+  "70286": {
+    "taxonid": 70286,
+    "author": "Kreutzer, 1840",
+    "publicationid": 22302,
+    "publication": "Kreutzer, K.J. 1840. Anthochronologion Plantarum Europae Mediae. Blüthen-Kalender der Pflanzen des mittleren Europa. Friedrich Volke's Buchhandlung, Vienna, Austria.",
+    "citation": "Kreutzer, K.J. 1840. Anthochronologion Plantarum Europae Mediae. Blüthen-Kalender der Pflanzen des mittleren Europa. Friedrich Volke's Buchhandlung, Vienna, Austria.",
+    "publicationYear": "1840",
+    "validatorid": 8772,
+    "validatorName": "Finsinger, Walter",
+    "validatedate": "2026-12-07T00:00:00.000Z"
   },
   "53246": {
     "taxonid": 53246,
@@ -523511,17 +523676,6 @@
     "validatorName": null,
     "validatedate": null
   },
-  "70150": {
-    "taxonid": 70150,
-    "author": "(Schimp.) Warnst., 1903",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-21T00:00:00.000Z"
-  },
   "53289": {
     "taxonid": 53289,
     "author": null,
@@ -523566,6 +523720,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
   },
+  "70247": {
+    "taxonid": 70247,
+    "author": "Brooks & Heiri, 2003",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-01T00:00:00.000Z"
+  },
   "53294": {
     "taxonid": 53294,
     "author": null,
@@ -523575,6 +523740,28 @@
     "publicationYear": null,
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
+    "validatedate": null
+  },
+  "70253": {
+    "taxonid": 70253,
+    "author": "C. Agardh, 1824",
+    "publicationid": 805,
+    "publication": "van Geel, B., S.J.P. Bohncke, and H. Dee. 1981. A palaeoecological study of an upper late glacial and Holocene sequence from \"De Borchert\", The Netherlands. Review of Palaeobotany and Palynology 31:367-448.",
+    "citation": "van Geel, B., S.J.P. Bohncke, and H. Dee. 1981. A palaeoecological study of an upper late glacial and Holocene sequence from \"De Borchert\", The Netherlands. Review of Palaeobotany and Palynology 31:367-448.",
+    "publicationYear": "1981",
+    "validatorid": 8711,
+    "validatorName": "Wolters, Steffen",
+    "validatedate": "2026-12-02T00:00:00.000Z"
+  },
+  "70262": {
+    "taxonid": 70262,
+    "author": "Linnaeus, 1766",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
     "validatedate": null
   },
   "53302": {
@@ -523709,17 +523896,6 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
-  "70151": {
-    "taxonid": 70151,
-    "author": "(Schimp.) Warnst., 1903",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-21T00:00:00.000Z"
-  },
   "53338": {
     "taxonid": 53338,
     "author": null,
@@ -523763,6 +523939,39 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70248": {
+    "taxonid": 70248,
+    "author": "Kieffer, 1921",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-01T00:00:00.000Z"
+  },
+  "70254": {
+    "taxonid": 70254,
+    "author": "van Geel, 1981",
+    "publicationid": 805,
+    "publication": "van Geel, B., S.J.P. Bohncke, and H. Dee. 1981. A palaeoecological study of an upper late glacial and Holocene sequence from \"De Borchert\", The Netherlands. Review of Palaeobotany and Palynology 31:367-448.",
+    "citation": "van Geel, B., S.J.P. Bohncke, and H. Dee. 1981. A palaeoecological study of an upper late glacial and Holocene sequence from \"De Borchert\", The Netherlands. Review of Palaeobotany and Palynology 31:367-448.",
+    "publicationYear": "1981",
+    "validatorid": 8711,
+    "validatorName": "Wolters, Steffen",
+    "validatedate": "2026-12-02T00:00:00.000Z"
+  },
+  "70263": {
+    "taxonid": 70263,
+    "author": "Burmeister, 1854",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "53351": {
     "taxonid": 53351,
@@ -524193,17 +524402,6 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
-  "70152": {
-    "taxonid": 70152,
-    "author": "(Lindb.) Warnst., 1903",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-21T00:00:00.000Z"
-  },
   "70177": {
     "taxonid": 70177,
     "author": "(Hedw.) Schwägr., 1816",
@@ -524215,16 +524413,38 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
   },
-  "70206": {
-    "taxonid": 70206,
-    "author": "Limpricht, 1895",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-26T00:00:00.000Z"
+  "70249": {
+    "taxonid": 70249,
+    "author": "Brooks et al., 2007",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-01T00:00:00.000Z"
+  },
+  "70255": {
+    "taxonid": 70255,
+    "author": "Brooks et al., 2007",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-02T00:00:00.000Z"
+  },
+  "70264": {
+    "taxonid": 70264,
+    "author": "G. Fischer von Waldheim, 1814",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "53435": {
     "taxonid": 53435,
@@ -524303,28 +524523,6 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
-  "70153": {
-    "taxonid": 70153,
-    "author": "(Mitt.) Warnst., 1903",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-21T00:00:00.000Z"
-  },
-  "70178": {
-    "taxonid": 70178,
-    "author": "(Limpr.) Loeske, 1903",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-22T00:00:00.000Z"
-  },
   "70207": {
     "taxonid": 70207,
     "author": "(Hedw.) Sw., 1819",
@@ -524335,6 +524533,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70265": {
+    "taxonid": 70265,
+    "author": "Ameghino, 1881",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "53454": {
     "taxonid": 53454,
@@ -524633,17 +524842,6 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-21T00:00:00.000Z"
   },
-  "70179": {
-    "taxonid": 70179,
-    "author": "(Brid.) Loeske, 1903",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-22T00:00:00.000Z"
-  },
   "70208": {
     "taxonid": 70208,
     "author": "Hook. & Taylor, 1818",
@@ -524654,6 +524852,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70266": {
+    "taxonid": 70266,
+    "author": "Gervais & Ameghino, 1880",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "53540": {
     "taxonid": 53540,
@@ -524809,6 +525018,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
   },
+  "70267": {
+    "taxonid": 70267,
+    "author": "Brookes, 1828",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "53573": {
     "taxonid": 53573,
     "author": null,
@@ -524918,6 +525138,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70268": {
+    "taxonid": 70268,
+    "author": "Desmarest, 1817",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "53613": {
     "taxonid": 53613,
@@ -525106,6 +525337,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
   },
+  "70269": {
+    "taxonid": 70269,
+    "author": "(Hedw.) Ochyra, 1989",
+    "publicationid": 9490,
+    "publication": "Euro+Med. 2006+. Euro+Med PlantBase - the information resource for Euro-Mediterranean plant diversity. http://ww2.bgbm.org/EuroPlusMed/.",
+    "citation": "Euro+Med. 2006+. Euro+Med PlantBase - the information resource for Euro-Mediterranean plant diversity. http://ww2.bgbm.org/EuroPlusMed/.",
+    "publicationYear": "2006+",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-05T00:00:00.000Z"
+  },
   "53689": {
     "taxonid": 53689,
     "author": null,
@@ -525226,6 +525468,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70270": {
+    "taxonid": 70270,
+    "author": "(Schimp.) Hedenäs, 1989",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-05T00:00:00.000Z"
   },
   "53713": {
     "taxonid": 53713,
@@ -525480,17 +525733,6 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
-  "70159": {
-    "taxonid": 70159,
-    "author": "(Hedw.) Sande Lac., 1866",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-21T00:00:00.000Z"
-  },
   "53760": {
     "taxonid": 53760,
     "author": null,
@@ -525644,6 +525886,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70271": {
+    "taxonid": 70271,
+    "author": "(Schimp.) Loeske, 1907",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-05T00:00:00.000Z"
   },
   "53780": {
     "taxonid": 53780,
@@ -525809,6 +526062,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70272": {
+    "taxonid": 70272,
+    "author": "(Schimp.) Loeske, 1907/(Hedw.) Loeske, 1907",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-05T00:00:00.000Z"
   },
   "53827": {
     "taxonid": 53827,
@@ -526107,6 +526371,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
   },
+  "70273": {
+    "taxonid": 70273,
+    "author": "(Hedw.) Loeske, 1907",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-05T00:00:00.000Z"
+  },
   "53907": {
     "taxonid": 53907,
     "author": null,
@@ -526294,17 +526569,6 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-22T00:00:00.000Z"
   },
-  "70215": {
-    "taxonid": 70215,
-    "author": "(Brid.) Reimers, 1931",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-26T00:00:00.000Z"
-  },
   "53925": {
     "taxonid": 53925,
     "author": null,
@@ -526326,6 +526590,17 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
+  },
+  "70274": {
+    "taxonid": 70274,
+    "author": "(Hedw.) Loeske, 1907",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-05T00:00:00.000Z"
   },
   "53941": {
     "taxonid": 53941,
@@ -526470,6 +526745,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
   },
+  "70275": {
+    "taxonid": 70275,
+    "author": "Mill., 1768",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-05T00:00:00.000Z"
+  },
   "54006": {
     "taxonid": 54006,
     "author": null,
@@ -526535,6 +526821,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70276": {
+    "taxonid": 70276,
+    "author": "Kaplan et al., 2019",
+    "publicationid": 21709,
+    "publication": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "citation": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "publicationYear": "2019",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-05T00:00:00.000Z"
   },
   "54036": {
     "taxonid": 54036,
@@ -526668,17 +526965,6 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-21T00:00:00.000Z"
   },
-  "70189": {
-    "taxonid": 70189,
-    "author": "(Hedw.) Huebener, 1833",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-22T00:00:00.000Z"
-  },
   "70218": {
     "taxonid": 70218,
     "author": "Dozy & Molk., 1851",
@@ -526689,6 +526975,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70277": {
+    "taxonid": 70277,
+    "author": "Kaplan et al., 2019",
+    "publicationid": 21709,
+    "publication": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "citation": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "publicationYear": "2019",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-05T00:00:00.000Z"
   },
   "54095": {
     "taxonid": 54095,
@@ -526777,6 +527074,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70278": {
+    "taxonid": 70278,
+    "author": "Kaplan et al., 2019",
+    "publicationid": 21709,
+    "publication": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "citation": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "publicationYear": "2019",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-05T00:00:00.000Z"
   },
   "54155": {
     "taxonid": 54155,
@@ -526932,6 +527240,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
   },
+  "70279": {
+    "taxonid": 70279,
+    "author": "L. 1753/Cav., 1793",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-05T00:00:00.000Z"
+  },
   "54187": {
     "taxonid": 54187,
     "author": null,
@@ -526965,17 +527284,6 @@
     "validatorName": null,
     "validatedate": null
   },
-  "70192": {
-    "taxonid": 70192,
-    "author": "Hill, 1756",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-22T00:00:00.000Z"
-  },
   "70221": {
     "taxonid": 70221,
     "author": "(Linnaeus) DC., 1836",
@@ -526986,6 +527294,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70280": {
+    "taxonid": 70280,
+    "author": "Kaplan et al., 2019",
+    "publicationid": 21709,
+    "publication": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "citation": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "publicationYear": "2019",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-05T00:00:00.000Z"
   },
   "54237": {
     "taxonid": 54237,
@@ -527086,16 +527405,16 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
-  "70222": {
-    "taxonid": 70222,
-    "author": "Mill., 1768",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-26T00:00:00.000Z"
+  "70281": {
+    "taxonid": 70281,
+    "author": "Kaplan et al., 2019",
+    "publicationid": 21709,
+    "publication": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "citation": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "publicationYear": "2019",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-05T00:00:00.000Z"
   },
   "54290": {
     "taxonid": 54290,
@@ -527228,17 +527547,6 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
-  },
-  "70223": {
-    "taxonid": 70223,
-    "author": "(Michx.) Fernald, 1906",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "54357": {
     "taxonid": 54357,
@@ -527778,17 +528086,6 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
-  },
-  "70224": {
-    "taxonid": 70224,
-    "author": "Linnaeus, 1753",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "54431": {
     "taxonid": 54431,
@@ -529373,17 +529670,6 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
-  },
-  "70230": {
-    "taxonid": 70230,
-    "author": "Du Croz ex Roem. & Schult., 1818",
-    "publicationid": 22019,
-    "publication": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "citation": "Bánki, O., Y. Roskov, M. Döring, G. Ower, D.R. Hernández Robles, C.A. Plata Corredor, T. Stjernegaard Jeppesen, A. Örn, T. Pape, D. Hobern, S. Garnett, H. Little, R.E. DeWalt, J. Miller, T. Orrell, R. Aalbu, J. Abbott, C. Abreu, and P.A. Acero. 2026. Catalogue of Life. Catalogue of Life Foundation, Amsterdam, Netherlands.. https://doi.org/10.48580/dgxbb.",
-    "publicationYear": "2026",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2026-11-26T00:00:00.000Z"
   },
   "54720": {
     "taxonid": 54720,
@@ -641717,6 +642003,17 @@
     "validatorName": "Wolters, Steffen",
     "validatedate": "2026-04-14T00:00:00.000Z"
   },
+  "68939": {
+    "taxonid": 68939,
+    "author": "Brooks et al. (2007)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-11-30T00:00:00.000Z"
+  },
   "68964": {
     "taxonid": 68964,
     "author": "Brooks et al. (2007)",
@@ -641939,17 +642236,6 @@
   },
   "68938": {
     "taxonid": 68938,
-    "author": "Brooks et al. (2007)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 11525,
-    "validatorName": "Engels, Stefan",
-    "validatedate": null
-  },
-  "68939": {
-    "taxonid": 68939,
     "author": "Brooks et al. (2007)",
     "publicationid": null,
     "publication": null,

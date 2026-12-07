@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:06:26+00:00",
+  "generated_at": "2026-12-07T11:00:10+00:00",
   "taxa": {
     "1": {
       "taxonid": 1,
@@ -39616,14 +39616,6 @@
       "taxagroupid": "VPL",
       "recdatecreated": "2013-01-01T00:00:00.000Z",
       "recdatemodified": "2017-10-30T03:40:24.000Z"
-    },
-    "5411": {
-      "taxonid": 5411,
-      "taxonname": "cf. Penium",
-      "highertaxonid": 38608,
-      "taxagroupid": "ALG",
-      "recdatecreated": "2013-01-01T00:00:00.000Z",
-      "recdatemodified": "2019-04-15T18:57:32.000Z"
     },
     "5412": {
       "taxonid": 5412,
@@ -367089,14 +367081,6 @@
       "recdatecreated": "2026-11-18T21:57:54.000Z",
       "recdatemodified": "2026-11-18T21:57:54.000Z"
     },
-    "70133": {
-      "taxonid": 70133,
-      "taxonname": "Cratoneuron commutatum",
-      "highertaxonid": 23902,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-20T18:57:26.000Z",
-      "recdatemodified": "2026-11-20T18:57:26.000Z"
-    },
     "51215": {
       "taxonid": 51215,
       "taxonname": "Omoides",
@@ -370016,14 +370000,6 @@
       "taxagroupid": "DIA",
       "recdatecreated": "2026-11-17T10:47:32.000Z",
       "recdatemodified": "2026-11-18T23:14:14.000Z"
-    },
-    "70134": {
-      "taxonid": 70134,
-      "taxonname": "Cratoneuron decipiens",
-      "highertaxonid": 70133,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-20T18:59:11.000Z",
-      "recdatemodified": "2026-11-20T18:59:11.000Z"
     },
     "51610": {
       "taxonid": 51610,
@@ -380217,14 +380193,6 @@
       "recdatecreated": "2025-05-16T17:52:19.000Z",
       "recdatemodified": "2025-05-16T17:52:19.000Z"
     },
-    "70145": {
-      "taxonid": 70145,
-      "taxonname": "Dicranella palustris",
-      "highertaxonid": 70143,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-21T10:27:09.000Z",
-      "recdatemodified": "2026-11-21T10:27:09.000Z"
-    },
     "70170": {
       "taxonid": 70170,
       "taxonname": "Heterocladium dimorphum",
@@ -380321,6 +380289,62 @@
       "recdatecreated": "2026-11-27T15:59:41.000Z",
       "recdatemodified": "2026-11-27T15:59:41.000Z"
     },
+    "70241": {
+      "taxonid": 70241,
+      "taxonname": "Corynoneura lacustris-type",
+      "highertaxonid": 32198,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-11-30T15:28:19.000Z",
+      "recdatemodified": "2026-11-30T15:28:19.000Z"
+    },
+    "70243": {
+      "taxonid": 70243,
+      "taxonname": "Chaenorhinum minus",
+      "highertaxonid": 4113,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-01T07:31:26.000Z",
+      "recdatemodified": "2026-12-01T07:31:26.000Z"
+    },
+    "70250": {
+      "taxonid": 70250,
+      "taxonname": "Smittia/Parasmittia/Paracricotopus",
+      "highertaxonid": 69090,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-12-02T09:53:39.000Z",
+      "recdatemodified": "2026-12-02T09:53:39.000Z"
+    },
+    "70256": {
+      "taxonid": 70256,
+      "taxonname": "Schoenoplectus triqueter",
+      "highertaxonid": 7633,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-04T18:39:47.000Z",
+      "recdatemodified": "2026-12-04T18:39:47.000Z"
+    },
+    "70258": {
+      "taxonid": 70258,
+      "taxonname": "Lutrinae",
+      "highertaxonid": 6256,
+      "taxagroupid": "MAM",
+      "recdatecreated": "2026-12-05T03:00:44.000Z",
+      "recdatemodified": "2026-12-05T03:00:44.000Z"
+    },
+    "70282": {
+      "taxonid": 70282,
+      "taxonname": "Ephedra altissima",
+      "highertaxonid": 366,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-06T14:21:05.000Z",
+      "recdatemodified": "2026-12-06T14:21:05.000Z"
+    },
+    "70283": {
+      "taxonid": 70283,
+      "taxonname": "Schoenoplectus pungens",
+      "highertaxonid": 7633,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-07T10:23:05.000Z",
+      "recdatemodified": "2026-12-07T10:23:05.000Z"
+    },
     "53112": {
       "taxonid": 53112,
       "taxonname": "Elaphrini indet.",
@@ -380384,6 +380408,54 @@
       "taxagroupid": "VPL",
       "recdatecreated": "2026-11-27T16:06:52.000Z",
       "recdatemodified": "2026-11-27T16:06:52.000Z"
+    },
+    "70242": {
+      "taxonid": 70242,
+      "taxonname": "Paramerina",
+      "highertaxonid": 27839,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-11-30T15:31:13.000Z",
+      "recdatemodified": "2026-11-30T15:31:13.000Z"
+    },
+    "70244": {
+      "taxonid": 70244,
+      "taxonname": "Tanytarsus with spur",
+      "highertaxonid": 22886,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-12-01T08:49:01.000Z",
+      "recdatemodified": "2026-12-01T08:49:01.000Z"
+    },
+    "70251": {
+      "taxonid": 70251,
+      "taxonname": "Georthocladius/Pseudosmittia",
+      "highertaxonid": 47141,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-12-02T09:55:06.000Z",
+      "recdatemodified": "2026-12-02T09:55:06.000Z"
+    },
+    "70257": {
+      "taxonid": 70257,
+      "taxonname": "Phleum pratense",
+      "highertaxonid": 36988,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-04T19:03:21.000Z",
+      "recdatemodified": "2026-12-04T19:03:21.000Z"
+    },
+    "70259": {
+      "taxonid": 70259,
+      "taxonname": "Pteronura",
+      "highertaxonid": 70258,
+      "taxagroupid": "MAM",
+      "recdatecreated": "2026-12-05T03:01:37.000Z",
+      "recdatemodified": "2026-12-05T03:01:37.000Z"
+    },
+    "70284": {
+      "taxonid": 70284,
+      "taxonname": "Scirpus pungens",
+      "highertaxonid": 4837,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-07T10:42:46.000Z",
+      "recdatemodified": "2026-12-07T10:42:46.000Z"
     },
     "53158": {
       "taxonid": 53158,
@@ -380513,14 +380585,6 @@
       "recdatecreated": "2025-05-16T18:05:36.000Z",
       "recdatemodified": "2025-05-16T18:05:36.000Z"
     },
-    "70148": {
-      "taxonid": 70148,
-      "taxonname": "Drepanocladus cossonii",
-      "highertaxonid": 23903,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-21T10:37:04.000Z",
-      "recdatemodified": "2026-11-21T10:37:04.000Z"
-    },
     "53185": {
       "taxonid": 53185,
       "taxonname": "Trechoblemus",
@@ -380577,6 +380641,14 @@
       "recdatecreated": "2026-11-27T16:18:50.000Z",
       "recdatemodified": "2026-11-27T16:18:50.000Z"
     },
+    "70245": {
+      "taxonid": 70245,
+      "taxonname": "Gillotia",
+      "highertaxonid": 30546,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-12-01T08:50:16.000Z",
+      "recdatemodified": "2026-12-01T08:50:16.000Z"
+    },
     "53194": {
       "taxonid": 53194,
       "taxonname": "Trechus (S.L.)",
@@ -380616,6 +380688,30 @@
       "taxagroupid": "INS",
       "recdatecreated": "2025-05-16T18:06:42.000Z",
       "recdatemodified": "2025-05-16T18:06:42.000Z"
+    },
+    "5411": {
+      "taxonid": 5411,
+      "taxonname": "cf. Penium (type 333, HdV)",
+      "highertaxonid": 38608,
+      "taxagroupid": "ALG",
+      "recdatecreated": "2013-01-01T00:00:00.000Z",
+      "recdatemodified": "2026-12-02T13:15:07.000Z"
+    },
+    "70260": {
+      "taxonid": 70260,
+      "taxonname": "Pteronura brasiliensis",
+      "highertaxonid": 70259,
+      "taxagroupid": "MAM",
+      "recdatecreated": "2026-12-05T03:03:01.000Z",
+      "recdatemodified": "2026-12-05T03:03:01.000Z"
+    },
+    "70285": {
+      "taxonid": 70285,
+      "taxonname": "Carduus nutans",
+      "highertaxonid": 2460,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-07T10:48:53.000Z",
+      "recdatemodified": "2026-12-07T10:48:53.000Z"
     },
     "53206": {
       "taxonid": 53206,
@@ -380673,14 +380769,6 @@
       "recdatecreated": "2025-05-16T18:08:18.000Z",
       "recdatemodified": "2025-05-16T18:08:18.000Z"
     },
-    "70149": {
-      "taxonid": 70149,
-      "taxonname": "Drepanocladus exannulatus",
-      "highertaxonid": 23903,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-21T10:54:01.000Z",
-      "recdatemodified": "2026-11-21T10:54:01.000Z"
-    },
     "70174": {
       "taxonid": 70174,
       "taxonname": "Leontodon sp.",
@@ -380704,6 +380792,38 @@
       "taxagroupid": "BRY",
       "recdatecreated": "2026-11-26T13:41:17.000Z",
       "recdatemodified": "2026-11-26T13:41:17.000Z"
+    },
+    "70246": {
+      "taxonid": 70246,
+      "taxonname": "Micropsectra insignilobus/M. radialis-type",
+      "highertaxonid": 22879,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-12-01T15:20:51.000Z",
+      "recdatemodified": "2026-12-01T15:20:51.000Z"
+    },
+    "70252": {
+      "taxonid": 70252,
+      "taxonname": "Desmidiaceae (type 332, HdV)",
+      "highertaxonid": 21590,
+      "taxagroupid": "ALG",
+      "recdatecreated": "2026-12-02T13:19:37.000Z",
+      "recdatemodified": "2026-12-02T13:20:01.000Z"
+    },
+    "70261": {
+      "taxonid": 70261,
+      "taxonname": "Chelonoidis",
+      "highertaxonid": 14696,
+      "taxagroupid": "HRP",
+      "recdatecreated": "2026-12-05T03:39:51.000Z",
+      "recdatemodified": "2026-12-05T03:39:51.000Z"
+    },
+    "70286": {
+      "taxonid": 70286,
+      "taxonname": "Knautia dipsacifolia",
+      "highertaxonid": 2685,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-07T10:56:42.000Z",
+      "recdatemodified": "2026-12-07T10:56:42.000Z"
     },
     "53246": {
       "taxonid": 53246,
@@ -380737,14 +380857,6 @@
       "recdatecreated": "2025-05-17T19:19:20.000Z",
       "recdatemodified": "2025-05-17T19:19:20.000Z"
     },
-    "70150": {
-      "taxonid": 70150,
-      "taxonname": "Drepanocladus exannulatus/D. fluitans",
-      "highertaxonid": 23903,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-21T10:56:07.000Z",
-      "recdatemodified": "2026-11-21T10:57:39.000Z"
-    },
     "53289": {
       "taxonid": 53289,
       "taxonname": "Bembidion (Cillenus)",
@@ -380777,6 +380889,14 @@
       "recdatecreated": "2026-11-26T13:42:13.000Z",
       "recdatemodified": "2026-11-26T13:42:13.000Z"
     },
+    "70247": {
+      "taxonid": 70247,
+      "taxonname": "Parakiefferiella type L",
+      "highertaxonid": 32216,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-12-01T15:23:18.000Z",
+      "recdatemodified": "2026-12-01T15:23:18.000Z"
+    },
     "53294": {
       "taxonid": 53294,
       "taxonname": "Bembidion (Semicampa)",
@@ -380784,6 +380904,22 @@
       "taxagroupid": "INS",
       "recdatecreated": "2025-05-16T18:15:47.000Z",
       "recdatemodified": "2025-05-16T18:15:47.000Z"
+    },
+    "70253": {
+      "taxonid": 70253,
+      "taxonname": "Mougeotia sp. (type 313, HdV)",
+      "highertaxonid": 38617,
+      "taxagroupid": "ALG",
+      "recdatecreated": "2026-12-02T13:25:03.000Z",
+      "recdatemodified": "2026-12-02T13:25:03.000Z"
+    },
+    "70262": {
+      "taxonid": 70262,
+      "taxonname": "Chelonoidis denticulatus",
+      "highertaxonid": 70261,
+      "taxagroupid": "HRP",
+      "recdatecreated": "2026-12-05T03:42:56.000Z",
+      "recdatemodified": "2026-12-05T03:42:56.000Z"
     },
     "53302": {
       "taxonid": 53302,
@@ -380881,14 +381017,6 @@
       "recdatecreated": "2025-05-16T18:19:54.000Z",
       "recdatemodified": "2025-05-16T18:19:54.000Z"
     },
-    "70151": {
-      "taxonid": 70151,
-      "taxonname": "Drepanocladus fluitans",
-      "highertaxonid": 23903,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-21T10:57:18.000Z",
-      "recdatemodified": "2026-11-21T10:57:18.000Z"
-    },
     "53338": {
       "taxonid": 53338,
       "taxonname": "Bembidion (Philochthus)",
@@ -380920,6 +381048,30 @@
       "taxagroupid": "BRY",
       "recdatecreated": "2026-11-26T13:43:46.000Z",
       "recdatemodified": "2026-11-26T13:43:46.000Z"
+    },
+    "70248": {
+      "taxonid": 70248,
+      "taxonname": "Nilothauma",
+      "highertaxonid": 30546,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-12-01T18:19:18.000Z",
+      "recdatemodified": "2026-12-01T18:19:18.000Z"
+    },
+    "70254": {
+      "taxonid": 70254,
+      "taxonname": "Thecaphora sp. (type 364, HdV)",
+      "highertaxonid": 1490,
+      "taxagroupid": "FUN",
+      "recdatecreated": "2026-12-02T13:33:02.000Z",
+      "recdatemodified": "2026-12-02T13:33:02.000Z"
+    },
+    "70263": {
+      "taxonid": 70263,
+      "taxonname": "Lycalopex",
+      "highertaxonid": 5910,
+      "taxagroupid": "MAM",
+      "recdatecreated": "2026-12-05T03:46:04.000Z",
+      "recdatemodified": "2026-12-05T03:46:04.000Z"
     },
     "53351": {
       "taxonid": 53351,
@@ -381233,14 +381385,6 @@
       "recdatecreated": "2025-05-16T18:25:18.000Z",
       "recdatemodified": "2025-05-16T18:25:18.000Z"
     },
-    "70152": {
-      "taxonid": 70152,
-      "taxonname": "Drepanocladus intermedius",
-      "highertaxonid": 23903,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-21T11:00:29.000Z",
-      "recdatemodified": "2026-11-21T11:00:29.000Z"
-    },
     "70177": {
       "taxonid": 70177,
       "taxonname": "Leucodon sciuroides",
@@ -381249,13 +381393,29 @@
       "recdatecreated": "2026-11-22T19:06:43.000Z",
       "recdatemodified": "2026-11-22T19:06:43.000Z"
     },
-    "70206": {
-      "taxonid": 70206,
-      "taxonname": "Thuidium philibertii",
-      "highertaxonid": 68297,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-26T13:49:03.000Z",
-      "recdatemodified": "2026-11-26T13:49:03.000Z"
+    "70249": {
+      "taxonid": 70249,
+      "taxonname": "Psectrocladius (Monopsectrocladius) calcaratus-type",
+      "highertaxonid": 23288,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-12-01T18:21:49.000Z",
+      "recdatemodified": "2026-12-01T18:21:49.000Z"
+    },
+    "70255": {
+      "taxonid": 70255,
+      "taxonname": "Allopsectrocladius/Mesopsectrocladius",
+      "highertaxonid": 23288,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-12-02T14:46:03.000Z",
+      "recdatemodified": "2026-12-02T14:46:03.000Z"
+    },
+    "70264": {
+      "taxonid": 70264,
+      "taxonname": "Lycalopex gymnocercus",
+      "highertaxonid": 70263,
+      "taxagroupid": "MAM",
+      "recdatecreated": "2026-12-05T03:46:55.000Z",
+      "recdatemodified": "2026-12-05T03:46:55.000Z"
     },
     "53435": {
       "taxonid": 53435,
@@ -381313,22 +381473,6 @@
       "recdatecreated": "2025-05-16T18:28:06.000Z",
       "recdatemodified": "2025-05-16T18:28:06.000Z"
     },
-    "70153": {
-      "taxonid": 70153,
-      "taxonname": "Drepanocladus vernicosus",
-      "highertaxonid": 23903,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-21T11:03:50.000Z",
-      "recdatemodified": "2026-11-21T11:03:50.000Z"
-    },
-    "70178": {
-      "taxonid": 70178,
-      "taxonname": "Leskeella",
-      "highertaxonid": 69355,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-22T19:10:39.000Z",
-      "recdatemodified": "2026-11-22T19:10:39.000Z"
-    },
     "70207": {
       "taxonid": 70207,
       "taxonname": "Ulota crispa",
@@ -381336,6 +381480,14 @@
       "taxagroupid": "BRY",
       "recdatecreated": "2026-11-26T13:54:05.000Z",
       "recdatemodified": "2026-11-26T13:54:05.000Z"
+    },
+    "70265": {
+      "taxonid": 70265,
+      "taxonname": "Scelidodon",
+      "highertaxonid": 6905,
+      "taxagroupid": "MAM",
+      "recdatecreated": "2026-12-05T03:48:39.000Z",
+      "recdatemodified": "2026-12-05T03:48:39.000Z"
     },
     "53454": {
       "taxonid": 53454,
@@ -381553,14 +381705,6 @@
       "recdatecreated": "2026-11-21T14:58:12.000Z",
       "recdatemodified": "2026-11-21T14:58:12.000Z"
     },
-    "70179": {
-      "taxonid": 70179,
-      "taxonname": "Leskeella nervosa",
-      "highertaxonid": 70178,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-22T19:12:23.000Z",
-      "recdatemodified": "2026-11-22T19:12:23.000Z"
-    },
     "70208": {
       "taxonid": 70208,
       "taxonname": "Zygodon",
@@ -381568,6 +381712,14 @@
       "taxagroupid": "BRY",
       "recdatecreated": "2026-11-26T13:56:16.000Z",
       "recdatemodified": "2026-11-26T13:56:16.000Z"
+    },
+    "70266": {
+      "taxonid": 70266,
+      "taxonname": "Morenelaphus brachyceros",
+      "highertaxonid": 13484,
+      "taxagroupid": "MAM",
+      "recdatecreated": "2026-12-05T03:50:06.000Z",
+      "recdatemodified": "2026-12-05T03:50:06.000Z"
     },
     "53540": {
       "taxonid": 53540,
@@ -381681,6 +381833,14 @@
       "recdatecreated": "2026-11-26T13:57:24.000Z",
       "recdatemodified": "2026-11-26T13:57:24.000Z"
     },
+    "70267": {
+      "taxonid": 70267,
+      "taxonname": "Lagostomus",
+      "highertaxonid": 6462,
+      "taxagroupid": "MAM",
+      "recdatecreated": "2026-12-05T04:11:21.000Z",
+      "recdatemodified": "2026-12-05T04:11:21.000Z"
+    },
     "53573": {
       "taxonid": 53573,
       "taxonname": "Sphodrus",
@@ -381760,6 +381920,14 @@
       "taxagroupid": "VPL",
       "recdatecreated": "2026-11-26T14:11:34.000Z",
       "recdatemodified": "2026-11-26T14:11:34.000Z"
+    },
+    "70268": {
+      "taxonid": 70268,
+      "taxonname": "Lagostomus maximus",
+      "highertaxonid": 70267,
+      "taxagroupid": "MAM",
+      "recdatecreated": "2026-12-05T04:12:41.000Z",
+      "recdatemodified": "2026-12-05T04:12:41.000Z"
     },
     "53613": {
       "taxonid": 53613,
@@ -381897,6 +382065,14 @@
       "recdatecreated": "2026-11-26T14:17:15.000Z",
       "recdatemodified": "2026-11-26T14:17:15.000Z"
     },
+    "70269": {
+      "taxonid": 70269,
+      "taxonname": "Palustriella commutata",
+      "highertaxonid": 69330,
+      "taxagroupid": "BRY",
+      "recdatecreated": "2026-12-05T09:16:50.000Z",
+      "recdatemodified": "2026-12-05T09:16:50.000Z"
+    },
     "53689": {
       "taxonid": 53689,
       "taxonname": "Callistus",
@@ -381984,6 +382160,14 @@
       "taxagroupid": "VPL",
       "recdatecreated": "2017-09-12T13:29:47.000Z",
       "recdatemodified": "2026-11-26T14:30:52.000Z"
+    },
+    "70270": {
+      "taxonid": 70270,
+      "taxonname": "Scorpidium cossonii",
+      "highertaxonid": 30732,
+      "taxagroupid": "BRY",
+      "recdatecreated": "2026-12-05T09:25:23.000Z",
+      "recdatemodified": "2026-12-05T09:25:23.000Z"
     },
     "53713": {
       "taxonid": 53713,
@@ -382169,14 +382353,6 @@
       "recdatecreated": "2025-05-16T18:59:28.000Z",
       "recdatemodified": "2025-05-16T18:59:28.000Z"
     },
-    "70159": {
-      "taxonid": 70159,
-      "taxonname": "Eurhynchium hians",
-      "highertaxonid": 70158,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-21T15:11:25.000Z",
-      "recdatemodified": "2026-11-21T15:11:25.000Z"
-    },
     "53760": {
       "taxonid": 53760,
       "taxonname": "Calodromius",
@@ -382288,6 +382464,14 @@
       "taxagroupid": "VPL",
       "recdatecreated": "2026-11-26T14:38:06.000Z",
       "recdatemodified": "2026-11-26T14:38:06.000Z"
+    },
+    "70271": {
+      "taxonid": 70271,
+      "taxonname": "Warnstorfia exannulata",
+      "highertaxonid": 51939,
+      "taxagroupid": "BRY",
+      "recdatecreated": "2026-12-05T09:35:27.000Z",
+      "recdatemodified": "2026-12-05T09:35:27.000Z"
     },
     "53780": {
       "taxonid": 53780,
@@ -382408,6 +382592,14 @@
       "taxagroupid": "VPL",
       "recdatecreated": "2026-11-26T15:38:38.000Z",
       "recdatemodified": "2026-11-26T15:38:38.000Z"
+    },
+    "70272": {
+      "taxonid": 70272,
+      "taxonname": "Warnstorfia exannulata/W. fluitans",
+      "highertaxonid": 51939,
+      "taxagroupid": "BRY",
+      "recdatecreated": "2026-12-05T09:39:01.000Z",
+      "recdatemodified": "2026-12-05T09:39:01.000Z"
     },
     "53827": {
       "taxonid": 53827,
@@ -382625,6 +382817,14 @@
       "recdatecreated": "2026-11-26T15:43:11.000Z",
       "recdatemodified": "2026-11-26T15:43:11.000Z"
     },
+    "70273": {
+      "taxonid": 70273,
+      "taxonname": "Warnstorfia cf. W. fluitans",
+      "highertaxonid": null,
+      "taxagroupid": "BRY",
+      "recdatecreated": "2026-12-05T09:44:26.000Z",
+      "recdatemodified": "2026-12-05T09:44:26.000Z"
+    },
     "53907": {
       "taxonid": 53907,
       "taxonname": "Stictonectes",
@@ -382761,14 +382961,6 @@
       "recdatecreated": "2026-11-22T20:02:29.000Z",
       "recdatemodified": "2026-11-22T20:02:29.000Z"
     },
-    "70215": {
-      "taxonid": 70215,
-      "taxonname": "Taxiphyllum depressum",
-      "highertaxonid": 68312,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-26T15:50:16.000Z",
-      "recdatemodified": "2026-11-26T15:50:16.000Z"
-    },
     "53925": {
       "taxonid": 53925,
       "taxonname": "Deronectes (S.L.)",
@@ -382784,6 +382976,14 @@
       "taxagroupid": "INS",
       "recdatecreated": "2025-05-16T19:18:41.000Z",
       "recdatemodified": "2025-05-16T19:18:41.000Z"
+    },
+    "70274": {
+      "taxonid": 70274,
+      "taxonname": "Warnstorfia cf. W. exannulata",
+      "highertaxonid": null,
+      "taxagroupid": "BRY",
+      "recdatecreated": "2026-12-05T09:47:27.000Z",
+      "recdatemodified": "2026-12-05T09:47:27.000Z"
     },
     "53941": {
       "taxonid": 53941,
@@ -382889,6 +383089,14 @@
       "recdatecreated": "2026-11-26T15:55:09.000Z",
       "recdatemodified": "2026-11-26T15:55:09.000Z"
     },
+    "70275": {
+      "taxonid": 70275,
+      "taxonname": "Solanum villosum",
+      "highertaxonid": 1262,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-05T10:19:51.000Z",
+      "recdatemodified": "2026-12-05T10:19:51.000Z"
+    },
     "54006": {
       "taxonid": 54006,
       "taxonname": "Agabus/Ilybius",
@@ -382936,6 +383144,14 @@
       "taxagroupid": "BRY",
       "recdatecreated": "2026-11-26T15:56:20.000Z",
       "recdatemodified": "2026-11-26T15:56:20.000Z"
+    },
+    "70276": {
+      "taxonid": 70276,
+      "taxonname": "Carex muricata agg.",
+      "highertaxonid": 1297,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-05T19:55:13.000Z",
+      "recdatemodified": "2026-12-05T19:55:13.000Z"
     },
     "54036": {
       "taxonid": 54036,
@@ -383033,14 +383249,6 @@
       "recdatecreated": "2026-11-21T15:41:38.000Z",
       "recdatemodified": "2026-11-21T15:41:38.000Z"
     },
-    "70189": {
-      "taxonid": 70189,
-      "taxonname": "Neckera complanata",
-      "highertaxonid": 49439,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-22T20:14:58.000Z",
-      "recdatemodified": "2026-11-22T20:14:58.000Z"
-    },
     "70218": {
       "taxonid": 70218,
       "taxonname": "Sphagnum flexuosum",
@@ -383048,6 +383256,14 @@
       "taxagroupid": "BRY",
       "recdatecreated": "2026-11-26T15:57:26.000Z",
       "recdatemodified": "2026-11-26T15:57:26.000Z"
+    },
+    "70277": {
+      "taxonid": 70277,
+      "taxonname": "Eleocharis palustris agg.",
+      "highertaxonid": 3520,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-05T19:58:53.000Z",
+      "recdatemodified": "2026-12-05T19:58:53.000Z"
     },
     "54095": {
       "taxonid": 54095,
@@ -383112,6 +383328,14 @@
       "taxagroupid": "VPL",
       "recdatecreated": "2026-11-26T16:07:22.000Z",
       "recdatemodified": "2026-11-26T16:07:22.000Z"
+    },
+    "70278": {
+      "taxonid": 70278,
+      "taxonname": "Glechoma hederacea agg.",
+      "highertaxonid": 47253,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-05T20:01:30.000Z",
+      "recdatemodified": "2026-12-05T20:01:30.000Z"
     },
     "54155": {
       "taxonid": 54155,
@@ -383225,6 +383449,14 @@
       "recdatecreated": "2026-11-26T16:08:42.000Z",
       "recdatemodified": "2026-11-26T16:08:42.000Z"
     },
+    "70279": {
+      "taxonid": 70279,
+      "taxonname": "Lotus corniculatus/L. pedunculatus",
+      "highertaxonid": 2904,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-05T20:09:26.000Z",
+      "recdatemodified": "2026-12-05T20:09:26.000Z"
+    },
     "54187": {
       "taxonid": 54187,
       "taxonname": "Helophorus (Empleurus)",
@@ -383249,14 +383481,6 @@
       "recdatecreated": "2025-05-18T04:21:54.000Z",
       "recdatemodified": "2025-05-18T16:34:32.000Z"
     },
-    "70192": {
-      "taxonid": 70192,
-      "taxonname": "Oxycoccus",
-      "highertaxonid": 9125,
-      "taxagroupid": "VPL",
-      "recdatecreated": "2026-11-22T20:24:02.000Z",
-      "recdatemodified": "2026-11-22T20:24:02.000Z"
-    },
     "70221": {
       "taxonid": 70221,
       "taxonname": "Solidago virgaurea var. minuta",
@@ -383264,6 +383488,14 @@
       "taxagroupid": "VPL",
       "recdatecreated": "2026-11-26T16:11:16.000Z",
       "recdatemodified": "2026-11-26T16:11:16.000Z"
+    },
+    "70280": {
+      "taxonid": 70280,
+      "taxonname": "Potamogeton pusillus agg.",
+      "highertaxonid": 517,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-05T20:26:36.000Z",
+      "recdatemodified": "2026-12-05T20:26:36.000Z"
     },
     "54237": {
       "taxonid": 54237,
@@ -383337,13 +383569,13 @@
       "recdatecreated": "2025-05-16T23:37:48.000Z",
       "recdatemodified": "2025-05-16T23:37:48.000Z"
     },
-    "70222": {
-      "taxonid": 70222,
-      "taxonname": "Solanum luteum",
-      "highertaxonid": 1262,
+    "70281": {
+      "taxonid": 70281,
+      "taxonname": "Rubus fruticosus agg.",
+      "highertaxonid": 267,
       "taxagroupid": "VPL",
-      "recdatecreated": "2026-11-26T16:14:26.000Z",
-      "recdatemodified": "2026-11-26T16:14:26.000Z"
+      "recdatecreated": "2026-12-05T20:29:25.000Z",
+      "recdatemodified": "2026-12-05T20:29:25.000Z"
     },
     "54290": {
       "taxonid": 54290,
@@ -383440,14 +383672,6 @@
       "taxagroupid": "INS",
       "recdatecreated": "2025-05-16T23:45:28.000Z",
       "recdatemodified": "2025-05-16T23:45:28.000Z"
-    },
-    "70223": {
-      "taxonid": 70223,
-      "taxonname": "Scirpus hudsonianus",
-      "highertaxonid": 4837,
-      "taxagroupid": "VPL",
-      "recdatecreated": "2026-11-26T16:21:10.000Z",
-      "recdatemodified": "2026-11-26T16:21:10.000Z"
     },
     "54357": {
       "taxonid": 54357,
@@ -383840,14 +384064,6 @@
       "taxagroupid": "INS",
       "recdatecreated": "2025-05-16T23:51:29.000Z",
       "recdatemodified": "2025-05-16T23:51:29.000Z"
-    },
-    "70224": {
-      "taxonid": 70224,
-      "taxonname": "Scirpus cf. S. lacustris",
-      "highertaxonid": 4837,
-      "taxagroupid": "VPL",
-      "recdatecreated": "2026-11-26T16:53:28.000Z",
-      "recdatemodified": "2026-11-26T16:53:28.000Z"
     },
     "54431": {
       "taxonid": 54431,
@@ -385000,14 +385216,6 @@
       "taxagroupid": "INS",
       "recdatecreated": "2025-05-17T00:15:24.000Z",
       "recdatemodified": "2025-05-17T00:15:24.000Z"
-    },
-    "70230": {
-      "taxonid": 70230,
-      "taxonname": "Potamogeton plantagineus",
-      "highertaxonid": 517,
-      "taxagroupid": "VPL",
-      "recdatecreated": "2026-11-26T21:30:12.000Z",
-      "recdatemodified": "2026-11-26T21:30:12.000Z"
     },
     "54720": {
       "taxonid": 54720,
@@ -466705,6 +466913,14 @@
       "recdatecreated": "2026-03-16T17:37:02.000Z",
       "recdatemodified": "2026-04-14T12:53:59.000Z"
     },
+    "68939": {
+      "taxonid": 68939,
+      "taxonname": "Micropsectra pallidula-type",
+      "highertaxonid": 22879,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:37:08.000Z",
+      "recdatemodified": "2026-11-30T15:29:06.000Z"
+    },
     "68964": {
       "taxonid": 68964,
       "taxonname": "Tanytarsus chinyensis-type",
@@ -466868,14 +467084,6 @@
     "68938": {
       "taxonid": 68938,
       "taxonname": "Micropsectra junci-type",
-      "highertaxonid": 22879,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:37:08.000Z",
-      "recdatemodified": "2026-03-16T17:42:55.000Z"
-    },
-    "68939": {
-      "taxonid": 68939,
-      "taxonname": "Microspectra pallidula-type",
       "highertaxonid": 22879,
       "taxagroupid": "INS",
       "recdatecreated": "2026-03-16T17:37:08.000Z",

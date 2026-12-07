@@ -3040,6 +3040,36 @@
     ]
   },
   {
+    "valid_id": 32505,
+    "valid_name": "Drepanocladus cf. D. exannulatus",
+    "taxagroupid": "BRY",
+    "synonyms": [
+      {
+        "invalid_id": 70274,
+        "invalid_name": "Warnstorfia cf. W. exannulata",
+        "synonymtypeid": 2,
+        "synonymtype": "nomenclatural, homotypic, or objective synonym",
+        "recdatecreated": "2026-12-05T09:47:28.000Z",
+        "recdatemodified": "2026-12-05T09:47:28.000Z"
+      }
+    ]
+  },
+  {
+    "valid_id": 32782,
+    "valid_name": "Drepanocladus cf. D. fluitans",
+    "taxagroupid": "BRY",
+    "synonyms": [
+      {
+        "invalid_id": 70273,
+        "invalid_name": "Warnstorfia cf. W. fluitans",
+        "synonymtypeid": 2,
+        "synonymtype": "nomenclatural, homotypic, or objective synonym",
+        "recdatecreated": "2026-12-05T09:44:27.000Z",
+        "recdatemodified": "2026-12-05T09:44:27.000Z"
+      }
+    ]
+  },
+  {
     "valid_id": 5080,
     "valid_name": "Encalypta rhaptocarpa",
     "taxagroupid": "BRY",
