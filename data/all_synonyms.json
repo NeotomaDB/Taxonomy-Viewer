@@ -16076,6 +16076,36 @@
     ]
   },
   {
+    "valid_id": 70324,
+    "valid_name": "Fabaeformiscandona distincta",
+    "taxagroupid": "OST",
+    "synonyms": [
+      {
+        "invalid_id": 14459,
+        "invalid_name": "Candona distincta",
+        "synonymtypeid": 2,
+        "synonymtype": "nomenclatural, homotypic, or objective synonym",
+        "recdatecreated": "2026-12-14T15:58:29.000Z",
+        "recdatemodified": "2026-12-14T15:58:29.000Z"
+      }
+    ]
+  },
+  {
+    "valid_id": 49460,
+    "valid_name": "Fabaeformiscandona harmsworthi",
+    "taxagroupid": "OST",
+    "synonyms": [
+      {
+        "invalid_id": 70323,
+        "invalid_name": "Candona rectangulata",
+        "synonymtypeid": 1,
+        "synonymtype": "taxonomic, heterotypic, or subjective synonym",
+        "recdatecreated": "2026-12-11T07:42:09.000Z",
+        "recdatemodified": "2026-12-11T07:42:09.000Z"
+      }
+    ]
+  },
+  {
     "valid_id": 50625,
     "valid_name": "Fabaeformiscandona lapponica",
     "taxagroupid": "OST",
@@ -16102,6 +16132,21 @@
         "synonymtype": "nomenclatural, homotypic, or objective synonym",
         "recdatecreated": "2023-04-20T08:29:37.000Z",
         "recdatemodified": "2023-04-20T08:29:37.000Z"
+      }
+    ]
+  },
+  {
+    "valid_id": 14486,
+    "valid_name": "Fabaeformiscandona rawsoni",
+    "taxagroupid": "OST",
+    "synonyms": [
+      {
+        "invalid_id": 50217,
+        "invalid_name": "Fabaeformiscandona obtusa",
+        "synonymtypeid": 1,
+        "synonymtype": "taxonomic, heterotypic, or subjective synonym",
+        "recdatecreated": "2026-12-14T09:32:28.000Z",
+        "recdatemodified": "2026-12-14T09:32:28.000Z"
       }
     ]
   },
@@ -16136,6 +16181,21 @@
     ]
   },
   {
+    "valid_id": 70368,
+    "valid_name": "Fabaeformiscandona wedgwoodii",
+    "taxagroupid": "OST",
+    "synonyms": [
+      {
+        "invalid_id": 70369,
+        "invalid_name": "Candona wedgwoodii",
+        "synonymtypeid": 2,
+        "synonymtype": "nomenclatural, homotypic, or objective synonym",
+        "recdatecreated": "2026-12-13T11:14:48.000Z",
+        "recdatemodified": "2026-12-13T11:14:48.000Z"
+      }
+    ]
+  },
+  {
     "valid_id": 50711,
     "valid_name": "Hartiella dudichi",
     "taxagroupid": "OST",
@@ -16162,6 +16222,21 @@
         "synonymtype": "taxonomic, heterotypic, or subjective synonym",
         "recdatecreated": "2023-04-26T06:35:04.000Z",
         "recdatemodified": "2023-04-26T06:35:04.000Z"
+      }
+    ]
+  },
+  {
+    "valid_id": 50087,
+    "valid_name": "Herpetocypris helenae",
+    "taxagroupid": "OST",
+    "synonyms": [
+      {
+        "invalid_id": 70367,
+        "invalid_name": "Herpetocypris palpiger",
+        "synonymtypeid": 1,
+        "synonymtype": "taxonomic, heterotypic, or subjective synonym",
+        "recdatecreated": "2026-12-13T09:18:51.000Z",
+        "recdatemodified": "2026-12-13T09:18:51.000Z"
       }
     ]
   },
@@ -16406,6 +16481,21 @@
         "synonymtype": "taxonomic, heterotypic, or subjective synonym: genus merged into another genus",
         "recdatecreated": "2022-10-28T16:36:50.000Z",
         "recdatemodified": "2022-10-28T16:36:50.000Z"
+      }
+    ]
+  },
+  {
+    "valid_id": 14601,
+    "valid_name": "Limnocythere friabilis",
+    "taxagroupid": "OST",
+    "synonyms": [
+      {
+        "invalid_id": 70371,
+        "invalid_name": "Limnocythere suessenbornensis",
+        "synonymtypeid": 1,
+        "synonymtype": "taxonomic, heterotypic, or subjective synonym",
+        "recdatecreated": "2026-12-13T11:30:12.000Z",
+        "recdatemodified": "2026-12-13T11:30:12.000Z"
       }
     ]
   },

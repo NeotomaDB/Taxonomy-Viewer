@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T11:00:10+00:00",
-  "since": "2026-11-07",
+  "generated_at": "2026-12-14T16:54:00+00:00",
+  "since": "2026-11-14",
   "counts": {
-    "new": 186,
-    "modified": 43,
-    "total": 229
+    "new": 235,
+    "modified": 25,
+    "total": 260
   },
   "new": [
     {
@@ -67,296 +67,6 @@
         "Mougeotia",
         "Mougeotia sp.",
         "Mougeotia sp. (type 313, HdV)"
-      ]
-    },
-    {
-      "taxonid": 70102,
-      "taxonname": "Anomodon",
-      "highertaxonid": 70101,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-13T14:55:31.000Z",
-      "recdatemodified": "2026-11-13T14:55:31.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        1168,
-        29966,
-        659,
-        29967,
-        29968,
-        70101,
-        70102
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Bryophyta",
-        "Bryophytina",
-        "Bryopsida",
-        "Bryidae",
-        "Hypnales",
-        "Anomodontaceae",
-        "Anomodon"
-      ]
-    },
-    {
-      "taxonid": 70103,
-      "taxonname": "Anomodon viticulosus",
-      "highertaxonid": 70102,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-13T14:57:27.000Z",
-      "recdatemodified": "2026-11-13T14:57:27.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        1168,
-        29966,
-        659,
-        29967,
-        29968,
-        70101,
-        70102,
-        70103
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Bryophyta",
-        "Bryophytina",
-        "Bryopsida",
-        "Bryidae",
-        "Hypnales",
-        "Anomodontaceae",
-        "Anomodon",
-        "Anomodon viticulosus"
-      ]
-    },
-    {
-      "taxonid": 70101,
-      "taxonname": "Anomodontaceae",
-      "highertaxonid": 29968,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-13T14:53:26.000Z",
-      "recdatemodified": "2026-11-13T14:53:26.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        1168,
-        29966,
-        659,
-        29967,
-        29968,
-        70101
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Bryophyta",
-        "Bryophytina",
-        "Bryopsida",
-        "Bryidae",
-        "Hypnales",
-        "Anomodontaceae"
-      ]
-    },
-    {
-      "taxonid": 70107,
-      "taxonname": "Antitrichia",
-      "highertaxonid": 70106,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-13T15:27:24.000Z",
-      "recdatemodified": "2026-11-13T15:27:24.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        1168,
-        29966,
-        659,
-        29967,
-        29968,
-        70106,
-        70107
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Bryophyta",
-        "Bryophytina",
-        "Bryopsida",
-        "Bryidae",
-        "Hypnales",
-        "Antitrichiaceae",
-        "Antitrichia"
-      ]
-    },
-    {
-      "taxonid": 70108,
-      "taxonname": "Antitrichia curtipendula",
-      "highertaxonid": 70107,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-13T15:28:54.000Z",
-      "recdatemodified": "2026-11-13T15:28:54.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        1168,
-        29966,
-        659,
-        29967,
-        29968,
-        70106,
-        70107,
-        70108
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Bryophyta",
-        "Bryophytina",
-        "Bryopsida",
-        "Bryidae",
-        "Hypnales",
-        "Antitrichiaceae",
-        "Antitrichia",
-        "Antitrichia curtipendula"
-      ]
-    },
-    {
-      "taxonid": 70106,
-      "taxonname": "Antitrichiaceae",
-      "highertaxonid": 29968,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-13T15:25:50.000Z",
-      "recdatemodified": "2026-11-13T15:25:50.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        1168,
-        29966,
-        659,
-        29967,
-        29968,
-        70106
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Bryophyta",
-        "Bryophytina",
-        "Bryopsida",
-        "Bryidae",
-        "Hypnales",
-        "Antitrichiaceae"
-      ]
-    },
-    {
-      "taxonid": 70110,
-      "taxonname": "Brachytheciastrum",
-      "highertaxonid": 29969,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-14T08:07:08.000Z",
-      "recdatemodified": "2026-11-14T08:07:08.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        1168,
-        29966,
-        659,
-        29967,
-        29968,
-        29969,
-        70110
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Bryophyta",
-        "Bryophytina",
-        "Bryopsida",
-        "Bryidae",
-        "Hypnales",
-        "Brachytheciaceae",
-        "Brachytheciastrum"
-      ]
-    },
-    {
-      "taxonid": 70111,
-      "taxonname": "Brachytheciastrum velutinum",
-      "highertaxonid": 70110,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-14T08:08:19.000Z",
-      "recdatemodified": "2026-11-14T08:08:19.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        1168,
-        29966,
-        659,
-        29967,
-        29968,
-        29969,
-        70110,
-        70111
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Bryophyta",
-        "Bryophytina",
-        "Bryopsida",
-        "Bryidae",
-        "Hypnales",
-        "Brachytheciaceae",
-        "Brachytheciastrum",
-        "Brachytheciastrum velutinum"
       ]
     },
     {
@@ -433,44 +143,6 @@
         "Amblystegiaceae",
         "Calliergonella",
         "Calliergonella lindbergii"
-      ]
-    },
-    {
-      "taxonid": 70115,
-      "taxonname": "Campylium sp.",
-      "highertaxonid": 30708,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-14T10:03:36.000Z",
-      "recdatemodified": "2026-11-14T10:03:36.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        1168,
-        29966,
-        659,
-        29967,
-        29968,
-        23902,
-        30708,
-        70115
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Bryophyta",
-        "Bryophytina",
-        "Bryopsida",
-        "Bryidae",
-        "Hypnales",
-        "Amblystegiaceae",
-        "Campylium",
-        "Campylium sp."
       ]
     },
     {
@@ -956,6 +628,80 @@
       ]
     },
     {
+      "taxonid": 70290,
+      "taxonname": "Isothecium",
+      "highertaxonid": 70168,
+      "taxagroupid": "BRY",
+      "recdatecreated": "2026-12-07T12:46:38.000Z",
+      "recdatemodified": "2026-12-07T12:46:38.000Z",
+      "path_ids": [
+        32182,
+        9095,
+        33028,
+        33029,
+        33038,
+        1168,
+        29966,
+        659,
+        29967,
+        29968,
+        70168,
+        70290
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Plantae",
+        "Viridiplantae",
+        "Streptophyta",
+        "Embryophyta",
+        "Bryophyta",
+        "Bryophytina",
+        "Bryopsida",
+        "Bryidae",
+        "Hypnales",
+        "Lembophyllaceae",
+        "Isothecium"
+      ]
+    },
+    {
+      "taxonid": 70291,
+      "taxonname": "Isothecium myosuroides",
+      "highertaxonid": 70290,
+      "taxagroupid": "BRY",
+      "recdatecreated": "2026-12-07T12:47:27.000Z",
+      "recdatemodified": "2026-12-07T12:47:27.000Z",
+      "path_ids": [
+        32182,
+        9095,
+        33028,
+        33029,
+        33038,
+        1168,
+        29966,
+        659,
+        29967,
+        29968,
+        70168,
+        70290,
+        70291
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Plantae",
+        "Viridiplantae",
+        "Streptophyta",
+        "Embryophyta",
+        "Bryophyta",
+        "Bryophytina",
+        "Bryopsida",
+        "Bryidae",
+        "Hypnales",
+        "Lembophyllaceae",
+        "Isothecium",
+        "Isothecium myosuroides"
+      ]
+    },
+    {
       "taxonid": 70168,
       "taxonname": "Lembophyllaceae",
       "highertaxonid": 29968,
@@ -1250,6 +996,44 @@
       ]
     },
     {
+      "taxonid": 70294,
+      "taxonname": "Plagiomnium affine agg.",
+      "highertaxonid": 46175,
+      "taxagroupid": "BRY",
+      "recdatecreated": "2026-12-07T13:14:22.000Z",
+      "recdatemodified": "2026-12-07T13:14:22.000Z",
+      "path_ids": [
+        32182,
+        9095,
+        33028,
+        33029,
+        33038,
+        1168,
+        29966,
+        659,
+        29967,
+        1164,
+        30724,
+        46175,
+        70294
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Plantae",
+        "Viridiplantae",
+        "Streptophyta",
+        "Embryophyta",
+        "Bryophyta",
+        "Bryophytina",
+        "Bryopsida",
+        "Bryidae",
+        "Bryales",
+        "Mniaceae",
+        "Plagiomnium",
+        "Plagiomnium affine agg."
+      ]
+    },
+    {
       "taxonid": 70200,
       "taxonname": "Plagiomnium elatum",
       "highertaxonid": 46175,
@@ -1397,154 +1181,6 @@
         "Polytrichaceae",
         "Polytrichum",
         "Polytrichum formosum"
-      ]
-    },
-    {
-      "taxonid": 70104,
-      "taxonname": "Pseudanomodon",
-      "highertaxonid": 49438,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-13T15:00:41.000Z",
-      "recdatemodified": "2026-11-13T15:00:41.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        1168,
-        29966,
-        659,
-        29967,
-        29968,
-        49438,
-        70104
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Bryophyta",
-        "Bryophytina",
-        "Bryopsida",
-        "Bryidae",
-        "Hypnales",
-        "Neckeraceae",
-        "Pseudanomodon"
-      ]
-    },
-    {
-      "taxonid": 70105,
-      "taxonname": "Pseudanomodon attenuatus",
-      "highertaxonid": 70104,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-13T15:01:30.000Z",
-      "recdatemodified": "2026-11-13T15:01:30.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        1168,
-        29966,
-        659,
-        29967,
-        29968,
-        49438,
-        70104,
-        70105
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Bryophyta",
-        "Bryophytina",
-        "Bryopsida",
-        "Bryidae",
-        "Hypnales",
-        "Neckeraceae",
-        "Pseudanomodon",
-        "Pseudanomodon attenuatus"
-      ]
-    },
-    {
-      "taxonid": 70112,
-      "taxonname": "Ptychostomum",
-      "highertaxonid": 29987,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-14T08:14:59.000Z",
-      "recdatemodified": "2026-11-14T08:14:59.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        1168,
-        29966,
-        659,
-        29967,
-        1164,
-        29987,
-        70112
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Bryophyta",
-        "Bryophytina",
-        "Bryopsida",
-        "Bryidae",
-        "Bryales",
-        "Bryaceae",
-        "Ptychostomum"
-      ]
-    },
-    {
-      "taxonid": 70113,
-      "taxonname": "Ptychostomum pseudotriquetrum",
-      "highertaxonid": 70112,
-      "taxagroupid": "BRY",
-      "recdatecreated": "2026-11-14T08:16:05.000Z",
-      "recdatemodified": "2026-11-14T08:16:05.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        1168,
-        29966,
-        659,
-        29967,
-        1164,
-        29987,
-        70112,
-        70113
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Bryophyta",
-        "Bryophytina",
-        "Bryopsida",
-        "Bryidae",
-        "Bryales",
-        "Bryaceae",
-        "Ptychostomum",
-        "Ptychostomum pseudotriquetrum"
       ]
     },
     {
@@ -1733,6 +1369,44 @@
         "Calliergonaceae",
         "Scorpidium",
         "Scorpidium cossonii"
+      ]
+    },
+    {
+      "taxonid": 70298,
+      "taxonname": "Scorpidium cossonii/S. revolvens",
+      "highertaxonid": 30732,
+      "taxagroupid": "BRY",
+      "recdatecreated": "2026-12-08T08:38:48.000Z",
+      "recdatemodified": "2026-12-08T08:38:48.000Z",
+      "path_ids": [
+        32182,
+        9095,
+        33028,
+        33029,
+        33038,
+        1168,
+        29966,
+        659,
+        29967,
+        29968,
+        28085,
+        30732,
+        70298
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Plantae",
+        "Viridiplantae",
+        "Streptophyta",
+        "Embryophyta",
+        "Bryophyta",
+        "Bryophytina",
+        "Bryopsida",
+        "Bryidae",
+        "Hypnales",
+        "Calliergonaceae",
+        "Scorpidium",
+        "Scorpidium cossonii/S. revolvens"
       ]
     },
     {
@@ -2080,35 +1754,533 @@
       ]
     },
     {
-      "taxonid": 70084,
-      "taxonname": "Arnium imitans-type",
-      "highertaxonid": 30475,
-      "taxagroupid": "FUN",
-      "recdatecreated": "2026-11-08T13:02:10.000Z",
-      "recdatemodified": "2026-11-08T13:02:10.000Z",
+      "taxonid": 70317,
+      "taxonname": "Amphora arcus var. sulcata",
+      "highertaxonid": 10347,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T22:55:42.000Z",
+      "recdatemodified": "2026-12-08T22:55:42.000Z",
       "path_ids": [
-        32182,
-        535,
-        10006,
-        21403,
-        23121,
-        23126,
-        9978,
-        23129,
-        30475,
-        70084
+        2054,
+        5396,
+        24597,
+        24600,
+        10347,
+        70317
       ],
       "path_names": [
-        "Eukaryota",
-        "Fungi",
-        "Ascomycota",
-        "Pezizomycotina",
-        "Sordariomycetes",
-        "Sordariomycetidae",
-        "Sordariales",
-        "Lasiosphaeriaceae",
-        "Arnium",
-        "Arnium imitans-type"
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Catenulaceae",
+        "Amphora",
+        "Amphora arcus var. sulcata"
+      ]
+    },
+    {
+      "taxonid": 70305,
+      "taxonname": "Amphora cymbamphora",
+      "highertaxonid": 10347,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T20:52:17.000Z",
+      "recdatemodified": "2026-12-08T20:52:17.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        24600,
+        10347,
+        70305
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Catenulaceae",
+        "Amphora",
+        "Amphora cymbamphora"
+      ]
+    },
+    {
+      "taxonid": 70309,
+      "taxonname": "Amphora margalefi var. lacustris",
+      "highertaxonid": 10347,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T21:25:14.000Z",
+      "recdatemodified": "2026-12-08T21:25:14.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        24600,
+        10347,
+        70309
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Catenulaceae",
+        "Amphora",
+        "Amphora margalefi var. lacustris"
+      ]
+    },
+    {
+      "taxonid": 70304,
+      "taxonname": "Amphora micrometra",
+      "highertaxonid": 10347,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T20:47:59.000Z",
+      "recdatemodified": "2026-12-08T20:47:59.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        24600,
+        10347,
+        70304
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Catenulaceae",
+        "Amphora",
+        "Amphora micrometra"
+      ]
+    },
+    {
+      "taxonid": 70313,
+      "taxonname": "Amphora ostrearia",
+      "highertaxonid": 10347,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T22:12:43.000Z",
+      "recdatemodified": "2026-12-08T22:12:43.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        24600,
+        10347,
+        70313
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Catenulaceae",
+        "Amphora",
+        "Amphora ostrearia"
+      ]
+    },
+    {
+      "taxonid": 70302,
+      "taxonname": "Amphora strigosa",
+      "highertaxonid": 10347,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T10:16:44.000Z",
+      "recdatemodified": "2026-12-08T10:16:44.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        24600,
+        10347,
+        70302
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Catenulaceae",
+        "Amphora",
+        "Amphora strigosa"
+      ]
+    },
+    {
+      "taxonid": 70312,
+      "taxonname": "Brachysira vitrea var. lanceolata",
+      "highertaxonid": 24396,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T22:02:10.000Z",
+      "recdatemodified": "2026-12-08T22:02:10.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        24605,
+        24396,
+        70312
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Brachysiraceae",
+        "Brachysira",
+        "Brachysira vitrea var. lanceolata"
+      ]
+    },
+    {
+      "taxonid": 70311,
+      "taxonname": "Chaetoceros wighamii",
+      "highertaxonid": 24403,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T21:40:07.000Z",
+      "recdatemodified": "2026-12-08T21:40:07.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24599,
+        24634,
+        24403,
+        70311
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Centrales",
+        "Chaetocerotaceae",
+        "Chaetoceros",
+        "Chaetoceros wighamii"
+      ]
+    },
+    {
+      "taxonid": 70303,
+      "taxonname": "Cymbella microcephala fo. microcephala",
+      "highertaxonid": 10529,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T10:27:43.000Z",
+      "recdatemodified": "2026-12-08T10:27:43.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        24608,
+        24416,
+        10529,
+        70303
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Cymbellaceae",
+        "Cymbella",
+        "Cymbella microcephala",
+        "Cymbella microcephala fo. microcephala"
+      ]
+    },
+    {
+      "taxonid": 70318,
+      "taxonname": "Diatoma elongatum var. tenue",
+      "highertaxonid": 24429,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T23:02:01.000Z",
+      "recdatemodified": "2026-12-08T23:02:01.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        24614,
+        24429,
+        70318
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Fragilariaceae",
+        "Diatoma",
+        "Diatoma elongatum var. tenue"
+      ]
+    },
+    {
+      "taxonid": 70319,
+      "taxonname": "Diploneis ovalis var. oblongella",
+      "highertaxonid": 24433,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T23:08:33.000Z",
+      "recdatemodified": "2026-12-08T23:08:33.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        24611,
+        24433,
+        70319
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Diploneidaceae",
+        "Diploneis",
+        "Diploneis ovalis var. oblongella"
+      ]
+    },
+    {
+      "taxonid": 70316,
+      "taxonname": "Gyrosigma spenceri var. exile",
+      "highertaxonid": 24538,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T22:53:22.000Z",
+      "recdatemodified": "2026-12-08T22:53:22.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        24622,
+        24538,
+        70316
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Pleurosigmataceae",
+        "Gyrosigma",
+        "Gyrosigma spenceri var. exile"
+      ]
+    },
+    {
+      "taxonid": 70314,
+      "taxonname": "Mastogloia baldjikiana",
+      "highertaxonid": 24506,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T22:33:36.000Z",
+      "recdatemodified": "2026-12-08T22:33:36.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        24617,
+        24506,
+        70314
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Mastogloiaceae",
+        "Mastogloia",
+        "Mastogloia baldjikiana"
+      ]
+    },
+    {
+      "taxonid": 70307,
+      "taxonname": "Navicula capitoradiata",
+      "highertaxonid": 22536,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T21:08:41.000Z",
+      "recdatemodified": "2026-12-08T21:08:41.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        22534,
+        22536,
+        70307
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Naviculaceae",
+        "Navicula",
+        "Navicula capitoradiata"
+      ]
+    },
+    {
+      "taxonid": 70308,
+      "taxonname": "Navicula cincta fo. minuta",
+      "highertaxonid": 22536,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T21:17:58.000Z",
+      "recdatemodified": "2026-12-08T21:17:58.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        22534,
+        22536,
+        70308
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Naviculaceae",
+        "Navicula",
+        "Navicula cincta fo. minuta"
+      ]
+    },
+    {
+      "taxonid": 70306,
+      "taxonname": "Navicula cruciculoides",
+      "highertaxonid": 22536,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T20:58:42.000Z",
+      "recdatemodified": "2026-12-08T20:58:42.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        22534,
+        22536,
+        70306
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Naviculaceae",
+        "Navicula",
+        "Navicula cruciculoides"
+      ]
+    },
+    {
+      "taxonid": 70299,
+      "taxonname": "Navicula elkab",
+      "highertaxonid": 22536,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T09:07:51.000Z",
+      "recdatemodified": "2026-12-08T09:07:51.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        22534,
+        22536,
+        70299
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Naviculaceae",
+        "Navicula",
+        "Navicula elkab"
+      ]
+    },
+    {
+      "taxonid": 70300,
+      "taxonname": "Navicula pseudocrassirostris",
+      "highertaxonid": 22536,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T09:20:41.000Z",
+      "recdatemodified": "2026-12-08T09:20:41.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        22534,
+        22536,
+        70300
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Naviculaceae",
+        "Navicula",
+        "Navicula pseudocrassirostris"
+      ]
+    },
+    {
+      "taxonid": 70310,
+      "taxonname": "Nitzschia apiculata",
+      "highertaxonid": 24521,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T21:31:14.000Z",
+      "recdatemodified": "2026-12-08T21:31:14.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        24603,
+        24521,
+        70310
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Bacillariaceae",
+        "Nitzschia",
+        "Nitzschia apiculata"
+      ]
+    },
+    {
+      "taxonid": 70301,
+      "taxonname": "Nitzschia stompsii",
+      "highertaxonid": 24521,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T09:24:18.000Z",
+      "recdatemodified": "2026-12-08T09:24:18.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        24603,
+        24521,
+        70301
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Bacillariaceae",
+        "Nitzschia",
+        "Nitzschia stompsii"
+      ]
+    },
+    {
+      "taxonid": 70315,
+      "taxonname": "Rhopalodia acuminata var. protracta",
+      "highertaxonid": 24566,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T22:39:46.000Z",
+      "recdatemodified": "2026-12-08T22:39:46.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        24624,
+        24566,
+        70315
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Rhopalodiaceae",
+        "Rhopalodia",
+        "Rhopalodia acuminata var. protracta"
+      ]
+    },
+    {
+      "taxonid": 70320,
+      "taxonname": "Stauroneis obtusa var. catarinensis",
+      "highertaxonid": 24576,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-08T23:16:26.000Z",
+      "recdatemodified": "2026-12-08T23:16:26.000Z",
+      "path_ids": [
+        2054,
+        5396,
+        24597,
+        24627,
+        24576,
+        70320
+      ],
+      "path_names": [
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Stauroneidaceae",
+        "Stauroneis",
+        "Stauroneis obtusa var. catarinensis"
       ]
     },
     {
@@ -2224,112 +2396,6 @@
       ]
     },
     {
-      "taxonid": 70092,
-      "taxonname": "Anobiinae",
-      "highertaxonid": 16798,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-11-09T20:13:56.000Z",
-      "recdatemodified": "2026-11-09T20:13:56.000Z",
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70092
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Anobiinae"
-      ]
-    },
-    {
-      "taxonid": 70095,
-      "taxonname": "Chironomini 1st instar HCs",
-      "highertaxonid": 30546,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-11-10T19:14:38.000Z",
-      "recdatemodified": "2026-11-10T19:14:38.000Z",
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        14062,
-        33141,
-        18678,
-        27837,
-        30546,
-        70095
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Diptera",
-        "Nematocera",
-        "Chironomidae",
-        "Chironominae",
-        "Chironomini",
-        "Chironomini 1st instar HCs"
-      ]
-    },
-    {
-      "taxonid": 70093,
-      "taxonname": "Cladopelma lateralis-type",
-      "highertaxonid": 52602,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-11-10T15:56:16.000Z",
-      "recdatemodified": "2026-11-10T15:56:16.000Z",
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        14062,
-        33141,
-        18678,
-        27837,
-        30546,
-        52602,
-        70093
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Diptera",
-        "Nematocera",
-        "Chironomidae",
-        "Chironominae",
-        "Chironomini",
-        "Cladopelma",
-        "Cladopelma lateralis-type"
-      ]
-    },
-    {
-      "taxonid": 70085,
-      "taxonname": "Colydiidae",
-      "highertaxonid": null,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-11-09T19:31:13.000Z",
-      "recdatemodified": "2026-11-09T19:33:08.000Z",
-      "path_ids": [
-        70085
-      ],
-      "path_names": [
-        "Colydiidae"
-      ]
-    },
-    {
       "taxonid": 70241,
       "taxonname": "Corynoneura lacustris-type",
       "highertaxonid": 32198,
@@ -2391,118 +2457,6 @@
         "Orthocladiinae",
         "Cricotopus",
         "Cricotopus bicinctus/ C. cylindraceus-type"
-      ]
-    },
-    {
-      "taxonid": 70087,
-      "taxonname": "Dorcatominae",
-      "highertaxonid": 16798,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-11-09T19:59:21.000Z",
-      "recdatemodified": "2026-11-09T19:59:21.000Z",
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70087
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Dorcatominae"
-      ]
-    },
-    {
-      "taxonid": 70088,
-      "taxonname": "Dryophilinae",
-      "highertaxonid": 16798,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-11-09T20:00:47.000Z",
-      "recdatemodified": "2026-11-09T20:00:47.000Z",
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70088
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Dryophilinae"
-      ]
-    },
-    {
-      "taxonid": 70094,
-      "taxonname": "Endochironomus impar-type",
-      "highertaxonid": 61221,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-11-10T19:11:51.000Z",
-      "recdatemodified": "2026-11-10T19:11:51.000Z",
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        14062,
-        33141,
-        18678,
-        27837,
-        30546,
-        61221,
-        70094
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Diptera",
-        "Nematocera",
-        "Chironomidae",
-        "Chironominae",
-        "Chironomini",
-        "Endochironomus",
-        "Endochironomus impar-type"
-      ]
-    },
-    {
-      "taxonid": 70089,
-      "taxonname": "Ernobiinae",
-      "highertaxonid": 16798,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-11-09T20:01:57.000Z",
-      "recdatemodified": "2026-11-09T20:01:57.000Z",
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70089
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Ernobiinae"
       ]
     },
     {
@@ -2794,32 +2748,6 @@
       ]
     },
     {
-      "taxonid": 70090,
-      "taxonname": "Ptilininae",
-      "highertaxonid": 16798,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-11-09T20:03:35.000Z",
-      "recdatemodified": "2026-11-09T20:03:35.000Z",
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70090
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Ptilininae"
-      ]
-    },
-    {
       "taxonid": 70250,
       "taxonname": "Smittia/Parasmittia/Paracricotopus",
       "highertaxonid": 69090,
@@ -2849,6 +2777,74 @@
         "Orthocladiinae",
         "Smittia",
         "Smittia/Parasmittia/Paracricotopus"
+      ]
+    },
+    {
+      "taxonid": 70321,
+      "taxonname": "Tanytarsus gracilentus-type",
+      "highertaxonid": 22886,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-12-10T12:59:54.000Z",
+      "recdatemodified": "2026-12-10T12:59:54.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        9449,
+        13915,
+        14062,
+        33141,
+        18678,
+        27837,
+        32222,
+        22886,
+        70321
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Arthropoda",
+        "Insecta",
+        "Diptera",
+        "Nematocera",
+        "Chironomidae",
+        "Chironominae",
+        "Tanytarsini",
+        "Tanytarsus",
+        "Tanytarsus gracilentus-type"
+      ]
+    },
+    {
+      "taxonid": 70322,
+      "taxonname": "Tanytarsus gracilentus-type assigned",
+      "highertaxonid": 22886,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-12-10T13:01:11.000Z",
+      "recdatemodified": "2026-12-10T13:01:11.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        9449,
+        13915,
+        14062,
+        33141,
+        18678,
+        27837,
+        32222,
+        22886,
+        70322
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Arthropoda",
+        "Insecta",
+        "Diptera",
+        "Nematocera",
+        "Chironomidae",
+        "Chironominae",
+        "Tanytarsini",
+        "Tanytarsus",
+        "Tanytarsus gracilentus-type assigned"
       ]
     },
     {
@@ -2951,32 +2947,6 @@
         "Tanytarsini",
         "Tanytarsus",
         "Tanytarsus with spur"
-      ]
-    },
-    {
-      "taxonid": 70091,
-      "taxonname": "Xyletinae",
-      "highertaxonid": 16798,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-11-09T20:04:49.000Z",
-      "recdatemodified": "2026-11-09T20:04:49.000Z",
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70091
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Xyletinae"
       ]
     },
     {
@@ -3230,6 +3200,1300 @@
       ]
     },
     {
+      "taxonid": 70354,
+      "taxonname": "Cochlicopa",
+      "highertaxonid": 70353,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:37:44.000Z",
+      "recdatemodified": "2026-12-12T02:37:44.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70353,
+        70354
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Cochlicopidae",
+        "Cochlicopa"
+      ]
+    },
+    {
+      "taxonid": 70355,
+      "taxonname": "Cochlicopa lubrica",
+      "highertaxonid": 70354,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:38:18.000Z",
+      "recdatemodified": "2026-12-12T02:38:18.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70353,
+        70354,
+        70355
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Cochlicopidae",
+        "Cochlicopa",
+        "Cochlicopa lubrica"
+      ]
+    },
+    {
+      "taxonid": 70353,
+      "taxonname": "Cochlicopidae",
+      "highertaxonid": 70329,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:37:08.000Z",
+      "recdatemodified": "2026-12-12T02:37:08.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70353
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Cochlicopidae"
+      ]
+    },
+    {
+      "taxonid": 70361,
+      "taxonname": "Columella",
+      "highertaxonid": 70360,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:44:58.000Z",
+      "recdatemodified": "2026-12-12T02:44:58.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70360,
+        70361
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Truncatellinidae",
+        "Columella"
+      ]
+    },
+    {
+      "taxonid": 70362,
+      "taxonname": "Columella columella alticola",
+      "highertaxonid": 70361,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:45:47.000Z",
+      "recdatemodified": "2026-12-12T02:45:47.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70360,
+        70361,
+        70362
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Truncatellinidae",
+        "Columella",
+        "Columella columella alticola"
+      ]
+    },
+    {
+      "taxonid": 70351,
+      "taxonname": "Deroceras",
+      "highertaxonid": 70350,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:35:24.000Z",
+      "recdatemodified": "2026-12-12T02:35:24.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70349,
+        70350,
+        70351
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Limacoidea",
+        "Limacidae",
+        "Deroceras"
+      ]
+    },
+    {
+      "taxonid": 70352,
+      "taxonname": "Deroceras laeve",
+      "highertaxonid": 70351,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:35:56.000Z",
+      "recdatemodified": "2026-12-12T02:35:56.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70349,
+        70350,
+        70351,
+        70352
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Limacoidea",
+        "Limacidae",
+        "Deroceras",
+        "Deroceras laeve"
+      ]
+    },
+    {
+      "taxonid": 70345,
+      "taxonname": "Discidae",
+      "highertaxonid": 70337,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:31:17.000Z",
+      "recdatemodified": "2026-12-12T02:31:17.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70337,
+        70345
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Punctoidea",
+        "Discidae"
+      ]
+    },
+    {
+      "taxonid": 70346,
+      "taxonname": "Discus",
+      "highertaxonid": 70345,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:31:55.000Z",
+      "recdatemodified": "2026-12-12T02:31:55.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70337,
+        70345,
+        70346
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Punctoidea",
+        "Discidae",
+        "Discus"
+      ]
+    },
+    {
+      "taxonid": 70364,
+      "taxonname": "Discus macclintocki",
+      "highertaxonid": 70346,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T03:10:11.000Z",
+      "recdatemodified": "2026-12-12T03:10:11.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70337,
+        70345,
+        70346,
+        70364
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Punctoidea",
+        "Discidae",
+        "Discus",
+        "Discus macclintocki"
+      ]
+    },
+    {
+      "taxonid": 70348,
+      "taxonname": "Discus shimekii",
+      "highertaxonid": 70346,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:33:22.000Z",
+      "recdatemodified": "2026-12-12T02:33:22.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70337,
+        70345,
+        70346,
+        70348
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Punctoidea",
+        "Discidae",
+        "Discus",
+        "Discus shimekii"
+      ]
+    },
+    {
+      "taxonid": 70363,
+      "taxonname": "Discus whitneyi",
+      "highertaxonid": 70346,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:53:12.000Z",
+      "recdatemodified": "2026-12-12T02:53:12.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70337,
+        70345,
+        70346,
+        70363
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Punctoidea",
+        "Discidae",
+        "Discus",
+        "Discus whitneyi"
+      ]
+    },
+    {
+      "taxonid": 70347,
+      "taxonname": "Discus whitneyi ",
+      "highertaxonid": 70346,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:32:31.000Z",
+      "recdatemodified": "2026-12-12T02:32:31.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70337,
+        70345,
+        70346,
+        70347
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Punctoidea",
+        "Discidae",
+        "Discus",
+        "Discus whitneyi"
+      ]
+    },
+    {
+      "taxonid": 70342,
+      "taxonname": "Euconulidae",
+      "highertaxonid": 70341,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:28:54.000Z",
+      "recdatemodified": "2026-12-12T02:28:54.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70341,
+        70342
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Trochomorphoidea",
+        "Euconulidae"
+      ]
+    },
+    {
+      "taxonid": 70343,
+      "taxonname": "Euconulus",
+      "highertaxonid": 70342,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:29:32.000Z",
+      "recdatemodified": "2026-12-12T02:29:32.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70341,
+        70342,
+        70343
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Trochomorphoidea",
+        "Euconulidae",
+        "Euconulus"
+      ]
+    },
+    {
+      "taxonid": 70344,
+      "taxonname": "Euconulus fulvus",
+      "highertaxonid": 70343,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:30:06.000Z",
+      "recdatemodified": "2026-12-12T02:30:06.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70341,
+        70342,
+        70343,
+        70344
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Trochomorphoidea",
+        "Euconulidae",
+        "Euconulus",
+        "Euconulus fulvus"
+      ]
+    },
+    {
+      "taxonid": 70350,
+      "taxonname": "Limacidae",
+      "highertaxonid": 70349,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:34:50.000Z",
+      "recdatemodified": "2026-12-12T02:34:50.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70349,
+        70350
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Limacoidea",
+        "Limacidae"
+      ]
+    },
+    {
+      "taxonid": 70349,
+      "taxonname": "Limacoidea",
+      "highertaxonid": 30824,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:34:15.000Z",
+      "recdatemodified": "2026-12-12T02:34:15.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70349
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Limacoidea"
+      ]
+    },
+    {
+      "taxonid": 70338,
+      "taxonname": "Oreohelicidae",
+      "highertaxonid": 70337,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:25:30.000Z",
+      "recdatemodified": "2026-12-12T02:25:30.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70337,
+        70338
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Punctoidea",
+        "Oreohelicidae"
+      ]
+    },
+    {
+      "taxonid": 70339,
+      "taxonname": "Oreohelix",
+      "highertaxonid": 70338,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:26:09.000Z",
+      "recdatemodified": "2026-12-12T02:26:09.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70337,
+        70338,
+        70339
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Punctoidea",
+        "Oreohelicidae",
+        "Oreohelix"
+      ]
+    },
+    {
+      "taxonid": 70340,
+      "taxonname": "Oreohelix strigosa",
+      "highertaxonid": 70339,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:26:51.000Z",
+      "recdatemodified": "2026-12-12T02:26:51.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70337,
+        70338,
+        70339,
+        70340
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Punctoidea",
+        "Oreohelicidae",
+        "Oreohelix",
+        "Oreohelix strigosa"
+      ]
+    },
+    {
+      "taxonid": 70326,
+      "taxonname": "Polygyridae",
+      "highertaxonid": 30824,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:14:05.000Z",
+      "recdatemodified": "2026-12-12T02:14:05.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70326
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Polygyridae"
+      ]
+    },
+    {
+      "taxonid": 70337,
+      "taxonname": "Punctoidea",
+      "highertaxonid": 30824,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:24:48.000Z",
+      "recdatemodified": "2026-12-12T02:24:48.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70337
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Punctoidea"
+      ]
+    },
+    {
+      "taxonid": 70358,
+      "taxonname": "Pupilla",
+      "highertaxonid": 70329,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:41:54.000Z",
+      "recdatemodified": "2026-12-12T02:41:54.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70358
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Pupilla"
+      ]
+    },
+    {
+      "taxonid": 70359,
+      "taxonname": "Pupilla hudsoniana",
+      "highertaxonid": 70358,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:42:29.000Z",
+      "recdatemodified": "2026-12-12T02:42:29.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70358,
+        70359
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Pupilla",
+        "Pupilla hudsoniana"
+      ]
+    },
+    {
+      "taxonid": 70329,
+      "taxonname": "Pupilloidea",
+      "highertaxonid": 30824,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:17:43.000Z",
+      "recdatemodified": "2026-12-12T02:17:43.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea"
+      ]
+    },
+    {
+      "taxonid": 70366,
+      "taxonname": "Succineidae",
+      "highertaxonid": 70365,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T03:12:11.000Z",
+      "recdatemodified": "2026-12-12T03:12:11.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70365,
+        70366
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Succineoidea",
+        "Succineidae"
+      ]
+    },
+    {
+      "taxonid": 70365,
+      "taxonname": "Succineoidea",
+      "highertaxonid": 30824,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T03:11:36.000Z",
+      "recdatemodified": "2026-12-12T03:11:36.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70365
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Succineoidea"
+      ]
+    },
+    {
+      "taxonid": 70341,
+      "taxonname": "Trochomorphoidea",
+      "highertaxonid": 30824,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:28:02.000Z",
+      "recdatemodified": "2026-12-12T02:28:02.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70341
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Trochomorphoidea"
+      ]
+    },
+    {
+      "taxonid": 70360,
+      "taxonname": "Truncatellinidae",
+      "highertaxonid": 70329,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:44:01.000Z",
+      "recdatemodified": "2026-12-12T02:44:01.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70360
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Truncatellinidae"
+      ]
+    },
+    {
+      "taxonid": 70335,
+      "taxonname": "Vallonia",
+      "highertaxonid": 70334,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:23:02.000Z",
+      "recdatemodified": "2026-12-12T02:23:02.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70334,
+        70335
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Valloniidae",
+        "Vallonia"
+      ]
+    },
+    {
+      "taxonid": 70336,
+      "taxonname": "Vallonia gracilicosta",
+      "highertaxonid": 70335,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:23:44.000Z",
+      "recdatemodified": "2026-12-12T02:23:44.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70334,
+        70335,
+        70336
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Valloniidae",
+        "Vallonia",
+        "Vallonia gracilicosta"
+      ]
+    },
+    {
+      "taxonid": 70334,
+      "taxonname": "Valloniidae",
+      "highertaxonid": 70329,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:22:17.000Z",
+      "recdatemodified": "2026-12-12T02:22:17.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70334
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Valloniidae"
+      ]
+    },
+    {
+      "taxonid": 70330,
+      "taxonname": "Vertiginidae",
+      "highertaxonid": 70329,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:18:53.000Z",
+      "recdatemodified": "2026-12-12T02:18:53.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70330
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Vertiginidae"
+      ]
+    },
+    {
+      "taxonid": 70331,
+      "taxonname": "Vertigo",
+      "highertaxonid": 70330,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:19:47.000Z",
+      "recdatemodified": "2026-12-12T02:19:47.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70330,
+        70331
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Vertiginidae",
+        "Vertigo"
+      ]
+    },
+    {
+      "taxonid": 70333,
+      "taxonname": "Vertigo elatior",
+      "highertaxonid": 70331,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:21:20.000Z",
+      "recdatemodified": "2026-12-12T02:21:20.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70330,
+        70331,
+        70333
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Vertiginidae",
+        "Vertigo",
+        "Vertigo elatior"
+      ]
+    },
+    {
+      "taxonid": 70357,
+      "taxonname": "Vertigo hannai",
+      "highertaxonid": 70331,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:40:26.000Z",
+      "recdatemodified": "2026-12-12T02:40:26.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70330,
+        70331,
+        70357
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Vertiginidae",
+        "Vertigo",
+        "Vertigo hannai"
+      ]
+    },
+    {
+      "taxonid": 70332,
+      "taxonname": "Vertigo modesta",
+      "highertaxonid": 70331,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:20:30.000Z",
+      "recdatemodified": "2026-12-12T02:20:30.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70330,
+        70331,
+        70332
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Vertiginidae",
+        "Vertigo",
+        "Vertigo modesta"
+      ]
+    },
+    {
+      "taxonid": 70356,
+      "taxonname": "Vertigo oughtoni",
+      "highertaxonid": 70331,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:39:44.000Z",
+      "recdatemodified": "2026-12-12T02:39:44.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70329,
+        70330,
+        70331,
+        70356
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Pupilloidea",
+        "Vertiginidae",
+        "Vertigo",
+        "Vertigo oughtoni"
+      ]
+    },
+    {
+      "taxonid": 70327,
+      "taxonname": "Webbhelix",
+      "highertaxonid": 70326,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:14:53.000Z",
+      "recdatemodified": "2026-12-12T02:14:53.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70326,
+        70327
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Polygyridae",
+        "Webbhelix"
+      ]
+    },
+    {
+      "taxonid": 70328,
+      "taxonname": "Webbhelix multilineata",
+      "highertaxonid": 70327,
+      "taxagroupid": "MOL",
+      "recdatecreated": "2026-12-12T02:15:40.000Z",
+      "recdatemodified": "2026-12-12T02:15:40.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        6166,
+        7623,
+        30824,
+        70326,
+        70327,
+        70328
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Mollusca",
+        "Gastropoda",
+        "Heterobranchia",
+        "Polygyridae",
+        "Webbhelix",
+        "Webbhelix multilineata"
+      ]
+    },
+    {
+      "taxonid": 70323,
+      "taxonname": "Candona rectangulata",
+      "highertaxonid": null,
+      "taxagroupid": "OST",
+      "recdatecreated": "2026-12-11T07:42:08.000Z",
+      "recdatemodified": "2026-12-11T07:42:08.000Z",
+      "path_ids": [
+        70323
+      ],
+      "path_names": [
+        "Candona rectangulata"
+      ]
+    },
+    {
+      "taxonid": 70369,
+      "taxonname": "Candona wedgwoodii",
+      "highertaxonid": null,
+      "taxagroupid": "OST",
+      "recdatecreated": "2026-12-13T11:14:48.000Z",
+      "recdatemodified": "2026-12-13T11:18:41.000Z",
+      "path_ids": [
+        70369
+      ],
+      "path_names": [
+        "Candona wedgwoodii"
+      ]
+    },
+    {
+      "taxonid": 70324,
+      "taxonname": "Fabaeformiscandona distincta",
+      "highertaxonid": 14482,
+      "taxagroupid": "OST",
+      "recdatecreated": "2026-12-11T19:03:29.000Z",
+      "recdatemodified": "2026-12-11T22:34:50.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        9449,
+        9450,
+        13914,
+        14443,
+        14448,
+        14449,
+        14450,
+        14451,
+        14482,
+        70324
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Arthropoda",
+        "Crustacea",
+        "Ostracoda",
+        "Podocopida",
+        "Cypridocopina",
+        "Cypridoidea",
+        "Candonidae",
+        "Candoninae",
+        "Fabaeformiscandona",
+        "Fabaeformiscandona distincta"
+      ]
+    },
+    {
+      "taxonid": 70368,
+      "taxonname": "Fabaeformiscandona wedgwoodii",
+      "highertaxonid": 14482,
+      "taxagroupid": "OST",
+      "recdatecreated": "2026-12-13T11:10:37.000Z",
+      "recdatemodified": "2026-12-13T11:10:37.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        9449,
+        9450,
+        13914,
+        14443,
+        14448,
+        14449,
+        14450,
+        14451,
+        14482,
+        70368
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Arthropoda",
+        "Crustacea",
+        "Ostracoda",
+        "Podocopida",
+        "Cypridocopina",
+        "Cypridoidea",
+        "Candonidae",
+        "Candoninae",
+        "Fabaeformiscandona",
+        "Fabaeformiscandona wedgwoodii"
+      ]
+    },
+    {
+      "taxonid": 70367,
+      "taxonname": "Herpetocypris palpiger",
+      "highertaxonid": null,
+      "taxagroupid": "OST",
+      "recdatecreated": "2026-12-13T09:18:50.000Z",
+      "recdatemodified": "2026-12-13T09:18:50.000Z",
+      "path_ids": [
+        70367
+      ],
+      "path_names": [
+        "Herpetocypris palpiger"
+      ]
+    },
+    {
+      "taxonid": 70370,
+      "taxonname": "Limnocythere suessenbornensis",
+      "highertaxonid": 14597,
+      "taxagroupid": "OST",
+      "recdatecreated": "2026-12-13T11:26:31.000Z",
+      "recdatemodified": "2026-12-13T11:30:47.000Z",
+      "path_ids": [
+        32182,
+        6758,
+        9449,
+        9450,
+        13914,
+        14443,
+        24059,
+        24060,
+        14595,
+        14596,
+        14597,
+        70370
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Animalia",
+        "Arthropoda",
+        "Crustacea",
+        "Ostracoda",
+        "Podocopida",
+        "Cytherocopina",
+        "Cytheroidea",
+        "Limnocytheridae",
+        "Limnocytherinae",
+        "Limnocythere",
+        "Limnocythere suessenbornensis"
+      ]
+    },
+    {
+      "taxonid": 70371,
+      "taxonname": "Limnocythere suessenbornensis",
+      "highertaxonid": null,
+      "taxagroupid": "OST",
+      "recdatecreated": "2026-12-13T11:30:11.000Z",
+      "recdatemodified": "2026-12-13T11:31:28.000Z",
+      "path_ids": [
+        70371
+      ],
+      "path_names": [
+        "Limnocythere suessenbornensis"
+      ]
+    },
+    {
       "taxonid": 70118,
       "taxonname": "Arcella vulgaris penardi",
       "highertaxonid": 32016,
@@ -3362,342 +4626,6 @@
       ]
     },
     {
-      "taxonid": 70096,
-      "taxonname": "Acer cf. A. platanoides",
-      "highertaxonid": 338,
-      "taxagroupid": "VPL",
-      "recdatecreated": "2026-11-13T13:37:57.000Z",
-      "recdatemodified": "2026-11-13T13:37:57.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        9534,
-        5480,
-        2133,
-        9575,
-        2132,
-        9653,
-        9652,
-        9606,
-        9608,
-        9097,
-        1136,
-        3555,
-        338,
-        70096
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Tracheophyta",
-        "Spermatophyta",
-        "Angiospermae",
-        "Mesangiospermae",
-        "Eudicotyledoneae",
-        "Gunneridae",
-        "Pentapetalae",
-        "Rosidae",
-        "Malvidae",
-        "Sapindales",
-        "Sapindaceae",
-        "Hippocastanoideae",
-        "Acer",
-        "Acer cf. A. platanoides"
-      ]
-    },
-    {
-      "taxonid": 70080,
-      "taxonname": "Aegopodium podagraria-type",
-      "highertaxonid": 27583,
-      "taxagroupid": "VPL",
-      "recdatecreated": "2026-11-07T17:56:15.000Z",
-      "recdatemodified": "2026-11-07T17:56:15.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        9534,
-        5480,
-        2133,
-        9575,
-        2132,
-        9653,
-        9652,
-        9651,
-        9655,
-        9657,
-        9658,
-        9099,
-        311,
-        27583,
-        70080
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Tracheophyta",
-        "Spermatophyta",
-        "Angiospermae",
-        "Mesangiospermae",
-        "Eudicotyledoneae",
-        "Gunneridae",
-        "Pentapetalae",
-        "Asteridae",
-        "Gentianidae",
-        "Campanulidae",
-        "Apiidae",
-        "Apiales",
-        "Apiaceae",
-        "Aegopodium",
-        "Aegopodium podagraria-type"
-      ]
-    },
-    {
-      "taxonid": 70098,
-      "taxonname": "Alliaria petiolata",
-      "highertaxonid": 30952,
-      "taxagroupid": "VPL",
-      "recdatecreated": "2026-11-13T13:55:50.000Z",
-      "recdatemodified": "2026-11-13T13:55:50.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        9534,
-        5480,
-        2133,
-        9575,
-        2132,
-        9653,
-        9652,
-        9606,
-        9608,
-        9105,
-        420,
-        30952,
-        70098
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Tracheophyta",
-        "Spermatophyta",
-        "Angiospermae",
-        "Mesangiospermae",
-        "Eudicotyledoneae",
-        "Gunneridae",
-        "Pentapetalae",
-        "Rosidae",
-        "Malvidae",
-        "Brassicales",
-        "Brassicaceae",
-        "Alliaria",
-        "Alliaria petiolata"
-      ]
-    },
-    {
-      "taxonid": 70099,
-      "taxonname": "Allium scorodoprasum",
-      "highertaxonid": 12,
-      "taxagroupid": "VPL",
-      "recdatecreated": "2026-11-13T14:01:30.000Z",
-      "recdatemodified": "2026-11-13T14:01:30.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        9534,
-        5480,
-        2133,
-        9575,
-        2131,
-        15532,
-        15531,
-        7636,
-        5221,
-        12,
-        70099
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Tracheophyta",
-        "Spermatophyta",
-        "Angiospermae",
-        "Mesangiospermae",
-        "Monocotyledoneae",
-        "Nartheciidae",
-        "Petrosaviidae",
-        "Asparagales",
-        "Amaryllidaceae",
-        "Allium",
-        "Allium scorodoprasum"
-      ]
-    },
-    {
-      "taxonid": 70100,
-      "taxonname": "Anagallis/Lysimachia/Primula",
-      "highertaxonid": 68206,
-      "taxagroupid": "VPL",
-      "recdatecreated": "2026-11-13T14:19:39.000Z",
-      "recdatemodified": "2026-11-13T14:19:39.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        9534,
-        5480,
-        2133,
-        9575,
-        2132,
-        9653,
-        9652,
-        9651,
-        848,
-        244,
-        68206,
-        70100
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Tracheophyta",
-        "Spermatophyta",
-        "Angiospermae",
-        "Mesangiospermae",
-        "Eudicotyledoneae",
-        "Gunneridae",
-        "Pentapetalae",
-        "Asteridae",
-        "Ericales",
-        "Primulaceae",
-        "Primulaceae incertae sedis",
-        "Anagallis/Lysimachia/Primula"
-      ]
-    },
-    {
-      "taxonid": 70079,
-      "taxonname": "Anthriscus cerefolium-type",
-      "highertaxonid": 3803,
-      "taxagroupid": "VPL",
-      "recdatecreated": "2026-11-07T17:54:35.000Z",
-      "recdatemodified": "2026-11-07T17:54:35.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        9534,
-        5480,
-        2133,
-        9575,
-        2132,
-        9653,
-        9652,
-        9651,
-        9655,
-        9657,
-        9658,
-        9099,
-        311,
-        3803,
-        70079
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Tracheophyta",
-        "Spermatophyta",
-        "Angiospermae",
-        "Mesangiospermae",
-        "Eudicotyledoneae",
-        "Gunneridae",
-        "Pentapetalae",
-        "Asteridae",
-        "Gentianidae",
-        "Campanulidae",
-        "Apiidae",
-        "Apiales",
-        "Apiaceae",
-        "Anthriscus-type",
-        "Anthriscus cerefolium-type"
-      ]
-    },
-    {
-      "taxonid": 70109,
-      "taxonname": "Atriplex/Chenopodium",
-      "highertaxonid": 39984,
-      "taxagroupid": "VPL",
-      "recdatecreated": "2026-11-13T15:43:30.000Z",
-      "recdatemodified": "2026-11-13T15:43:30.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        9534,
-        5480,
-        2133,
-        9575,
-        2132,
-        9653,
-        9652,
-        7656,
-        391,
-        39984,
-        70109
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Tracheophyta",
-        "Spermatophyta",
-        "Angiospermae",
-        "Mesangiospermae",
-        "Eudicotyledoneae",
-        "Gunneridae",
-        "Pentapetalae",
-        "Caryophyllales",
-        "Amaranthaceae",
-        "Amaranthaceae incertae sedis",
-        "Atriplex/Chenopodium"
-      ]
-    },
-    {
       "taxonid": 70122,
       "taxonname": "Barbarea sp.",
       "highertaxonid": 420,
@@ -3792,6 +4720,54 @@
       ]
     },
     {
+      "taxonid": 70287,
+      "taxonname": "Cardamine pratensis agg.",
+      "highertaxonid": 2248,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-07T12:00:56.000Z",
+      "recdatemodified": "2026-12-07T12:00:56.000Z",
+      "path_ids": [
+        32182,
+        9095,
+        33028,
+        33029,
+        33038,
+        9534,
+        5480,
+        2133,
+        9575,
+        2132,
+        9653,
+        9652,
+        9606,
+        9608,
+        9105,
+        420,
+        2248,
+        70287
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Plantae",
+        "Viridiplantae",
+        "Streptophyta",
+        "Embryophyta",
+        "Tracheophyta",
+        "Spermatophyta",
+        "Angiospermae",
+        "Mesangiospermae",
+        "Eudicotyledoneae",
+        "Gunneridae",
+        "Pentapetalae",
+        "Rosidae",
+        "Malvidae",
+        "Brassicales",
+        "Brassicaceae",
+        "Cardamine",
+        "Cardamine pratensis agg."
+      ]
+    },
+    {
       "taxonid": 70285,
       "taxonname": "Carduus nutans",
       "highertaxonid": 2460,
@@ -3848,6 +4824,56 @@
       ]
     },
     {
+      "taxonid": 70288,
+      "taxonname": "Carex acuta/C. divulsa",
+      "highertaxonid": 1297,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-07T12:04:25.000Z",
+      "recdatemodified": "2026-12-07T12:04:25.000Z",
+      "path_ids": [
+        32182,
+        9095,
+        33028,
+        33029,
+        33038,
+        9534,
+        5480,
+        2133,
+        9575,
+        2131,
+        15532,
+        15531,
+        15533,
+        9108,
+        74,
+        40110,
+        40114,
+        1297,
+        70288
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Plantae",
+        "Viridiplantae",
+        "Streptophyta",
+        "Embryophyta",
+        "Tracheophyta",
+        "Spermatophyta",
+        "Angiospermae",
+        "Mesangiospermae",
+        "Monocotyledoneae",
+        "Nartheciidae",
+        "Petrosaviidae",
+        "Commelinidae",
+        "Poales",
+        "Cyperaceae",
+        "Cyperoideae",
+        "Cariceae",
+        "Carex",
+        "Carex acuta/C. divulsa"
+      ]
+    },
+    {
       "taxonid": 70139,
       "taxonname": "Carex demissa",
       "highertaxonid": 1297,
@@ -3895,6 +4921,56 @@
         "Cariceae",
         "Carex",
         "Carex demissa"
+      ]
+    },
+    {
+      "taxonid": 70289,
+      "taxonname": "Carex divulsa",
+      "highertaxonid": 1297,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-07T12:05:35.000Z",
+      "recdatemodified": "2026-12-07T12:05:35.000Z",
+      "path_ids": [
+        32182,
+        9095,
+        33028,
+        33029,
+        33038,
+        9534,
+        5480,
+        2133,
+        9575,
+        2131,
+        15532,
+        15531,
+        15533,
+        9108,
+        74,
+        40110,
+        40114,
+        1297,
+        70289
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Plantae",
+        "Viridiplantae",
+        "Streptophyta",
+        "Embryophyta",
+        "Tracheophyta",
+        "Spermatophyta",
+        "Angiospermae",
+        "Mesangiospermae",
+        "Monocotyledoneae",
+        "Nartheciidae",
+        "Petrosaviidae",
+        "Commelinidae",
+        "Poales",
+        "Cyperaceae",
+        "Cyperoideae",
+        "Cariceae",
+        "Carex",
+        "Carex divulsa"
       ]
     },
     {
@@ -4330,78 +5406,6 @@
       ]
     },
     {
-      "taxonid": 70081,
-      "taxonname": "cf. Arenaria-type",
-      "highertaxonid": 15529,
-      "taxagroupid": "VPL",
-      "recdatecreated": "2026-11-07T18:02:12.000Z",
-      "recdatemodified": "2026-11-07T18:02:12.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        9534,
-        5480,
-        2133,
-        9575,
-        2132,
-        15529,
-        70081
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Tracheophyta",
-        "Spermatophyta",
-        "Angiospermae",
-        "Mesangiospermae",
-        "Eudicotyledoneae",
-        "Eudicotyledoneae incertae sedis",
-        "cf. Arenaria-type"
-      ]
-    },
-    {
-      "taxonid": 70082,
-      "taxonname": "cf. Hydrocharis morus-ranae",
-      "highertaxonid": 19368,
-      "taxagroupid": "VPL",
-      "recdatecreated": "2026-11-07T18:04:17.000Z",
-      "recdatemodified": "2026-11-07T18:04:17.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        9534,
-        5480,
-        2133,
-        9575,
-        2131,
-        19368,
-        70082
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Tracheophyta",
-        "Spermatophyta",
-        "Angiospermae",
-        "Mesangiospermae",
-        "Monocotyledoneae",
-        "Monocotyledoneae incertae sedis",
-        "cf. Hydrocharis morus-ranae"
-      ]
-    },
-    {
       "taxonid": 70243,
       "taxonname": "Chaenorhinum minus",
       "highertaxonid": 4113,
@@ -4451,62 +5455,6 @@
         "Plantaginaceae",
         "Chaenorhinum",
         "Chaenorhinum minus"
-      ]
-    },
-    {
-      "taxonid": 70097,
-      "taxonname": "Clinopodium acinos",
-      "highertaxonid": 43007,
-      "taxagroupid": "VPL",
-      "recdatecreated": "2026-11-13T13:44:58.000Z",
-      "recdatemodified": "2026-11-13T13:44:58.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        9534,
-        5480,
-        2133,
-        9575,
-        2132,
-        9653,
-        9652,
-        9651,
-        9655,
-        9654,
-        9656,
-        9096,
-        460,
-        32874,
-        32879,
-        43007,
-        70097
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Tracheophyta",
-        "Spermatophyta",
-        "Angiospermae",
-        "Mesangiospermae",
-        "Eudicotyledoneae",
-        "Gunneridae",
-        "Pentapetalae",
-        "Asteridae",
-        "Gentianidae",
-        "Garryidae",
-        "Lamiidae",
-        "Lamiales",
-        "Lamiaceae",
-        "Lamiaceae subf. Nepetoideae",
-        "Lamiaceae tribe Mentheae",
-        "Clinopodium",
-        "Clinopodium acinos"
       ]
     },
     {
@@ -4929,48 +5877,6 @@
         "Ephedraceae",
         "Ephedra",
         "Ephedra altissima"
-      ]
-    },
-    {
-      "taxonid": 70083,
-      "taxonname": "Epipactis group",
-      "highertaxonid": 473,
-      "taxagroupid": "VPL",
-      "recdatecreated": "2026-11-08T12:56:28.000Z",
-      "recdatemodified": "2026-11-08T12:56:28.000Z",
-      "path_ids": [
-        32182,
-        9095,
-        33028,
-        33029,
-        33038,
-        9534,
-        5480,
-        2133,
-        9575,
-        2131,
-        15532,
-        15531,
-        7636,
-        473,
-        70083
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Plantae",
-        "Viridiplantae",
-        "Streptophyta",
-        "Embryophyta",
-        "Tracheophyta",
-        "Spermatophyta",
-        "Angiospermae",
-        "Mesangiospermae",
-        "Monocotyledoneae",
-        "Nartheciidae",
-        "Petrosaviidae",
-        "Asparagales",
-        "Orchidaceae",
-        "Epipactis group"
       ]
     },
     {
@@ -5990,6 +6896,58 @@
       ]
     },
     {
+      "taxonid": 70292,
+      "taxonname": "Myosotis palustris agg.",
+      "highertaxonid": 2590,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-07T12:51:07.000Z",
+      "recdatemodified": "2026-12-07T12:51:07.000Z",
+      "path_ids": [
+        32182,
+        9095,
+        33028,
+        33029,
+        33038,
+        9534,
+        5480,
+        2133,
+        9575,
+        2132,
+        9653,
+        9652,
+        9651,
+        9655,
+        9654,
+        9656,
+        33447,
+        32,
+        2590,
+        70292
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Plantae",
+        "Viridiplantae",
+        "Streptophyta",
+        "Embryophyta",
+        "Tracheophyta",
+        "Spermatophyta",
+        "Angiospermae",
+        "Mesangiospermae",
+        "Eudicotyledoneae",
+        "Gunneridae",
+        "Pentapetalae",
+        "Asteridae",
+        "Gentianidae",
+        "Garryidae",
+        "Lamiidae",
+        "Boraginales",
+        "Boraginaceae",
+        "Myosotis",
+        "Myosotis palustris agg."
+      ]
+    },
+    {
       "taxonid": 70185,
       "taxonname": "Myosotis scorpioides",
       "highertaxonid": 2590,
@@ -6091,6 +7049,62 @@
         "Boraginaceae",
         "Myosotis",
         "Myosotis sylvatica"
+      ]
+    },
+    {
+      "taxonid": 70293,
+      "taxonname": "Odontites vernus subsp. serotinus",
+      "highertaxonid": 67478,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-07T12:55:20.000Z",
+      "recdatemodified": "2026-12-07T12:55:20.000Z",
+      "path_ids": [
+        32182,
+        9095,
+        33028,
+        33029,
+        33038,
+        9534,
+        5480,
+        2133,
+        9575,
+        2132,
+        9653,
+        9652,
+        9651,
+        9655,
+        9654,
+        9656,
+        9096,
+        5262,
+        33772,
+        4578,
+        67478,
+        70293
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Plantae",
+        "Viridiplantae",
+        "Streptophyta",
+        "Embryophyta",
+        "Tracheophyta",
+        "Spermatophyta",
+        "Angiospermae",
+        "Mesangiospermae",
+        "Eudicotyledoneae",
+        "Gunneridae",
+        "Pentapetalae",
+        "Asteridae",
+        "Gentianidae",
+        "Garryidae",
+        "Lamiidae",
+        "Lamiales",
+        "Orobanchaceae",
+        "Orobanchaceae tribe Rhinantheae",
+        "Odontites",
+        "Odontites vernus",
+        "Odontites vernus subsp. serotinus"
       ]
     },
     {
@@ -6700,6 +7714,46 @@
       ]
     },
     {
+      "taxonid": 70295,
+      "taxonname": "Ranunculus auricomus agg.",
+      "highertaxonid": 549,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-07T13:21:44.000Z",
+      "recdatemodified": "2026-12-07T13:21:44.000Z",
+      "path_ids": [
+        32182,
+        9095,
+        33028,
+        33029,
+        33038,
+        9534,
+        5480,
+        2133,
+        9575,
+        2132,
+        9107,
+        350,
+        549,
+        70295
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Plantae",
+        "Viridiplantae",
+        "Streptophyta",
+        "Embryophyta",
+        "Tracheophyta",
+        "Spermatophyta",
+        "Angiospermae",
+        "Mesangiospermae",
+        "Eudicotyledoneae",
+        "Ranunculales",
+        "Ranunculaceae",
+        "Ranunculus",
+        "Ranunculus auricomus agg."
+      ]
+    },
+    {
       "taxonid": 70227,
       "taxonname": "Rubus caesius/R. fruticosus",
       "highertaxonid": 267,
@@ -7164,6 +8218,54 @@
       ]
     },
     {
+      "taxonid": 70296,
+      "taxonname": "Sparganium erectum subsp. erectum",
+      "highertaxonid": 4891,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-07T13:24:59.000Z",
+      "recdatemodified": "2026-12-07T13:24:59.000Z",
+      "path_ids": [
+        32182,
+        9095,
+        33028,
+        33029,
+        33038,
+        9534,
+        5480,
+        2133,
+        9575,
+        2131,
+        15532,
+        15531,
+        15533,
+        9108,
+        9774,
+        908,
+        4891,
+        70296
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Plantae",
+        "Viridiplantae",
+        "Streptophyta",
+        "Embryophyta",
+        "Tracheophyta",
+        "Spermatophyta",
+        "Angiospermae",
+        "Mesangiospermae",
+        "Monocotyledoneae",
+        "Nartheciidae",
+        "Petrosaviidae",
+        "Commelinidae",
+        "Poales",
+        "Typhaceae",
+        "Sparganium",
+        "Sparganium erectum",
+        "Sparganium erectum subsp. erectum"
+      ]
+    },
+    {
       "taxonid": 70220,
       "taxonname": "Sparganium erectum subsp. microcarpum",
       "highertaxonid": 4891,
@@ -7412,6 +8514,56 @@
       ]
     },
     {
+      "taxonid": 70297,
+      "taxonname": "Vaccinium oxycoccos agg.",
+      "highertaxonid": 4952,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-08T08:26:39.000Z",
+      "recdatemodified": "2026-12-08T08:26:39.000Z",
+      "path_ids": [
+        32182,
+        9095,
+        33028,
+        33029,
+        33038,
+        9534,
+        5480,
+        2133,
+        9575,
+        2132,
+        9653,
+        9652,
+        9651,
+        848,
+        92,
+        9125,
+        317,
+        4952,
+        70297
+      ],
+      "path_names": [
+        "Eukaryota",
+        "Plantae",
+        "Viridiplantae",
+        "Streptophyta",
+        "Embryophyta",
+        "Tracheophyta",
+        "Spermatophyta",
+        "Angiospermae",
+        "Mesangiospermae",
+        "Eudicotyledoneae",
+        "Gunneridae",
+        "Pentapetalae",
+        "Asteridae",
+        "Ericales",
+        "Ericaceae",
+        "Vaccinioideae",
+        "Vaccinium",
+        "Vaccinium sect. Oxycoccus",
+        "Vaccinium oxycoccos agg."
+      ]
+    },
+    {
       "taxonid": 70211,
       "taxonname": "Valeriana simplicifolia",
       "highertaxonid": 318,
@@ -7598,327 +8750,31 @@
       ]
     },
     {
-      "taxonid": 63814,
-      "taxonname": "Anidorus sanguinolentus",
-      "highertaxonid": 63813,
-      "taxagroupid": "INS",
-      "recdatecreated": "2025-05-19T00:59:51.000Z",
-      "recdatemodified": "2026-11-09T19:47:59.000Z",
+      "taxonid": 49975,
+      "taxonname": "Achnanthidium cf.  minutissimum",
+      "highertaxonid": 14650,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2022-11-09T09:38:19.000Z",
+      "recdatemodified": "2026-12-08T14:25:33.000Z",
       "changed_fields": [
         "recdatemodified"
       ],
       "previous": {},
       "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        63589,
-        63813,
-        63814
+        2054,
+        5396,
+        24597,
+        14649,
+        14650,
+        49975
       ],
       "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Aderidae",
-        "Anidorus",
-        "Anidorus sanguinolentus"
-      ]
-    },
-    {
-      "taxonid": 58278,
-      "taxonname": "Anitys",
-      "highertaxonid": 70092,
-      "taxagroupid": "INS",
-      "recdatecreated": "2025-05-17T05:01:07.000Z",
-      "recdatemodified": "2026-11-09T20:17:06.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70092,
-        58278
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Anobiinae",
-        "Anitys"
-      ]
-    },
-    {
-      "taxonid": 58279,
-      "taxonname": "Anitys rubens",
-      "highertaxonid": 58278,
-      "taxagroupid": "INS",
-      "recdatecreated": "2025-05-17T05:01:10.000Z",
-      "recdatemodified": "2026-11-09T20:16:41.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70092,
-        58278,
-        58279
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Anobiinae",
-        "Anitys",
-        "Anitys rubens"
-      ]
-    },
-    {
-      "taxonid": 51947,
-      "taxonname": "Anobium",
-      "highertaxonid": 70092,
-      "taxagroupid": "INS",
-      "recdatecreated": "2023-12-04T13:44:35.000Z",
-      "recdatemodified": "2026-11-09T20:23:50.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70092,
-        51947
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Anobiinae",
-        "Anobium"
-      ]
-    },
-    {
-      "taxonid": 58241,
-      "taxonname": "Anobium (Hadrobregmus)",
-      "highertaxonid": 70092,
-      "taxagroupid": "INS",
-      "recdatecreated": "2025-05-17T04:58:30.000Z",
-      "recdatemodified": "2026-11-09T20:24:36.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70092,
-        58241
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Anobiinae",
-        "Anobium (Hadrobregmus)"
-      ]
-    },
-    {
-      "taxonid": 50767,
-      "taxonname": "Byrrhodes",
-      "highertaxonid": 70087,
-      "taxagroupid": "INS",
-      "recdatecreated": "2023-04-14T21:12:51.000Z",
-      "recdatemodified": "2026-11-09T21:16:15.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70087,
-        50767
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Dorcatominae",
-        "Byrrhodes"
-      ]
-    },
-    {
-      "taxonid": 21566,
-      "taxonname": "Caenocara",
-      "highertaxonid": 70087,
-      "taxagroupid": "INS",
-      "recdatecreated": "2014-04-07T21:49:18.000Z",
-      "recdatemodified": "2026-11-09T21:17:45.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70087,
-        21566
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Dorcatominae",
-        "Caenocara"
-      ]
-    },
-    {
-      "taxonid": 52602,
-      "taxonname": "Cladopelma",
-      "highertaxonid": 30546,
-      "taxagroupid": "INS",
-      "recdatecreated": "2024-06-28T22:41:02.000Z",
-      "recdatemodified": "2026-11-10T15:37:45.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        14062,
-        33141,
-        18678,
-        27837,
-        30546,
-        52602
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Diptera",
-        "Nematocera",
-        "Chironomidae",
-        "Chironominae",
-        "Chironomini",
-        "Cladopelma"
-      ]
-    },
-    {
-      "taxonid": 20245,
-      "taxonname": "Colydiinae",
-      "highertaxonid": 20212,
-      "taxagroupid": "INS",
-      "recdatecreated": "2014-01-24T21:06:15.000Z",
-      "recdatemodified": "2026-11-09T19:35:26.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        20212,
-        20245
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Zopheridae",
-        "Colydiinae"
-      ]
-    },
-    {
-      "taxonid": 23620,
-      "taxonname": "Colydiinae gen. sp.",
-      "highertaxonid": 20245,
-      "taxagroupid": "INS",
-      "recdatecreated": "2014-11-10T22:47:39.000Z",
-      "recdatemodified": "2026-11-09T19:36:39.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        20212,
-        20245,
-        23620
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Zopheridae",
-        "Colydiinae",
-        "Colydiinae gen. sp."
+        "Algae",
+        "Bacillariophyta",
+        "Pennales",
+        "Achnanthidiaceae",
+        "Achnanthidium",
+        "Achnanthidium cf.  minutissimum"
       ]
     },
     {
@@ -7992,134 +8848,6 @@
       ]
     },
     {
-      "taxonid": 58263,
-      "taxonname": "Dorcatoma",
-      "highertaxonid": 70087,
-      "taxagroupid": "INS",
-      "recdatecreated": "2025-05-17T04:59:57.000Z",
-      "recdatemodified": "2026-11-09T20:26:11.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70087,
-        58263
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Dorcatominae",
-        "Dorcatoma"
-      ]
-    },
-    {
-      "taxonid": 58194,
-      "taxonname": "Dryophilus",
-      "highertaxonid": 70088,
-      "taxagroupid": "INS",
-      "recdatecreated": "2025-05-17T04:55:00.000Z",
-      "recdatemodified": "2026-11-09T20:32:01.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70088,
-        58194
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Dryophilinae",
-        "Dryophilus"
-      ]
-    },
-    {
-      "taxonid": 35111,
-      "taxonname": "Ernobius",
-      "highertaxonid": 70089,
-      "taxagroupid": "INS",
-      "recdatecreated": "2018-04-23T16:51:47.000Z",
-      "recdatemodified": "2026-11-09T20:36:53.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70089,
-        35111
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Ernobiinae",
-        "Ernobius"
-      ]
-    },
-    {
-      "taxonid": 58222,
-      "taxonname": "Gastrallus",
-      "highertaxonid": 70092,
-      "taxagroupid": "INS",
-      "recdatecreated": "2025-05-17T04:57:03.000Z",
-      "recdatemodified": "2026-11-09T20:37:57.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70092,
-        58222
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Anobiinae",
-        "Gastrallus"
-      ]
-    },
-    {
       "taxonid": 22890,
       "taxonname": "Glyptotendipes",
       "highertaxonid": 30546,
@@ -8153,42 +8881,6 @@
         "Chironominae",
         "Chironomini",
         "Glyptotendipes"
-      ]
-    },
-    {
-      "taxonid": 69181,
-      "taxonname": "Lauterborniella/Zavreliella",
-      "highertaxonid": 30546,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:38:23.000Z",
-      "recdatemodified": "2026-11-12T08:22:20.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        14062,
-        33141,
-        18678,
-        27837,
-        30546,
-        69181
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Diptera",
-        "Nematocera",
-        "Chironomidae",
-        "Chironominae",
-        "Chironomini",
-        "Lauterborniella/Zavreliella"
       ]
     },
     {
@@ -8301,38 +8993,6 @@
         "Chironomini",
         "Microtendipes",
         "Microtendipes pedellus-type"
-      ]
-    },
-    {
-      "taxonid": 22383,
-      "taxonname": "Niptus",
-      "highertaxonid": 22382,
-      "taxagroupid": "INS",
-      "recdatecreated": "2014-05-19T16:02:06.000Z",
-      "recdatemodified": "2026-11-09T21:02:12.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        22382,
-        22383
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Ptininae",
-        "Niptus"
       ]
     },
     {
@@ -8596,132 +9256,6 @@
       ]
     },
     {
-      "taxonid": 35286,
-      "taxonname": "Ptilinus",
-      "highertaxonid": 70090,
-      "taxagroupid": "INS",
-      "recdatecreated": "2018-05-30T19:44:09.000Z",
-      "recdatemodified": "2026-11-09T20:45:40.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        70090,
-        35286
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Ptilininae",
-        "Ptilinus"
-      ]
-    },
-    {
-      "taxonid": 22382,
-      "taxonname": "Ptininae",
-      "highertaxonid": 16798,
-      "taxagroupid": "INS",
-      "recdatecreated": "2014-05-19T15:56:40.000Z",
-      "recdatemodified": "2026-11-09T20:05:54.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        22382
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Ptininae"
-      ]
-    },
-    {
-      "taxonid": 22384,
-      "taxonname": "Ptinus",
-      "highertaxonid": 22382,
-      "taxagroupid": "INS",
-      "recdatecreated": "2014-05-19T16:05:24.000Z",
-      "recdatemodified": "2026-11-09T20:50:27.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        22382,
-        22384
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Ptininae",
-        "Ptinus"
-      ]
-    },
-    {
-      "taxonid": 27860,
-      "taxonname": "Tipnus",
-      "highertaxonid": 22382,
-      "taxagroupid": "INS",
-      "recdatecreated": "2016-08-05T18:37:13.000Z",
-      "recdatemodified": "2026-11-09T20:55:45.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        22382,
-        27860
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Ptininae",
-        "Tipnus"
-      ]
-    },
-    {
       "taxonid": 50011,
       "taxonname": "Tribelos",
       "highertaxonid": 30546,
@@ -8755,40 +9289,6 @@
         "Chironominae",
         "Chironomini",
         "Tribelos"
-      ]
-    },
-    {
-      "taxonid": 58291,
-      "taxonname": "Trigonogenius globulus",
-      "highertaxonid": 58290,
-      "taxagroupid": "INS",
-      "recdatecreated": "2025-05-17T05:01:53.000Z",
-      "recdatemodified": "2026-11-09T21:15:24.000Z",
-      "changed_fields": [
-        "recdatemodified"
-      ],
-      "previous": {},
-      "path_ids": [
-        32182,
-        6758,
-        9449,
-        13915,
-        13916,
-        16798,
-        22382,
-        58290,
-        58291
-      ],
-      "path_names": [
-        "Eukaryota",
-        "Animalia",
-        "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Ptininae",
-        "Trigonogenius",
-        "Trigonogenius globulus"
       ]
     },
     {
@@ -8828,12 +9328,30 @@
       ]
     },
     {
-      "taxonid": 22385,
-      "taxonname": "Xyletinus",
-      "highertaxonid": 70091,
-      "taxagroupid": "INS",
-      "recdatecreated": "2014-05-19T16:09:50.000Z",
-      "recdatemodified": "2026-11-09T20:41:40.000Z",
+      "taxonid": 14459,
+      "taxonname": "Candona distincta",
+      "highertaxonid": null,
+      "taxagroupid": "OST",
+      "recdatecreated": "2013-02-21T00:00:00.000Z",
+      "recdatemodified": "2026-12-14T15:59:51.000Z",
+      "changed_fields": [
+        "recdatemodified"
+      ],
+      "previous": {},
+      "path_ids": [
+        14459
+      ],
+      "path_names": [
+        "Candona distincta"
+      ]
+    },
+    {
+      "taxonid": 50773,
+      "taxonname": "Candona wedgwoodii",
+      "highertaxonid": 14452,
+      "taxagroupid": "OST",
+      "recdatecreated": "2023-04-16T06:15:36.000Z",
+      "recdatemodified": "2026-12-13T09:24:12.000Z",
       "changed_fields": [
         "recdatemodified"
       ],
@@ -8842,21 +9360,47 @@
         32182,
         6758,
         9449,
-        13915,
-        13916,
-        16798,
-        70091,
-        22385
+        9450,
+        13914,
+        14443,
+        14448,
+        14449,
+        14450,
+        14451,
+        14452,
+        50773
       ],
       "path_names": [
         "Eukaryota",
         "Animalia",
         "Arthropoda",
-        "Insecta",
-        "Coleoptera",
-        "Anobiidae",
-        "Xyletinae",
-        "Xyletinus"
+        "Crustacea",
+        "Ostracoda",
+        "Podocopida",
+        "Cypridocopina",
+        "Cypridoidea",
+        "Candonidae",
+        "Candoninae",
+        "Candona",
+        "Candona wedgwoodii"
+      ]
+    },
+    {
+      "taxonid": 50217,
+      "taxonname": "Fabaeformiscandona obtusa",
+      "highertaxonid": null,
+      "taxagroupid": "OST",
+      "recdatecreated": "2022-12-18T06:24:10.000Z",
+      "recdatemodified": "2026-12-14T09:32:27.000Z",
+      "changed_fields": [
+        "recdatemodified"
+      ],
+      "previous": {},
+      "path_ids": [
+        50217
+      ],
+      "path_names": [
+        "Fabaeformiscandona obtusa"
       ]
     },
     {

@@ -148950,17 +148950,6 @@
     "validatorName": "Grimm, Eric Christopher",
     "validatedate": "2013-02-21T00:00:00.000Z"
   },
-  "14459": {
-    "taxonid": 14459,
-    "author": "Furtos, 1933",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 44,
-    "validatorName": "Grimm, Eric Christopher",
-    "validatedate": "2013-02-21T00:00:00.000Z"
-  },
   "14460": {
     "taxonid": 14460,
     "author": "Furtos, 1933",
@@ -490588,17 +490577,6 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2022-11-09T00:00:00.000Z"
   },
-  "49975": {
-    "taxonid": 49975,
-    "author": "(Kützing) Czarnecki, 1994",
-    "publicationid": 3941,
-    "publication": "Czarnecki, D.B. 1994. The freshwater diatom culture collection at Loras College, Dubuque, Iowa. In Kociolek, J.P. (Ed.). Proceedings of the 11th International Diatom Symposium, San Francisco, California, 12-17 August 1990. Memoirs of the California Academy of Sciences no. 17: 155-174.",
-    "citation": "Czarnecki, D.B. 1994. The freshwater diatom culture collection at Loras College, Dubuque, Iowa. In Kociolek, J.P. (Ed.). Proceedings of the 11th International Diatom Symposium, San Francisco, California, 12-17 August 1990. Memoirs of the California Academy of Sciences no. 17: 155-174.",
-    "publicationYear": "1994",
-    "validatorid": 8713,
-    "validatorName": "Kuneš, Petr",
-    "validatedate": "2022-11-09T00:00:00.000Z"
-  },
   "49976": {
     "taxonid": 49976,
     "author": "(Grunow in Van Heurck) Krammer",
@@ -490631,6 +490609,17 @@
     "validatorid": 20331,
     "validatorName": "Jambrovic, Martina",
     "validatedate": "2026-11-16T00:00:00.000Z"
+  },
+  "49975": {
+    "taxonid": 49975,
+    "author": "(Kützing) Czarnecki, 1994",
+    "publicationid": 3941,
+    "publication": "Czarnecki, D.B. 1994. The freshwater diatom culture collection at Loras College, Dubuque, Iowa. In Kociolek, J.P. (Ed.). Proceedings of the 11th International Diatom Symposium, San Francisco, California, 12-17 August 1990. Memoirs of the California Academy of Sciences no. 17: 155-174.",
+    "citation": "Czarnecki, D.B. 1994. The freshwater diatom culture collection at Loras College, Dubuque, Iowa. In Kociolek, J.P. (Ed.). Proceedings of the 11th International Diatom Symposium, San Francisco, California, 12-17 August 1990. Memoirs of the California Academy of Sciences no. 17: 155-174.",
+    "publicationYear": "1994",
+    "validatorid": 448,
+    "validatorName": "Charles, Donald F.",
+    "validatedate": "2026-12-08T00:00:00.000Z"
   },
   "49989": {
     "taxonid": 49989,
@@ -493217,17 +493206,6 @@
     "validatorName": "Smith, Robin James",
     "validatedate": "2022-12-18T00:00:00.000Z"
   },
-  "50217": {
-    "taxonid": 50217,
-    "author": "(Bronstein, 1947)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 18467,
-    "validatorName": "Smith, Robin James",
-    "validatedate": "2022-12-18T00:00:00.000Z"
-  },
   "50218": {
     "taxonid": 50218,
     "author": "(Sars, 1903)",
@@ -493425,6 +493403,17 @@
     "validatorid": 18467,
     "validatorName": "Smith, Robin James",
     "validatedate": "2022-12-28T00:00:00.000Z"
+  },
+  "50217": {
+    "taxonid": 50217,
+    "author": "(Bronstein, 1947)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 18467,
+    "validatorName": "Smith, Robin James",
+    "validatedate": "2026-12-14T00:00:00.000Z"
   },
   "50237": {
     "taxonid": 50237,
@@ -522972,6 +522961,94 @@
     "validatorName": "Finsinger, Walter",
     "validatedate": "2026-12-07T00:00:00.000Z"
   },
+  "70297": {
+    "taxonid": 70297,
+    "author": "Kaplan et al, 2019",
+    "publicationid": 21709,
+    "publication": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "citation": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "publicationYear": "2019",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70304": {
+    "taxonid": 70304,
+    "author": "Giffen emend. Acs, Kiss & Levkov in Acs et al., 2011",
+    "publicationid": 22307,
+    "publication": "Giffen, M.H. 1967. Contributions to the diatom flora of South Africa III. Diatoms of the marine littoral regions at Kidd's Beach near east. London, Cape Province, South Africa. Nova Hedwigia 13:245-292.",
+    "citation": "Giffen, M.H. 1967. Contributions to the diatom flora of South Africa III. Diatoms of the marine littoral regions at Kidd's Beach near east. London, Cape Province, South Africa. Nova Hedwigia 13:245-292.",
+    "publicationYear": "1967",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70321": {
+    "taxonid": 70321,
+    "author": "Brooks et al., 2007",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-10T00:00:00.000Z"
+  },
+  "70323": {
+    "taxonid": 70323,
+    "author": "Alm, 1914",
+    "publicationid": 18899,
+    "publication": "Alm, G. 1914. Beitrage zur Kenntnis der nordlichen und arktischen Ostracodenfauna. Arkiv for Zoologi 9(5):1-20.",
+    "citation": "Alm, G. 1914. Beitrage zur Kenntnis der nordlichen und arktischen Ostracodenfauna. Arkiv for Zoologi 9(5):1-20.",
+    "publicationYear": "1914",
+    "validatorid": 18466,
+    "validatorName": "Horne, David",
+    "validatedate": "2026-12-11T00:00:00.000Z"
+  },
+  "70324": {
+    "taxonid": 70324,
+    "author": "(Furtos, 1933)",
+    "publicationid": 22313,
+    "publication": "Furtos, N.C. 1933. Bulletin 29: The Ostracoda of Ohio. Ohio Biological Survey V (6):413-523.",
+    "citation": "Furtos, N.C. 1933. Bulletin 29: The Ostracoda of Ohio. Ohio Biological Survey V (6):413-523.",
+    "publicationYear": "1933",
+    "validatorid": 18466,
+    "validatorName": "Horne, David",
+    "validatedate": "2026-12-11T00:00:00.000Z"
+  },
+  "70326": {
+    "taxonid": 70326,
+    "author": "Pilsbury, 1895",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
+  "70367": {
+    "taxonid": 70367,
+    "author": "Lowndes, 1932",
+    "publicationid": 21290,
+    "publication": "Lowndes, A.G. 1932. Herpetocypris palpiger, a new species of freshwater Ostracod. Annals and Magazine of Natural History, 9 (50), 155-157.",
+    "citation": "Lowndes, A.G. 1932. Herpetocypris palpiger, a new species of freshwater Ostracod. Annals and Magazine of Natural History, 9 (50), 155-157.",
+    "publicationYear": "1932",
+    "validatorid": 18466,
+    "validatorName": "Horne, David",
+    "validatedate": "2026-12-13T00:00:00.000Z"
+  },
+  "14459": {
+    "taxonid": 14459,
+    "author": "Furtos, 1933",
+    "publicationid": 22313,
+    "publication": "Furtos, N.C. 1933. Bulletin 29: The Ostracoda of Ohio. Ohio Biological Survey V (6):413-523.",
+    "citation": "Furtos, N.C. 1933. Bulletin 29: The Ostracoda of Ohio. Ohio Biological Survey V (6):413-523.",
+    "publicationYear": "1933",
+    "validatorid": 18466,
+    "validatorName": "Horne, David",
+    "validatedate": "2026-12-14T00:00:00.000Z"
+  },
   "53112": {
     "taxonid": 53112,
     "author": null,
@@ -523125,6 +523202,61 @@
     "validatorid": 8772,
     "validatorName": "Finsinger, Walter",
     "validatedate": "2026-12-07T00:00:00.000Z"
+  },
+  "70298": {
+    "taxonid": 70298,
+    "author": "(Schimp.) Hedenäs, 1989/(Sw.) Rubers, 1989",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70305": {
+    "taxonid": 70305,
+    "author": "Cholnoky, 1960",
+    "publicationid": 3868,
+    "publication": "Cholnoky, B.J. 1960. Beträge zur Kenntnis der Diatomeenflora von Natal (Südafrika). Nova Hedwigia 2(1/2): 1-128.",
+    "citation": "Cholnoky, B.J. 1960. Beträge zur Kenntnis der Diatomeenflora von Natal (Südafrika). Nova Hedwigia 2(1/2): 1-128.",
+    "publicationYear": "1960",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70322": {
+    "taxonid": 70322,
+    "author": "Brooks et al., 2007",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-10T00:00:00.000Z"
+  },
+  "70327": {
+    "taxonid": 70327,
+    "author": null,
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
+  "50773": {
+    "taxonid": 50773,
+    "author": "Lowndes, 1932",
+    "publicationid": 19243,
+    "publication": "Lowndes, A.G. 1932. Candona wedgewoodii, a new species of ostracod. Ann. Mag. Nat. Hist. ser 10 10:278-280.",
+    "citation": "Lowndes, A.G. 1932. Candona wedgewoodii, a new species of ostracod. Ann. Mag. Nat. Hist. ser 10 10:278-280.",
+    "publicationYear": "1932",
+    "validatorid": 18466,
+    "validatorName": "Horne, David",
+    "validatedate": "2026-12-13T00:00:00.000Z"
   },
   "53158": {
     "taxonid": 53158,
@@ -523478,6 +523610,39 @@
     "validatorName": "Finsinger, Walter",
     "validatedate": "2026-12-07T00:00:00.000Z"
   },
+  "70299": {
+    "taxonid": 70299,
+    "author": "Otto Müller, 1898",
+    "publicationid": 4591,
+    "publication": "Müller, O. 1910. Bacillariaceen aus dem Nyassalande und einigen benachbarten Gebieten. Botanische Jahrbucher für Systematik 45: 69-122 +2pl.",
+    "citation": "Müller, O. 1910. Bacillariaceen aus dem Nyassalande und einigen benachbarten Gebieten. Botanische Jahrbucher für Systematik 45: 69-122 +2pl.",
+    "publicationYear": "1910",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70306": {
+    "taxonid": 70306,
+    "author": "C.Brockmann, 1950",
+    "publicationid": 3806,
+    "publication": "Brockmann, C. 1950. Die Watt-Diatomeen der schleswig-holsteinischen Westlüste. Abhandlungen der Senckenbergischen Naturforschenden Gesellschaft 478: 1-26.",
+    "citation": "Brockmann, C. 1950. Die Watt-Diatomeen der schleswig-holsteinischen Westlüste. Abhandlungen der Senckenbergischen Naturforschenden Gesellschaft 478: 1-26.",
+    "publicationYear": "1950",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70328": {
+    "taxonid": 70328,
+    "author": "Say, 1821",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "53206": {
     "taxonid": 53206,
     "author": null,
@@ -523543,6 +523708,17 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
+  },
+  "70368": {
+    "taxonid": 70368,
+    "author": "(Lowndes, 1932)",
+    "publicationid": 19243,
+    "publication": "Lowndes, A.G. 1932. Candona wedgewoodii, a new species of ostracod. Ann. Mag. Nat. Hist. ser 10 10:278-280.",
+    "citation": "Lowndes, A.G. 1932. Candona wedgewoodii, a new species of ostracod. Ann. Mag. Nat. Hist. ser 10 10:278-280.",
+    "publicationYear": "1932",
+    "validatorid": 18466,
+    "validatorName": "Horne, David",
+    "validatedate": "2026-12-13T00:00:00.000Z"
   },
   "53222": {
     "taxonid": 53222,
@@ -523632,6 +523808,17 @@
     "validatorName": "Finsinger, Walter",
     "validatedate": "2026-12-07T00:00:00.000Z"
   },
+  "70300": {
+    "taxonid": 70300,
+    "author": "Hustedt, 1961",
+    "publicationid": 4249,
+    "publication": "Hustedt, F. 1961. Die Kieselalgen Deutschlands, Österreichs und der Schweiz unter Berücksichtigung der übrigen Länder Europas sowie der angrenzenden Meeresgebiete. In: Dr. L. Rabenhorsts Krypogamen-Flora von Deutschland, Österreich und der Schweiz. Akademische Verlagsgesellschaft, Leipzig 7(3,1): 1-160.",
+    "citation": "Hustedt, F. 1961. Die Kieselalgen Deutschlands, Österreichs und der Schweiz unter Berücksichtigung der übrigen Länder Europas sowie der angrenzenden Meeresgebiete. In: Dr. L. Rabenhorsts Krypogamen-Flora von Deutschland, Österreich und der Schweiz. Akademische Verlagsgesellschaft, Leipzig 7(3,1): 1-160.",
+    "publicationYear": "1961",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
   "53246": {
     "taxonid": 53246,
     "author": null,
@@ -523642,6 +523829,39 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
+  },
+  "70307": {
+    "taxonid": 70307,
+    "author": null,
+    "publicationid": 4087,
+    "publication": "Germain, H.  1981.  Flore des diatomées (Diatomophycées) eaux douces et saumâtres du Massif Armoricain et des contrées voisines d'Europe occidentale.  Collection Faunes et Flores actuelles.  N. Boubée ed., Paris.  444pp+169pls.",
+    "citation": "Germain, H.  1981.  Flore des diatomées (Diatomophycées) eaux douces et saumâtres du Massif Armoricain et des contrées voisines d'Europe occidentale.  Collection Faunes et Flores actuelles.  N. Boubée ed., Paris.  444pp+169pls.",
+    "publicationYear": "1981",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70329": {
+    "taxonid": 70329,
+    "author": "Turton, 1831",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
+  "70369": {
+    "taxonid": 70369,
+    "author": "Lowndes, 1932",
+    "publicationid": 19243,
+    "publication": "Lowndes, A.G. 1932. Candona wedgewoodii, a new species of ostracod. Ann. Mag. Nat. Hist. ser 10 10:278-280.",
+    "citation": "Lowndes, A.G. 1932. Candona wedgewoodii, a new species of ostracod. Ann. Mag. Nat. Hist. ser 10 10:278-280.",
+    "publicationYear": "1932",
+    "validatorid": 18466,
+    "validatorName": "Horne, David",
+    "validatedate": "2026-12-13T00:00:00.000Z"
   },
   "53275": {
     "taxonid": 53275,
@@ -523764,6 +523984,50 @@
     "validatorName": null,
     "validatedate": null
   },
+  "70287": {
+    "taxonid": 70287,
+    "author": "Kaplan et al., 2019",
+    "publicationid": 21709,
+    "publication": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "citation": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "publicationYear": "2019",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-07T00:00:00.000Z"
+  },
+  "70301": {
+    "taxonid": 70301,
+    "author": "Cholnoky, 1963",
+    "publicationid": 3869,
+    "publication": "Cholnoky, B.J. 1963. Beiträge zur Kenntnis der Ökologie der Diatomeen des Swakop-Flusses in Südwest-Afrika. Revista de Biologia 3(2-4): 233-260.",
+    "citation": "Cholnoky, B.J. 1963. Beiträge zur Kenntnis der Ökologie der Diatomeen des Swakop-Flusses in Südwest-Afrika. Revista de Biologia 3(2-4): 233-260.",
+    "publicationYear": "1963",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70308": {
+    "taxonid": 70308,
+    "author": "van Heurck, 1885",
+    "publicationid": 4977,
+    "publication": "Van Heurck, H. 1885. Synopsis des Diatomées de Belgique. Texte. Martin Brouwers & Co., Anvers. 235 pp.",
+    "citation": "Van Heurck, H. 1885. Synopsis des Diatomées de Belgique. Texte. Martin Brouwers & Co., Anvers. 235 pp.",
+    "publicationYear": "1885",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70330": {
+    "taxonid": 70330,
+    "author": "Fitzinger, 1833",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "53302": {
     "taxonid": 53302,
     "author": null,
@@ -523785,6 +524049,17 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
+  },
+  "70370": {
+    "taxonid": 70370,
+    "author": "Diebel, 1968",
+    "publicationid": 22312,
+    "publication": "Diebel, K. 1968. Neue Limnocythere-Arten (Ostracoda) aus dem deutschen Pleistozan. Monatsberichte der Deutschen Akademie der Wissenschaften zu Berlin 10:519-538.",
+    "citation": "Diebel, K. 1968. Neue Limnocythere-Arten (Ostracoda) aus dem deutschen Pleistozan. Monatsberichte der Deutschen Akademie der Wissenschaften zu Berlin 10:519-538.",
+    "publicationYear": "1968",
+    "validatorid": 18466,
+    "validatorName": "Horne, David",
+    "validatedate": "2026-12-13T00:00:00.000Z"
   },
   "53307": {
     "taxonid": 53307,
@@ -523973,6 +524248,50 @@
     "validatorName": null,
     "validatedate": null
   },
+  "70288": {
+    "taxonid": 70288,
+    "author": "L., 1753/Stokes, 1787",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-07T00:00:00.000Z"
+  },
+  "70302": {
+    "taxonid": 70302,
+    "author": "Hustedt, 1949",
+    "publicationid": 4231,
+    "publication": "Hustedt, F. 1949. Diatomeen von der Sinai-Halbinsel und aus dem Libanon-Gebiet. Hydrobiologia 2: 24-55.",
+    "citation": "Hustedt, F. 1949. Diatomeen von der Sinai-Halbinsel und aus dem Libanon-Gebiet. Hydrobiologia 2: 24-55.",
+    "publicationYear": "1949",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70309": {
+    "taxonid": 70309,
+    "author": "P. Sanchez, 1993",
+    "publicationid": 22308,
+    "publication": "Sánchez-Castillo, P.M. 1993. Amphora margalefii Tomàs var. lacustris P. Sánchez var. nova, a new brackish water diatom. In: H. van Dam (ed.), Proceedings of the Twelfth International Diatom Symposium, Renesse. Hydrobiologia 269/270:81-86.",
+    "citation": "Sánchez-Castillo, P.M. 1993. Amphora margalefii Tomàs var. lacustris P. Sánchez var. nova, a new brackish water diatom. In: H. van Dam (ed.), Proceedings of the Twelfth International Diatom Symposium, Renesse. Hydrobiologia 269/270:81-86.",
+    "publicationYear": "1993",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70331": {
+    "taxonid": 70331,
+    "author": "O. F. Müller, 1773",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "53351": {
     "taxonid": 53351,
     "author": null,
@@ -524049,6 +524368,17 @@
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
+  },
+  "70371": {
+    "taxonid": 70371,
+    "author": "Diebel, 1968",
+    "publicationid": 22312,
+    "publication": "Diebel, K. 1968. Neue Limnocythere-Arten (Ostracoda) aus dem deutschen Pleistozan. Monatsberichte der Deutschen Akademie der Wissenschaften zu Berlin 10:519-538.",
+    "citation": "Diebel, K. 1968. Neue Limnocythere-Arten (Ostracoda) aus dem deutschen Pleistozan. Monatsberichte der Deutschen Akademie der Wissenschaften zu Berlin 10:519-538.",
+    "publicationYear": "1968",
+    "validatorid": 18466,
+    "validatorName": "Horne, David",
+    "validatedate": "2026-12-13T00:00:00.000Z"
   },
   "53365": {
     "taxonid": 53365,
@@ -524446,6 +524776,50 @@
     "validatorName": null,
     "validatedate": null
   },
+  "70289": {
+    "taxonid": 70289,
+    "author": "Stokes, 1787",
+    "publicationid": 19191,
+    "publication": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "citation": "World Flora Online. 2023. WFO Plant List. Snapshots of the taxonomy. https://wfoplantlist.org/plant-list/.",
+    "publicationYear": "2023",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-07T00:00:00.000Z"
+  },
+  "70303": {
+    "taxonid": 70303,
+    "author": "Grun. in Van Heurck",
+    "publicationid": 4972,
+    "publication": "Van Heurck, H. 1880-1885.  Synopsis des Diatomées de Belgique. Atlas. Ducaju & Cie., Anvers.",
+    "citation": "Van Heurck, H. 1880-1885.  Synopsis des Diatomées de Belgique. Atlas. Ducaju & Cie., Anvers.",
+    "publicationYear": "1885",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70310": {
+    "taxonid": 70310,
+    "author": "(W.Gregory) Grunow, 1880",
+    "publicationid": 4112,
+    "publication": "Grunow, A. 1878. Algen und Diatomeen aus dem Kaspischen Meere. Sitzungsberichte und Abhandlungen der Naturwissenschaftlichen Gesellschaft Isis, Dresden .",
+    "citation": "Grunow, A. 1878. Algen und Diatomeen aus dem Kaspischen Meere. Sitzungsberichte und Abhandlungen der Naturwissenschaftlichen Gesellschaft Isis, Dresden .",
+    "publicationYear": "1878",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70332": {
+    "taxonid": 70332,
+    "author": "Say, 1824",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "53435": {
     "taxonid": 53435,
     "author": null,
@@ -524537,6 +524911,39 @@
   "70265": {
     "taxonid": 70265,
     "author": "Ameghino, 1881",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
+  "70290": {
+    "taxonid": 70290,
+    "author": "Brid., 1827",
+    "publicationid": 9490,
+    "publication": "Euro+Med. 2006+. Euro+Med PlantBase - the information resource for Euro-Mediterranean plant diversity. http://ww2.bgbm.org/EuroPlusMed/.",
+    "citation": "Euro+Med. 2006+. Euro+Med PlantBase - the information resource for Euro-Mediterranean plant diversity. http://ww2.bgbm.org/EuroPlusMed/.",
+    "publicationYear": "2006+",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-07T00:00:00.000Z"
+  },
+  "70311": {
+    "taxonid": 70311,
+    "author": "Brightwell, 1856",
+    "publicationid": 22309,
+    "publication": "Brightwell, T. 1856. On the filamentous long-horned Diatomaceae, with a description of two new species. Quarterly Journal of Microscopical Science 4:105-109.",
+    "citation": "Brightwell, T. 1856. On the filamentous long-horned Diatomaceae, with a description of two new species. Quarterly Journal of Microscopical Science 4:105-109.",
+    "publicationYear": "1856",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70333": {
+    "taxonid": 70333,
+    "author": "Sterki, 1894",
     "publicationid": 1533,
     "publication": null,
     "citation": null,
@@ -524864,6 +525271,39 @@
     "validatorName": null,
     "validatedate": null
   },
+  "70291": {
+    "taxonid": 70291,
+    "author": "Brid., 1827",
+    "publicationid": 9490,
+    "publication": "Euro+Med. 2006+. Euro+Med PlantBase - the information resource for Euro-Mediterranean plant diversity. http://ww2.bgbm.org/EuroPlusMed/.",
+    "citation": "Euro+Med. 2006+. Euro+Med PlantBase - the information resource for Euro-Mediterranean plant diversity. http://ww2.bgbm.org/EuroPlusMed/.",
+    "publicationYear": "2006+",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-07T00:00:00.000Z"
+  },
+  "70312": {
+    "taxonid": 70312,
+    "author": null,
+    "publicationid": 22295,
+    "publication": "Reed, J.M. 1998. A diatom-conductivity transfer function for Spanish salt lakes. Journal of Paleolimnology 19:399–416. [DOI: 10.1023/A:1007934627134]",
+    "citation": "Reed, J.M. 1998. A diatom-conductivity transfer function for Spanish salt lakes. Journal of Paleolimnology 19:399–416. [DOI: 10.1023/A:1007934627134]",
+    "publicationYear": "1998",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70334": {
+    "taxonid": 70334,
+    "author": "Morse, 1864",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "53540": {
     "taxonid": 53540,
     "author": null,
@@ -525029,6 +525469,39 @@
     "validatorName": null,
     "validatedate": null
   },
+  "70292": {
+    "taxonid": 70292,
+    "author": "Kaplan et al., 2019",
+    "publicationid": 21709,
+    "publication": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "citation": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "publicationYear": "2019",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-07T00:00:00.000Z"
+  },
+  "70313": {
+    "taxonid": 70313,
+    "author": "Brébisson, 1849",
+    "publicationid": 4412,
+    "publication": "Kützing, F.T. 1849. Species Algarum. Lipsiae. F.A. Brockhaus. 922 pp.",
+    "citation": "Kützing, F.T. 1849. Species Algarum. Lipsiae. F.A. Brockhaus. 922 pp.",
+    "publicationYear": "1849",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70335": {
+    "taxonid": 70335,
+    "author": "Risso, 1826",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "53573": {
     "taxonid": 53573,
     "author": null,
@@ -525142,6 +525615,39 @@
   "70268": {
     "taxonid": 70268,
     "author": "Desmarest, 1817",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
+  "70293": {
+    "taxonid": 70293,
+    "author": "Corb., 1894",
+    "publicationid": 21709,
+    "publication": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "citation": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "publicationYear": "2019",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-07T00:00:00.000Z"
+  },
+  "70314": {
+    "taxonid": 70314,
+    "author": "Grunow, 1893",
+    "publicationid": 22310,
+    "publication": "Schmidt, A. 1894. Atlas der Diatomaceen-kunde. [Series IV: Heft 49]. pp. pls 189-192. Leipzig: [O.R. Reisland].",
+    "citation": "Schmidt, A. 1894. Atlas der Diatomaceen-kunde. [Series IV: Heft 49]. pp. pls 189-192. Leipzig: [O.R. Reisland].",
+    "publicationYear": "1894",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70336": {
+    "taxonid": 70336,
+    "author": "Reinhardt, 1883",
     "publicationid": 1533,
     "publication": null,
     "citation": null,
@@ -525348,6 +525854,39 @@
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-12-05T00:00:00.000Z"
   },
+  "70294": {
+    "taxonid": 70294,
+    "author": "Meier et al., 2013",
+    "publicationid": 22305,
+    "publication": "Meier, M.K., E. Urmi, N. Schnyder, A. Bergamini, and H. Hofmann. Swiss bryophytes. https://www.swissbryophytes.ch/index.php/de/moose/checklisten.",
+    "citation": "Meier, M.K., E. Urmi, N. Schnyder, A. Bergamini, and H. Hofmann. Swiss bryophytes. https://www.swissbryophytes.ch/index.php/de/moose/checklisten.",
+    "publicationYear": "Swiss bryophytes",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-07T00:00:00.000Z"
+  },
+  "70315": {
+    "taxonid": 70315,
+    "author": "(Grunow) Krammer, 1987",
+    "publicationid": 4427,
+    "publication": "Lange-Bertalot, H. and K. Krammer. 1987. Bacillariaceae Epithemiaceae Surirellaceae. Neae und wenig bekannte Taxa, neae Kombinationen und Synonyme sowie Bemerkungen und Erganzungen zu den Naviculaceae. Bibliotheca Diatomologica 15: 289 pp., 62 pls.",
+    "citation": "Lange-Bertalot, H. and K. Krammer. 1987. Bacillariaceae Epithemiaceae Surirellaceae. Neae und wenig bekannte Taxa, neae Kombinationen und Synonyme sowie Bemerkungen und Erganzungen zu den Naviculaceae. Bibliotheca Diatomologica 15: 289 pp., 62 pls.",
+    "publicationYear": "1987",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70337": {
+    "taxonid": 70337,
+    "author": "Morse, 1864",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "53689": {
     "taxonid": 53689,
     "author": null,
@@ -525480,6 +526019,28 @@
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-12-05T00:00:00.000Z"
   },
+  "70295": {
+    "taxonid": 70295,
+    "author": "Kaplan et al., 2019",
+    "publicationid": 21709,
+    "publication": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "citation": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "publicationYear": "2019",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-07T00:00:00.000Z"
+  },
+  "70316": {
+    "taxonid": 70316,
+    "author": "(Grunow) Cleve, 1894",
+    "publicationid": 3881,
+    "publication": "Cleve, P.T. 1894. Synopsis of the naviculoid diatoms. Part I. Kongliga svenska Vetenskaps-Akademiens Handlingar, Ny Foljd 26(2): 1-194, 5 pls.",
+    "citation": "Cleve, P.T. 1894. Synopsis of the naviculoid diatoms. Part I. Kongliga svenska Vetenskaps-Akademiens Handlingar, Ny Foljd 26(2): 1-194, 5 pls.",
+    "publicationYear": "1894",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
   "53713": {
     "taxonid": 53713,
     "author": null,
@@ -525599,6 +526160,17 @@
     "publicationYear": null,
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
+    "validatedate": null
+  },
+  "70338": {
+    "taxonid": 70338,
+    "author": "Pilsbry, 1939",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
     "validatedate": null
   },
   "53733": {
@@ -525898,6 +526470,39 @@
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-12-05T00:00:00.000Z"
   },
+  "70296": {
+    "taxonid": 70296,
+    "author": "Kaplan et al., 2019",
+    "publicationid": 21709,
+    "publication": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "citation": "Kaplan, Z. 2019. Klíč ke květeně České republiky. Academia, Praha.",
+    "publicationYear": "2019",
+    "validatorid": 16396,
+    "validatorName": "Šolcová, Anna",
+    "validatedate": "2026-12-07T00:00:00.000Z"
+  },
+  "70317": {
+    "taxonid": 70317,
+    "author": "Cleve, 1895",
+    "publicationid": 3881,
+    "publication": "Cleve, P.T. 1894. Synopsis of the naviculoid diatoms. Part I. Kongliga svenska Vetenskaps-Akademiens Handlingar, Ny Foljd 26(2): 1-194, 5 pls.",
+    "citation": "Cleve, P.T. 1894. Synopsis of the naviculoid diatoms. Part I. Kongliga svenska Vetenskaps-Akademiens Handlingar, Ny Foljd 26(2): 1-194, 5 pls.",
+    "publicationYear": "1894",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70339": {
+    "taxonid": 70339,
+    "author": "Pilsbry, 1904",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "53780": {
     "taxonid": 53780,
     "author": null,
@@ -526073,6 +526678,28 @@
     "validatorid": 16396,
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-12-05T00:00:00.000Z"
+  },
+  "70318": {
+    "taxonid": 70318,
+    "author": "(Ag.) Van Heurck, 1885",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70340": {
+    "taxonid": 70340,
+    "author": "Gould, 1846",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "53827": {
     "taxonid": 53827,
@@ -526382,6 +527009,28 @@
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-12-05T00:00:00.000Z"
   },
+  "70319": {
+    "taxonid": 70319,
+    "author": "Fontell, 1917",
+    "publicationid": 4042,
+    "publication": "Fontell, C.W. 1917. Süßwasserdiatomeen aus Ober-Jömtland in Schweden. Arkiv fur Botanik 14(21): 1-68, 2 pls.",
+    "citation": "Fontell, C.W. 1917. Süßwasserdiatomeen aus Ober-Jömtland in Schweden. Arkiv fur Botanik 14(21): 1-68, 2 pls.",
+    "publicationYear": "1917",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70341": {
+    "taxonid": 70341,
+    "author": "Möllendorff, 1890",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "53907": {
     "taxonid": 53907,
     "author": null,
@@ -526602,6 +527251,28 @@
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-12-05T00:00:00.000Z"
   },
+  "70320": {
+    "taxonid": 70320,
+    "author": "Krasske, 1948",
+    "publicationid": 4393,
+    "publication": "Krasske, G. 1948. Diatomeen tropischer Moosrasen. Svensk Botanisk Tidskrift 42(4): 404-443.",
+    "citation": "Krasske, G. 1948. Diatomeen tropischer Moosrasen. Svensk Botanisk Tidskrift 42(4): 404-443.",
+    "publicationYear": "1948",
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-08T00:00:00.000Z"
+  },
+  "70342": {
+    "taxonid": 70342,
+    "author": "H.B. Baker, 1928",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "53941": {
     "taxonid": 53941,
     "author": null,
@@ -526756,6 +527427,17 @@
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-12-05T00:00:00.000Z"
   },
+  "70343": {
+    "taxonid": 70343,
+    "author": "Reinhardt, 1883",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "54006": {
     "taxonid": 54006,
     "author": null,
@@ -526832,6 +527514,17 @@
     "validatorid": 16396,
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-12-05T00:00:00.000Z"
+  },
+  "70344": {
+    "taxonid": 70344,
+    "author": "Muller, 1774",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "54036": {
     "taxonid": 54036,
@@ -526987,6 +527680,17 @@
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-12-05T00:00:00.000Z"
   },
+  "70345": {
+    "taxonid": 70345,
+    "author": "Thiele, 1931",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "54095": {
     "taxonid": 54095,
     "author": null,
@@ -527085,6 +527789,17 @@
     "validatorid": 16396,
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-12-05T00:00:00.000Z"
+  },
+  "70346": {
+    "taxonid": 70346,
+    "author": "Fitzinger, 1833",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "54155": {
     "taxonid": 54155,
@@ -527251,6 +527966,17 @@
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-12-05T00:00:00.000Z"
   },
+  "70347": {
+    "taxonid": 70347,
+    "author": "Newcomb, 1864",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "54187": {
     "taxonid": 54187,
     "author": null,
@@ -527305,6 +528031,17 @@
     "validatorid": 16396,
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-12-05T00:00:00.000Z"
+  },
+  "70348": {
+    "taxonid": 70348,
+    "author": "Pilsbry, 1890",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "54237": {
     "taxonid": 54237,
@@ -527415,6 +528152,17 @@
     "validatorid": 16396,
     "validatorName": "Šolcová, Anna",
     "validatedate": "2026-12-05T00:00:00.000Z"
+  },
+  "70349": {
+    "taxonid": 70349,
+    "author": "Batsch, 1789",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "54290": {
     "taxonid": 54290,
@@ -527546,6 +528294,17 @@
     "publicationYear": null,
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
+    "validatedate": null
+  },
+  "70350": {
+    "taxonid": 70350,
+    "author": "Batsch, 1789",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
     "validatedate": null
   },
   "54357": {
@@ -528087,6 +528846,17 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
+  "70351": {
+    "taxonid": 70351,
+    "author": "Rafinesque, 1820",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "54431": {
     "taxonid": 54431,
     "author": null,
@@ -528395,6 +529165,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
   },
+  "70352": {
+    "taxonid": 70352,
+    "author": "Muller, 1774",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "54470": {
     "taxonid": 54470,
     "author": null,
@@ -528460,6 +529241,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70353": {
+    "taxonid": 70353,
+    "author": "Pilsbry, 1900",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "54503": {
     "taxonid": 54503,
@@ -528912,6 +529704,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
   },
+  "70354": {
+    "taxonid": 70354,
+    "author": "Férussac, 1821",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "54592": {
     "taxonid": 54592,
     "author": null,
@@ -528988,6 +529791,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70355": {
+    "taxonid": 70355,
+    "author": "Muller, 1774",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "54607": {
     "taxonid": 54607,
@@ -529197,6 +530011,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70356": {
+    "taxonid": 70356,
+    "author": "Pilsbry, 1948",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "54660": {
     "taxonid": 54660,
@@ -529669,6 +530494,17 @@
     "publicationYear": null,
     "validatorid": 202,
     "validatorName": "Manny, Bruce A.",
+    "validatedate": null
+  },
+  "70357": {
+    "taxonid": 70357,
+    "author": "Pilsbry, 1919",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
     "validatedate": null
   },
   "54720": {
@@ -530749,6 +531585,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
   },
+  "70358": {
+    "taxonid": 70358,
+    "author": "J. Fleming, 1828",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "70232": {
     "taxonid": 70232,
     "author": "Linnaeus, 1753|(Linnaeus) Mill., 1754",
@@ -530759,6 +531606,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70359": {
+    "taxonid": 70359,
+    "author": "Nekola & Coles, 2014",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "54844": {
     "taxonid": 54844,
@@ -530825,6 +531683,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70360": {
+    "taxonid": 70360,
+    "author": "Steenberg, 1925",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "54872": {
     "taxonid": 54872,
@@ -531034,6 +531903,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70361": {
+    "taxonid": 70361,
+    "author": "Westerlund, 1878",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "54931": {
     "taxonid": 54931,
@@ -531320,6 +532200,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70362": {
+    "taxonid": 70362,
+    "author": "Ingersoll, 1875",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "54977": {
     "taxonid": 54977,
@@ -531673,6 +532564,17 @@
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
   },
+  "70363": {
+    "taxonid": 70363,
+    "author": null,
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "55060": {
     "taxonid": 55060,
     "author": null,
@@ -531727,6 +532629,17 @@
     "validatorid": 8713,
     "validatorName": "Kuneš, Petr",
     "validatedate": "2026-11-26T00:00:00.000Z"
+  },
+  "70364": {
+    "taxonid": 70364,
+    "author": "F. C. Baker, 1928",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "55084": {
     "taxonid": 55084,
@@ -532036,6 +532949,17 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
+  "70365": {
+    "taxonid": 70365,
+    "author": "Beck, 1837",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
+  },
   "55151": {
     "taxonid": 55151,
     "author": null,
@@ -532134,6 +533058,17 @@
     "validatorid": 10,
     "validatorName": "Ashworth, Allan C.",
     "validatedate": "2017-12-18T00:00:00.000Z"
+  },
+  "70366": {
+    "taxonid": 70366,
+    "author": "Beck, 1837",
+    "publicationid": 1533,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": null,
+    "validatorName": null,
+    "validatedate": null
   },
   "55194": {
     "taxonid": 55194,
@@ -651077,17 +652012,6 @@
     "validatorid": 20326,
     "validatorName": "Antczak-Orlewska, Olga",
     "validatedate": "2026-08-19T00:00:00.000Z"
-  },
-  "50773": {
-    "taxonid": 50773,
-    "author": "(Lowndes, 1932)",
-    "publicationid": 19243,
-    "publication": "Lowndes, A.G. 1932. Candona wedgewoodii, a new species of ostracod. Ann. Mag. Nat. Hist. ser 10 10:278-280.",
-    "citation": "Lowndes, A.G. 1932. Candona wedgewoodii, a new species of ostracod. Ann. Mag. Nat. Hist. ser 10 10:278-280.",
-    "publicationYear": "1932",
-    "validatorid": 18466,
-    "validatorName": "Horne, David",
-    "validatedate": "2026-07-29T00:00:00.000Z"
   },
   "69749": {
     "taxonid": 69749,
