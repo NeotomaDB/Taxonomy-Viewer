@@ -16409,21 +16409,6 @@
     ]
   },
   {
-    "valid_id": 50091,
-    "valid_name": "Ilyocypris salebrosa",
-    "taxagroupid": "OST",
-    "synonyms": [
-      {
-        "invalid_id": 52692,
-        "invalid_name": "Pelocypris alatabulbosa",
-        "synonymtypeid": 1,
-        "synonymtype": "taxonomic, heterotypic, or subjective synonym",
-        "recdatecreated": "2024-09-19T06:24:13.000Z",
-        "recdatemodified": "2024-09-19T06:24:13.000Z"
-      }
-    ]
-  },
-  {
     "valid_id": 49475,
     "valid_name": "Isocypris beauchampi",
     "taxagroupid": "OST",
@@ -17053,6 +17038,21 @@
         "synonymtype": "nomenclatural, homotypic, or objective synonym",
         "recdatecreated": "2022-11-04T09:32:28.000Z",
         "recdatemodified": "2022-11-04T09:32:28.000Z"
+      }
+    ]
+  },
+  {
+    "valid_id": 70372,
+    "valid_name": "Pseudocandona punctata",
+    "taxagroupid": "OST",
+    "synonyms": [
+      {
+        "invalid_id": 14472,
+        "invalid_name": "Candona punctata",
+        "synonymtypeid": 1,
+        "synonymtype": "taxonomic, heterotypic, or subjective synonym",
+        "recdatecreated": "2026-12-14T18:57:23.000Z",
+        "recdatemodified": "2026-12-16T17:51:00.000Z"
       }
     ]
   },
@@ -17735,7 +17735,7 @@
   },
   {
     "valid_id": 67537,
-    "valid_name": "Galeripora arenaria ",
+    "valid_name": "Galeripora arenaria",
     "taxagroupid": "TES",
     "synonyms": [
       {
@@ -17825,7 +17825,7 @@
   },
   {
     "valid_id": 67540,
-    "valid_name": "Galeripora bathystoma ",
+    "valid_name": "Galeripora bathystoma",
     "taxagroupid": "TES",
     "synonyms": [
       {

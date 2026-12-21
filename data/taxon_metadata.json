@@ -149060,17 +149060,6 @@
     "validatorName": null,
     "validatedate": null
   },
-  "14472": {
-    "taxonid": 14472,
-    "author": "Furtos, 1933",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 44,
-    "validatorName": "Grimm, Eric Christopher",
-    "validatedate": "2013-02-21T00:00:00.000Z"
-  },
   "14473": {
     "taxonid": 14473,
     "author": "Alm, 1914",
@@ -149169,6 +149158,17 @@
     "validatorid": null,
     "validatorName": null,
     "validatedate": null
+  },
+  "14472": {
+    "taxonid": 14472,
+    "author": "Furtos, 1933",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 684,
+    "validatorName": "Smith, Alison Jean",
+    "validatedate": "2026-12-14T00:00:00.000Z"
   },
   "14477": {
     "taxonid": 14477,
@@ -521245,17 +521245,6 @@
     "validatorName": "Horne, David",
     "validatedate": "2024-09-19T00:00:00.000Z"
   },
-  "52692": {
-    "taxonid": 52692,
-    "author": "Delorme, 1970",
-    "publicationid": 19025,
-    "publication": "Delorme, L.D. 1970. Freshwater ostracodes of Canada, Part 4. Families Ilyocyprididae, Notodromadidae, Darwinulidae, Cytherideidae and Entocytheridae. Canadian Journal of Zoology 48:1251-1259.",
-    "citation": "Delorme, L.D. 1970. Freshwater ostracodes of Canada, Part 4. Families Ilyocyprididae, Notodromadidae, Darwinulidae, Cytherideidae and Entocytheridae. Canadian Journal of Zoology 48:1251-1259.",
-    "publicationYear": "1970",
-    "validatorid": 18466,
-    "validatorName": "Horne, David",
-    "validatedate": "2024-09-19T00:00:00.000Z"
-  },
   "52693": {
     "taxonid": 52693,
     "author": "Linnaeus, 1753",
@@ -523060,6 +523049,50 @@
     "validatorName": "Manny, Bruce A.",
     "validatedate": null
   },
+  "70374": {
+    "taxonid": 70374,
+    "author": "Joly, 2007",
+    "publicationid": 22321,
+    "publication": "Joly, C., L. Barillé, M. Barreau, A. Mancheron, and L. Visset. 2007. Review of Palaeobotany and Palynology. 146 1-4(221-233). https://doi.org/10.1016/j.revpalbo.2007.04.003.",
+    "citation": "Joly, C., L. Barillé, M. Barreau, A. Mancheron, and L. Visset. 2007. Review of Palaeobotany and Palynology. 146 1-4(221-233). https://doi.org/10.1016/j.revpalbo.2007.04.003.",
+    "publicationYear": "2007",
+    "validatorid": 22018,
+    "validatorName": "Braga, Lorenzo",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
+  "70375": {
+    "taxonid": 70375,
+    "author": "Brooks et al., 2007",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
+  "70377": {
+    "taxonid": 70377,
+    "author": "Straus, 1820",
+    "publicationid": 19086,
+    "publication": "Straus, H.E. 1821. Mémoire sur les Cypris, de la classe des Crustacés. Mémoires du Muséum d'histoire naturelle 7:33-61.",
+    "citation": "Straus, H.E. 1821. Mémoire sur les Cypris, de la classe des Crustacés. Mémoires du Muséum d'histoire naturelle 7:33-61.",
+    "publicationYear": "1821",
+    "validatorid": 10211,
+    "validatorName": "Morales del Molino, César",
+    "validatedate": "2026-12-16T00:00:00.000Z"
+  },
+  "70378": {
+    "taxonid": 70378,
+    "author": null,
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-20T00:00:00.000Z"
+  },
   "53111": {
     "taxonid": 53111,
     "author": null,
@@ -523257,6 +523290,39 @@
     "validatorid": 18466,
     "validatorName": "Horne, David",
     "validatedate": "2026-12-13T00:00:00.000Z"
+  },
+  "70372": {
+    "taxonid": 70372,
+    "author": "(Furtos, 1933)",
+    "publicationid": 22313,
+    "publication": "Furtos, N.C. 1933. Bulletin 29: The Ostracoda of Ohio. Ohio Biological Survey V (6):413-523.",
+    "citation": "Furtos, N.C. 1933. Bulletin 29: The Ostracoda of Ohio. Ohio Biological Survey V (6):413-523.",
+    "publicationYear": "1933",
+    "validatorid": 684,
+    "validatorName": "Smith, Alison Jean",
+    "validatedate": "2026-12-14T00:00:00.000Z"
+  },
+  "70376": {
+    "taxonid": 70376,
+    "author": "Wiederholm, 1983",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
+  "70379": {
+    "taxonid": 70379,
+    "author": null,
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-20T00:00:00.000Z"
   },
   "53158": {
     "taxonid": 53158,
@@ -523720,6 +523786,17 @@
     "validatorName": "Horne, David",
     "validatedate": "2026-12-13T00:00:00.000Z"
   },
+  "70380": {
+    "taxonid": 70380,
+    "author": null,
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-20T00:00:00.000Z"
+  },
   "53222": {
     "taxonid": 53222,
     "author": null,
@@ -523862,6 +523939,17 @@
     "validatorid": 18466,
     "validatorName": "Horne, David",
     "validatedate": "2026-12-13T00:00:00.000Z"
+  },
+  "70381": {
+    "taxonid": 70381,
+    "author": null,
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-20T00:00:00.000Z"
   },
   "53275": {
     "taxonid": 53275,
@@ -524060,6 +524148,17 @@
     "validatorid": 18466,
     "validatorName": "Horne, David",
     "validatedate": "2026-12-13T00:00:00.000Z"
+  },
+  "70382": {
+    "taxonid": 70382,
+    "author": null,
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-20T00:00:00.000Z"
   },
   "53307": {
     "taxonid": 53307,
@@ -524379,6 +524478,17 @@
     "validatorid": 18466,
     "validatorName": "Horne, David",
     "validatedate": "2026-12-13T00:00:00.000Z"
+  },
+  "70383": {
+    "taxonid": 70383,
+    "author": null,
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 16530,
+    "validatorName": "Benito, Xavier",
+    "validatedate": "2026-12-20T00:00:00.000Z"
   },
   "53365": {
     "taxonid": 53365,
@@ -631366,6 +631476,17 @@
     "validatorName": "Duong, Deborah",
     "validatedate": "2025-07-15T00:00:00.000Z"
   },
+  "67537": {
+    "taxonid": 67537,
+    "author": "(Greeff, 1866) González-Miguéns et al., 2021",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 6390,
+    "validatorName": "Booth, Robert K.",
+    "validatedate": "2025-07-18T00:00:00.000Z"
+  },
   "67497": {
     "taxonid": 67497,
     "author": null,
@@ -631626,17 +631747,6 @@
     "publication": "Siemensma, F.J. 2016 onwards. Microworld, world of amoeboid organisms. World-wide electronic publication, Kortenhoef, the Netherlands. http://www.arcella.nl.",
     "citation": "Siemensma, F.J. 2016 onwards. Microworld, world of amoeboid organisms. World-wide electronic publication, Kortenhoef, the Netherlands. http://www.arcella.nl.",
     "publicationYear": "2016 onwards",
-    "validatorid": 6390,
-    "validatorName": "Booth, Robert K.",
-    "validatedate": "2025-07-18T00:00:00.000Z"
-  },
-  "67537": {
-    "taxonid": 67537,
-    "author": "(Greeff, 1866) González-Miguéns et al., 2021",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
     "validatorid": 6390,
     "validatorName": "Booth, Robert K.",
     "validatedate": "2025-07-18T00:00:00.000Z"
@@ -631908,17 +632018,6 @@
   "45416": {
     "taxonid": 45416,
     "author": "Greeff, 1866",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 6390,
-    "validatorName": "Booth, Robert K.",
-    "validatedate": "2025-07-18T00:00:00.000Z"
-  },
-  "67540": {
-    "taxonid": 67540,
-    "author": "(Deflandre, 1928) González-Miguéns et al., 2021",
     "publicationid": null,
     "publication": null,
     "citation": null,
@@ -632432,6 +632531,17 @@
     "validatorid": null,
     "validatorName": null,
     "validatedate": null
+  },
+  "67540": {
+    "taxonid": 67540,
+    "author": "(Deflandre, 1928) González-Miguéns et al., 2021",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 6390,
+    "validatorName": "Booth, Robert K.",
+    "validatedate": "2025-07-18T00:00:00.000Z"
   },
   "67586": {
     "taxonid": 67586,
@@ -643466,6 +643576,105 @@
     "validatorName": "Engels, Stefan",
     "validatedate": null
   },
+  "69008": {
+    "taxonid": 69008,
+    "author": "Brooks et al. (2007)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
+  "69007": {
+    "taxonid": 69007,
+    "author": "Brooks et al. (2007)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
+  "69005": {
+    "taxonid": 69005,
+    "author": "Brooks et al. (2007)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
+  "69006": {
+    "taxonid": 69006,
+    "author": "Brooks et al. (2007)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
+  "69014": {
+    "taxonid": 69014,
+    "author": "Wiederholm (1983)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
+  "69011": {
+    "taxonid": 69011,
+    "author": "Brooks et al. (2007)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
+  "69009": {
+    "taxonid": 69009,
+    "author": "Brooks et al. (2007)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
+  "69010": {
+    "taxonid": 69010,
+    "author": "Brooks et al. (2007)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
+  "69012": {
+    "taxonid": 69012,
+    "author": "Brooks et al. (2007); Wiederholm (1983)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
   "69035": {
     "taxonid": 69035,
     "author": "Andersen et al. (2013)",
@@ -643609,17 +643818,6 @@
     "validatorName": "Engels, Stefan",
     "validatedate": null
   },
-  "69012": {
-    "taxonid": 69012,
-    "author": "Brooks et al. (2007); Wiederholm (1983)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 11525,
-    "validatorName": "Engels, Stefan",
-    "validatedate": null
-  },
   "69015": {
     "taxonid": 69015,
     "author": "Andersen et al. (2013)",
@@ -643631,97 +643829,9 @@
     "validatorName": "Engels, Stefan",
     "validatedate": null
   },
-  "69014": {
-    "taxonid": 69014,
-    "author": "Wiederholm (1983)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 8711,
-    "validatorName": "Wolters, Steffen",
-    "validatedate": "2026-04-14T00:00:00.000Z"
-  },
   "69013": {
     "taxonid": 69013,
     "author": "Wiederholm (1983)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 11525,
-    "validatorName": "Engels, Stefan",
-    "validatedate": null
-  },
-  "69009": {
-    "taxonid": 69009,
-    "author": "Brooks et al. (2007)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 11525,
-    "validatorName": "Engels, Stefan",
-    "validatedate": null
-  },
-  "69011": {
-    "taxonid": 69011,
-    "author": "Brooks et al. (2007)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 11525,
-    "validatorName": "Engels, Stefan",
-    "validatedate": null
-  },
-  "69010": {
-    "taxonid": 69010,
-    "author": "Brooks et al. (2007)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 11525,
-    "validatorName": "Engels, Stefan",
-    "validatedate": null
-  },
-  "69008": {
-    "taxonid": 69008,
-    "author": "Brooks et al. (2007)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 11525,
-    "validatorName": "Engels, Stefan",
-    "validatedate": null
-  },
-  "69006": {
-    "taxonid": 69006,
-    "author": "Brooks et al. (2007)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 11525,
-    "validatorName": "Engels, Stefan",
-    "validatedate": null
-  },
-  "69007": {
-    "taxonid": 69007,
-    "author": "Brooks et al. (2007)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 11525,
-    "validatorName": "Engels, Stefan",
-    "validatedate": null
-  },
-  "69005": {
-    "taxonid": 69005,
-    "author": "Brooks et al. (2007)",
     "publicationid": null,
     "publication": null,
     "citation": null,
@@ -643795,6 +643905,17 @@
     "validatorid": 20331,
     "validatorName": "Jambrovic, Martina",
     "validatedate": "2026-11-06T00:00:00.000Z"
+  },
+  "69068": {
+    "taxonid": 69068,
+    "author": "Brooks et al. (2007)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
   },
   "69085": {
     "taxonid": 69085,
@@ -643909,17 +644030,6 @@
   "69070": {
     "taxonid": 69070,
     "author": "Brooks et al. (2007), Schmid (1993)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 11525,
-    "validatorName": "Engels, Stefan",
-    "validatedate": null
-  },
-  "69068": {
-    "taxonid": 69068,
-    "author": "Brooks et al. (2007)",
     "publicationid": null,
     "publication": null,
     "citation": null,
@@ -644092,6 +644202,50 @@
     "validatorid": 11525,
     "validatorName": "Engels, Stefan",
     "validatedate": null
+  },
+  "69090": {
+    "taxonid": 69090,
+    "author": "Wiederholm (1983)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
+  "69092": {
+    "taxonid": 69092,
+    "author": "Wiederholm (1983)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
+  "69093": {
+    "taxonid": 69093,
+    "author": "Wiederholm (1983)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
+  "69094": {
+    "taxonid": 69094,
+    "author": "Wiederholm (1983)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
   },
   "69122": {
     "taxonid": 69122,
@@ -644313,52 +644467,8 @@
     "validatorName": "Engels, Stefan",
     "validatedate": null
   },
-  "69094": {
-    "taxonid": 69094,
-    "author": "Wiederholm (1983)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 11525,
-    "validatorName": "Engels, Stefan",
-    "validatedate": null
-  },
-  "69092": {
-    "taxonid": 69092,
-    "author": "Wiederholm (1983)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 11525,
-    "validatorName": "Engels, Stefan",
-    "validatedate": null
-  },
-  "69093": {
-    "taxonid": 69093,
-    "author": "Wiederholm (1983)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 11525,
-    "validatorName": "Engels, Stefan",
-    "validatedate": null
-  },
   "69091": {
     "taxonid": 69091,
-    "author": "Wiederholm (1983)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 11525,
-    "validatorName": "Engels, Stefan",
-    "validatedate": null
-  },
-  "69090": {
-    "taxonid": 69090,
     "author": "Wiederholm (1983)",
     "publicationid": null,
     "publication": null,
@@ -644808,6 +644918,17 @@
     "validatorName": "Jambrovic, Martina",
     "validatedate": "2026-11-12T00:00:00.000Z"
   },
+  "69199": {
+    "taxonid": 69199,
+    "author": "Brooks et al. (2007), Bitušík et al. (2025)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
   "69120": {
     "taxonid": 69120,
     "author": "Brooks et al. (2007)",
@@ -644841,17 +644962,6 @@
     "validatorName": "Engels, Stefan",
     "validatedate": null
   },
-  "69199": {
-    "taxonid": 69199,
-    "author": "Brooks et al. (2007), Bitušík et al. (2025)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 11525,
-    "validatorName": "Engels, Stefan",
-    "validatedate": null
-  },
   "69198": {
     "taxonid": 69198,
     "author": "Brooks et al. (2007)",
@@ -644861,7 +644971,7 @@
     "publicationYear": null,
     "validatorid": 11525,
     "validatorName": "Engels, Stefan",
-    "validatedate": null
+    "validatedate": "2026-12-15T00:00:00.000Z"
   },
   "69197": {
     "taxonid": 69197,
@@ -645204,6 +645314,17 @@
     "validatorName": "Engels, Stefan",
     "validatedate": null
   },
+  "69200": {
+    "taxonid": 69200,
+    "author": "Brooks et al. (2007), Schmid (1993)",
+    "publicationid": null,
+    "publication": null,
+    "citation": null,
+    "publicationYear": null,
+    "validatorid": 11525,
+    "validatorName": "Engels, Stefan",
+    "validatedate": "2026-12-15T00:00:00.000Z"
+  },
   "69042": {
     "taxonid": 69042,
     "author": "Wiederholm (1983)",
@@ -645295,17 +645416,6 @@
   "68936": {
     "taxonid": 68936,
     "author": "Brooks et al. (2007)",
-    "publicationid": null,
-    "publication": null,
-    "citation": null,
-    "publicationYear": null,
-    "validatorid": 11525,
-    "validatorName": "Engels, Stefan",
-    "validatedate": null
-  },
-  "69200": {
-    "taxonid": 69200,
-    "author": "Brooks et al. (2007), Schmid (1993)",
     "publicationid": null,
     "publication": null,
     "citation": null,

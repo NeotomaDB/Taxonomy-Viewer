@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:54:00+00:00",
+  "generated_at": "2026-12-21T08:24:52+00:00",
   "taxa": {
     "1": {
       "taxonid": 1,
@@ -108409,14 +108409,6 @@
       "recdatecreated": "2023-11-10T05:20:48.000Z",
       "recdatemodified": "2023-11-10T05:20:48.000Z"
     },
-    "14472": {
-      "taxonid": 14472,
-      "taxonname": "Candona punctata",
-      "highertaxonid": 14452,
-      "taxagroupid": "OST",
-      "recdatecreated": "2013-02-21T00:00:00.000Z",
-      "recdatemodified": "2013-02-21T00:00:00.000Z"
-    },
     "14473": {
       "taxonid": 14473,
       "taxonname": "Candona rectangulata",
@@ -108488,6 +108480,14 @@
       "taxagroupid": "UPA",
       "recdatecreated": "2025-04-06T04:13:57.000Z",
       "recdatemodified": "2025-04-06T04:13:57.000Z"
+    },
+    "14472": {
+      "taxonid": 14472,
+      "taxonname": "Candona punctata",
+      "highertaxonid": null,
+      "taxagroupid": "OST",
+      "recdatecreated": "2013-02-21T00:00:00.000Z",
+      "recdatemodified": "2026-12-14T18:57:22.000Z"
     },
     "14477": {
       "taxonid": 14477,
@@ -379089,14 +379089,6 @@
       "recdatecreated": "2022-12-16T17:32:01.000Z",
       "recdatemodified": "2024-09-19T06:14:36.000Z"
     },
-    "52692": {
-      "taxonid": 52692,
-      "taxonname": "Pelocypris alatabulbosa",
-      "highertaxonid": null,
-      "taxagroupid": "OST",
-      "recdatecreated": "2024-09-19T06:24:12.000Z",
-      "recdatemodified": "2024-09-19T06:24:12.000Z"
-    },
     "52693": {
       "taxonid": 52693,
       "taxonname": "Saxifraga caesia-type",
@@ -380409,6 +380401,38 @@
       "recdatecreated": "2025-05-16T18:00:16.000Z",
       "recdatemodified": "2025-05-16T18:00:16.000Z"
     },
+    "70374": {
+      "taxonid": 70374,
+      "taxonname": "Poaceae (37-47 μm)",
+      "highertaxonid": 39691,
+      "taxagroupid": "VPL",
+      "recdatecreated": "2026-12-15T11:29:40.000Z",
+      "recdatemodified": "2026-12-15T11:30:55.000Z"
+    },
+    "70375": {
+      "taxonid": 70375,
+      "taxonname": "Smittia foliacea-type",
+      "highertaxonid": 69090,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-12-15T17:16:57.000Z",
+      "recdatemodified": "2026-12-15T17:16:57.000Z"
+    },
+    "70377": {
+      "taxonid": 70377,
+      "taxonname": "Daphnia magna",
+      "highertaxonid": 27676,
+      "taxagroupid": "CRU",
+      "recdatecreated": "2026-12-16T13:38:02.000Z",
+      "recdatemodified": "2026-12-16T13:38:02.000Z"
+    },
+    "70378": {
+      "taxonid": 70378,
+      "taxonname": "Diploneis sp. 1 Concejo",
+      "highertaxonid": 24433,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-20T15:04:43.000Z",
+      "recdatemodified": "2026-12-20T15:04:43.000Z"
+    },
     "53111": {
       "taxonid": 53111,
       "taxonname": "Elaphrini",
@@ -380552,6 +380576,30 @@
       "taxagroupid": "OST",
       "recdatecreated": "2023-04-16T06:15:36.000Z",
       "recdatemodified": "2026-12-13T09:24:12.000Z"
+    },
+    "70372": {
+      "taxonid": 70372,
+      "taxonname": "Pseudocandona punctata",
+      "highertaxonid": 14492,
+      "taxagroupid": "OST",
+      "recdatecreated": "2026-12-14T18:52:55.000Z",
+      "recdatemodified": "2026-12-14T18:52:55.000Z"
+    },
+    "70376": {
+      "taxonid": 70376,
+      "taxonname": "Symposiocladius",
+      "highertaxonid": 32190,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-12-15T17:18:25.000Z",
+      "recdatemodified": "2026-12-15T17:18:25.000Z"
+    },
+    "70379": {
+      "taxonid": 70379,
+      "taxonname": "Diploneis sp. 2 Concejo",
+      "highertaxonid": 24433,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-20T15:05:48.000Z",
+      "recdatemodified": "2026-12-20T15:05:48.000Z"
     },
     "53158": {
       "taxonid": 53158,
@@ -380889,6 +380937,14 @@
       "recdatecreated": "2026-12-13T11:10:37.000Z",
       "recdatemodified": "2026-12-13T11:10:37.000Z"
     },
+    "70380": {
+      "taxonid": 70380,
+      "taxonname": "Navicula sp. 1 Salada",
+      "highertaxonid": 22536,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-20T15:17:06.000Z",
+      "recdatemodified": "2026-12-20T15:17:06.000Z"
+    },
     "53222": {
       "taxonid": 53222,
       "taxonname": "Bembidion (Chrysobracteon)",
@@ -380992,6 +381048,14 @@
       "taxagroupid": "OST",
       "recdatecreated": "2026-12-13T11:14:48.000Z",
       "recdatemodified": "2026-12-13T11:18:41.000Z"
+    },
+    "70381": {
+      "taxonid": 70381,
+      "taxonname": "Navicula sp. 2 Medina",
+      "highertaxonid": 22536,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-20T15:18:12.000Z",
+      "recdatemodified": "2026-12-20T15:18:12.000Z"
     },
     "53275": {
       "taxonid": 53275,
@@ -381136,6 +381200,14 @@
       "taxagroupid": "OST",
       "recdatecreated": "2026-12-13T11:26:31.000Z",
       "recdatemodified": "2026-12-13T11:30:47.000Z"
+    },
+    "70382": {
+      "taxonid": 70382,
+      "taxonname": "Navicula sp. 3 (indet central areas)",
+      "highertaxonid": 22536,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-20T15:30:30.000Z",
+      "recdatemodified": "2026-12-20T15:30:30.000Z"
     },
     "53307": {
       "taxonid": 53307,
@@ -381368,6 +381440,14 @@
       "taxagroupid": "OST",
       "recdatecreated": "2026-12-13T11:30:11.000Z",
       "recdatemodified": "2026-12-13T11:31:28.000Z"
+    },
+    "70383": {
+      "taxonid": 70383,
+      "taxonname": "Navicula / Neidium sp.",
+      "highertaxonid": 22536,
+      "taxagroupid": "DIA",
+      "recdatecreated": "2026-12-20T15:42:15.000Z",
+      "recdatemodified": "2026-12-20T15:42:15.000Z"
     },
     "53365": {
       "taxonid": 53365,
@@ -459177,6 +459257,14 @@
       "recdatecreated": "2025-07-15T14:36:10.000Z",
       "recdatemodified": "2025-07-15T14:36:10.000Z"
     },
+    "67537": {
+      "taxonid": 67537,
+      "taxonname": "Galeripora arenaria",
+      "highertaxonid": 67536,
+      "taxagroupid": "TES",
+      "recdatecreated": "2025-07-18T19:48:08.000Z",
+      "recdatemodified": "2026-12-16T19:15:27.000Z"
+    },
     "67497": {
       "taxonid": 67497,
       "taxonname": "Amphora ovalis cf. affinis",
@@ -459368,14 +459456,6 @@
       "taxagroupid": "TES",
       "recdatecreated": "2025-07-18T19:01:38.000Z",
       "recdatemodified": "2025-07-18T19:01:38.000Z"
-    },
-    "67537": {
-      "taxonid": 67537,
-      "taxonname": "Galeripora arenaria ",
-      "highertaxonid": 67536,
-      "taxagroupid": "TES",
-      "recdatecreated": "2025-07-18T19:48:08.000Z",
-      "recdatemodified": "2025-07-18T19:48:08.000Z"
     },
     "67538": {
       "taxonid": 67538,
@@ -459576,14 +459656,6 @@
       "taxagroupid": "TES",
       "recdatecreated": "2021-08-04T17:23:36.000Z",
       "recdatemodified": "2025-07-18T19:54:45.000Z"
-    },
-    "67540": {
-      "taxonid": 67540,
-      "taxonname": "Galeripora bathystoma ",
-      "highertaxonid": 67536,
-      "taxagroupid": "TES",
-      "recdatecreated": "2025-07-18T19:56:09.000Z",
-      "recdatemodified": "2025-07-18T19:56:09.000Z"
     },
     "67541": {
       "taxonid": 67541,
@@ -459952,6 +460024,14 @@
       "taxagroupid": "FUN",
       "recdatecreated": "2025-07-29T08:45:24.000Z",
       "recdatemodified": "2025-07-29T08:45:24.000Z"
+    },
+    "67540": {
+      "taxonid": 67540,
+      "taxonname": "Galeripora bathystoma",
+      "highertaxonid": 67536,
+      "taxagroupid": "TES",
+      "recdatecreated": "2025-07-18T19:56:09.000Z",
+      "recdatemodified": "2026-12-16T19:18:11.000Z"
     },
     "67586": {
       "taxonid": 67586,
@@ -467977,6 +468057,78 @@
       "recdatecreated": "2026-03-16T17:37:19.000Z",
       "recdatemodified": "2026-03-16T17:42:53.000Z"
     },
+    "69008": {
+      "taxonid": 69008,
+      "taxonname": "Stictochironomus rosenschoeldi-type",
+      "highertaxonid": 23292,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:37:33.000Z",
+      "recdatemodified": "2026-12-15T12:07:27.000Z"
+    },
+    "69007": {
+      "taxonid": 69007,
+      "taxonname": "Stictochironomus type B",
+      "highertaxonid": 23292,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:37:32.000Z",
+      "recdatemodified": "2026-12-15T12:08:04.000Z"
+    },
+    "69005": {
+      "taxonid": 69005,
+      "taxonname": "Sergentia coracina-type",
+      "highertaxonid": 23290,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:37:32.000Z",
+      "recdatemodified": "2026-12-15T12:08:51.000Z"
+    },
+    "69006": {
+      "taxonid": 69006,
+      "taxonname": "Sergentia longiventris-type",
+      "highertaxonid": 23290,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:37:32.000Z",
+      "recdatemodified": "2026-12-15T12:09:08.000Z"
+    },
+    "69014": {
+      "taxonid": 69014,
+      "taxonname": "Chironomini indet.",
+      "highertaxonid": 30546,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:37:34.000Z",
+      "recdatemodified": "2026-12-15T12:09:35.000Z"
+    },
+    "69011": {
+      "taxonid": 69011,
+      "taxonname": "Zalutschia mucronata-type",
+      "highertaxonid": 23294,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:37:33.000Z",
+      "recdatemodified": "2026-12-15T17:20:29.000Z"
+    },
+    "69009": {
+      "taxonid": 69009,
+      "taxonname": "Zalutschia type A",
+      "highertaxonid": 23294,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:37:33.000Z",
+      "recdatemodified": "2026-12-15T17:20:50.000Z"
+    },
+    "69010": {
+      "taxonid": 69010,
+      "taxonname": "Zalutschia type B",
+      "highertaxonid": 23294,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:37:33.000Z",
+      "recdatemodified": "2026-12-15T17:21:12.000Z"
+    },
+    "69012": {
+      "taxonid": 69012,
+      "taxonname": "Zalutschia zalutschicola",
+      "highertaxonid": 23294,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:37:34.000Z",
+      "recdatemodified": "2026-12-15T17:21:39.000Z"
+    },
     "69035": {
       "taxonid": 69035,
       "taxonname": "Demeijerea rufipes",
@@ -468081,14 +468233,6 @@
       "recdatecreated": "2026-03-16T17:37:35.000Z",
       "recdatemodified": "2026-03-16T17:42:50.000Z"
     },
-    "69012": {
-      "taxonid": 69012,
-      "taxonname": "Zalutschia zalutschicola-type",
-      "highertaxonid": 23294,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:37:34.000Z",
-      "recdatemodified": "2026-03-16T17:42:50.000Z"
-    },
     "69015": {
       "taxonid": 69015,
       "taxonname": "Derotanypus/Psectrotanypus",
@@ -468097,76 +468241,12 @@
       "recdatecreated": "2026-03-16T17:37:34.000Z",
       "recdatemodified": "2026-03-16T17:42:50.000Z"
     },
-    "69014": {
-      "taxonid": 69014,
-      "taxonname": "Chironomini indet.",
-      "highertaxonid": 30546,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:37:34.000Z",
-      "recdatemodified": "2026-04-14T12:52:55.000Z"
-    },
     "69013": {
       "taxonid": 69013,
       "taxonname": "Limnophyes/Paralimnophyes",
       "highertaxonid": 23303,
       "taxagroupid": "INS",
       "recdatecreated": "2026-03-16T17:37:34.000Z",
-      "recdatemodified": "2026-03-16T17:42:50.000Z"
-    },
-    "69009": {
-      "taxonid": 69009,
-      "taxonname": "Zalutschia type A",
-      "highertaxonid": 23294,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:37:33.000Z",
-      "recdatemodified": "2026-03-16T17:42:50.000Z"
-    },
-    "69011": {
-      "taxonid": 69011,
-      "taxonname": "Zalutschia mucronata-type",
-      "highertaxonid": 23294,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:37:33.000Z",
-      "recdatemodified": "2026-03-16T17:42:50.000Z"
-    },
-    "69010": {
-      "taxonid": 69010,
-      "taxonname": "Zalutschia type B",
-      "highertaxonid": 23294,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:37:33.000Z",
-      "recdatemodified": "2026-03-16T17:42:50.000Z"
-    },
-    "69008": {
-      "taxonid": 69008,
-      "taxonname": "Stictochironomus rosenschoeldi-type",
-      "highertaxonid": 23292,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:37:33.000Z",
-      "recdatemodified": "2026-03-16T17:42:50.000Z"
-    },
-    "69006": {
-      "taxonid": 69006,
-      "taxonname": "Sergentia longiventris-type",
-      "highertaxonid": 23290,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:37:32.000Z",
-      "recdatemodified": "2026-03-16T17:42:50.000Z"
-    },
-    "69007": {
-      "taxonid": 69007,
-      "taxonname": "Stictochironomus type B",
-      "highertaxonid": 23292,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:37:32.000Z",
-      "recdatemodified": "2026-03-16T17:42:50.000Z"
-    },
-    "69005": {
-      "taxonid": 69005,
-      "taxonname": "Sergentia coracina-type",
-      "highertaxonid": 23290,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:37:32.000Z",
       "recdatemodified": "2026-03-16T17:42:50.000Z"
     },
     "69002": {
@@ -468216,6 +468296,14 @@
       "taxagroupid": "INS",
       "recdatecreated": "2026-03-16T17:37:46.000Z",
       "recdatemodified": "2026-11-06T05:31:55.000Z"
+    },
+    "69068": {
+      "taxonid": 69068,
+      "taxonname": "Trissocladius",
+      "highertaxonid": 32190,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:37:51.000Z",
+      "recdatemodified": "2026-12-15T17:19:48.000Z"
     },
     "69085": {
       "taxonid": 69085,
@@ -468300,14 +468388,6 @@
     "69070": {
       "taxonid": 69070,
       "taxonname": "Parorthocladius",
-      "highertaxonid": 32190,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:37:51.000Z",
-      "recdatemodified": "2026-03-16T17:42:46.000Z"
-    },
-    "69068": {
-      "taxonid": 69068,
-      "taxonname": "Trissocladius",
       "highertaxonid": 32190,
       "taxagroupid": "INS",
       "recdatecreated": "2026-03-16T17:37:51.000Z",
@@ -468432,6 +468512,38 @@
       "taxagroupid": "INS",
       "recdatecreated": "2026-03-16T17:37:43.000Z",
       "recdatemodified": "2026-03-16T17:42:48.000Z"
+    },
+    "69090": {
+      "taxonid": 69090,
+      "taxonname": "Smittia",
+      "highertaxonid": 32190,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:37:57.000Z",
+      "recdatemodified": "2026-12-15T17:17:16.000Z"
+    },
+    "69092": {
+      "taxonid": 69092,
+      "taxonname": "Synorthocladius",
+      "highertaxonid": 32190,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:37:57.000Z",
+      "recdatemodified": "2026-12-15T17:18:45.000Z"
+    },
+    "69093": {
+      "taxonid": 69093,
+      "taxonname": "Thienemanniella",
+      "highertaxonid": 32190,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:37:57.000Z",
+      "recdatemodified": "2026-12-15T17:19:09.000Z"
+    },
+    "69094": {
+      "taxonid": 69094,
+      "taxonname": "Tvetenia",
+      "highertaxonid": 32190,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:37:58.000Z",
+      "recdatemodified": "2026-12-15T17:20:02.000Z"
     },
     "69122": {
       "taxonid": 69122,
@@ -468593,41 +468705,9 @@
       "recdatecreated": "2026-03-16T17:37:58.000Z",
       "recdatemodified": "2026-03-16T17:42:44.000Z"
     },
-    "69094": {
-      "taxonid": 69094,
-      "taxonname": "Tvetenia",
-      "highertaxonid": 32190,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:37:58.000Z",
-      "recdatemodified": "2026-03-16T17:42:44.000Z"
-    },
-    "69092": {
-      "taxonid": 69092,
-      "taxonname": "Synorthocladius",
-      "highertaxonid": 32190,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:37:57.000Z",
-      "recdatemodified": "2026-03-16T17:42:44.000Z"
-    },
-    "69093": {
-      "taxonid": 69093,
-      "taxonname": "Thienemanniella",
-      "highertaxonid": 32190,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:37:57.000Z",
-      "recdatemodified": "2026-03-16T17:42:44.000Z"
-    },
     "69091": {
       "taxonid": 69091,
       "taxonname": "Stilocladius",
-      "highertaxonid": 32190,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:37:57.000Z",
-      "recdatemodified": "2026-03-16T17:42:44.000Z"
-    },
-    "69090": {
-      "taxonid": 69090,
-      "taxonname": "Smittia",
       "highertaxonid": 32190,
       "taxagroupid": "INS",
       "recdatecreated": "2026-03-16T17:37:57.000Z",
@@ -468953,6 +469033,14 @@
       "recdatecreated": "2026-03-16T17:38:23.000Z",
       "recdatemodified": "2026-11-12T08:22:20.000Z"
     },
+    "69199": {
+      "taxonid": 69199,
+      "taxonname": "Thienemanniella clavicornis-type",
+      "highertaxonid": 69093,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:38:29.000Z",
+      "recdatemodified": "2026-12-15T17:19:20.000Z"
+    },
     "69120": {
       "taxonid": 69120,
       "taxonname": "Cricotopus (Isocladius) intersectus/laricomalis-type",
@@ -468977,21 +469065,13 @@
       "recdatecreated": "2026-03-16T17:37:55.000Z",
       "recdatemodified": "2026-03-16T17:42:45.000Z"
     },
-    "69199": {
-      "taxonid": 69199,
-      "taxonname": "Thienemanniella clavicornis-type",
-      "highertaxonid": 69093,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:38:29.000Z",
-      "recdatemodified": "2026-03-16T17:43:25.000Z"
-    },
     "69198": {
       "taxonid": 69198,
       "taxonname": "Thienemanniella type E",
       "highertaxonid": 69093,
       "taxagroupid": "INS",
       "recdatecreated": "2026-03-16T17:38:29.000Z",
-      "recdatemodified": "2026-03-16T17:43:25.000Z"
+      "recdatemodified": "2026-12-15T17:19:32.000Z"
     },
     "69197": {
       "taxonid": 69197,
@@ -469241,6 +469321,14 @@
       "recdatecreated": "2026-03-16T17:37:55.000Z",
       "recdatemodified": "2026-03-16T17:42:45.000Z"
     },
+    "69200": {
+      "taxonid": 69200,
+      "taxonname": "Tvetenia bavarica-type",
+      "highertaxonid": 69094,
+      "taxagroupid": "INS",
+      "recdatecreated": "2026-03-16T17:38:30.000Z",
+      "recdatemodified": "2026-12-15T17:20:12.000Z"
+    },
     "69042": {
       "taxonid": 69042,
       "taxonname": "Cryptochironomus/Demicryptochironomus",
@@ -469312,14 +469400,6 @@
       "taxagroupid": "INS",
       "recdatecreated": "2026-03-16T17:37:08.000Z",
       "recdatemodified": "2026-03-16T17:42:55.000Z"
-    },
-    "69200": {
-      "taxonid": 69200,
-      "taxonname": "Tvetenia bavarica-type",
-      "highertaxonid": 69094,
-      "taxagroupid": "INS",
-      "recdatecreated": "2026-03-16T17:38:30.000Z",
-      "recdatemodified": "2026-03-16T17:43:25.000Z"
     },
     "69169": {
       "taxonid": 69169,
